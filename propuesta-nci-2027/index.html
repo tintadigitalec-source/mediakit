@@ -1,455 +1,475 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-
-<title>Propuesta de comunicación 2027 · Naturaleza y Cultura Internacional · Tinta Digital</title>
+<title>Propuesta de comunicación 2027 · Naturaleza y Cultura Internacional</title>
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="../images/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--ink:#0b0b0b;--red:#ff4b4b;--paper:#f3eee4;--yel:#ffc93c;--teal:#35c2a8;--txt:#f4f1ea;--mut:#bdb8ae}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#0b0b0b;color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
-.tx{background-color:#0b0b0b;background-image:linear-gradient(rgba(8,8,8,.5),rgba(8,8,8,.5)),url(../images/texture.webp);background-size:auto,700px}
-.paper{background:var(--paper);color:var(--ink);position:relative;box-shadow:0 18px 40px rgba(0,0,0,.5);border-radius:2px}
-.paper::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(232,220,190,.82);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.25);z-index:4}
-.notape::before{display:none}
-.wcard::before{left:30%}
-.b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.01em}
-.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-section{padding:90px 0;position:relative}
-a{color:#fff}
-@keyframes marq{to{transform:translateX(-50%)}}
-@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
-@keyframes point{0%,100%{transform:translateX(0)}50%{transform:translateX(12px)}}
-@keyframes spin{to{transform:rotate(360deg)}}
-.floaty{animation:floaty 6s ease-in-out infinite}
-.point{animation:point 1.4s ease-in-out infinite}
-.rev{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
-.rev.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.floaty,.point,.marq-in,.spin{animation:none}.rev{opacity:1;transform:none}}
-
-/* nav */
-nav{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.92);backdrop-filter:blur(6px);border-bottom:1px solid #222}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-nav img{height:42px}
-.nl{display:flex;gap:4px}
-.nl a{text-decoration:none;font-family:'Bebas Neue',Impact,sans-serif;font-size:21px;letter-spacing:.04em;padding:8px 8px;color:#fff}
-.nl a:hover{color:var(--red)}
-@media(max-width:820px){.nl{display:none}}
-@media(max-width:600px){h1{font-size:12.5vw}}
-
-/* hero */
-.hero{padding:70px 0 40px;min-height:88vh;display:flex;align-items:center}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:30px;align-items:center}
-.kick{display:inline-block;background:var(--red);color:#fff;font-family:'Bebas Neue';font-size:22px;letter-spacing:.06em;padding:4px 14px;transform:rotate(-2deg)}
-h1{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(58px,9vw,124px);line-height:.88;margin:22px 0 18px}
-h1 em{font-style:normal;color:var(--red)}
-.lead{font-size:18px;max-width:560px;color:#e9e5dc}
-.lead b{color:#fff}
-.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.stat{padding:22px 24px 16px;min-width:140px;text-align:center;transform:rotate(-1.5deg)}
-.stat:nth-child(2){transform:rotate(1.5deg)}
-.stat .n{font-family:'Bebas Neue';font-size:54px;line-height:.9;color:var(--red)}
-.stat .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
-.heroart{position:relative;height:520px}
-.heroart .lens{position:absolute;right:0;top:20px;width:min(380px,100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}
-.heroart .tag{position:absolute;z-index:2;left:-20px;bottom:-10px;padding:30px 28px 26px;max-width:290px;transform:rotate(-4deg)}
-.heroart .tag p{margin:0;font-weight:700;font-size:15px}
-.heroart .tag .b{font-size:30px;line-height:1;color:var(--red);display:block;margin-bottom:6px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.heroart{height:470px}.heroart .lens{width:270px;top:0}.heroart .tag{bottom:0;left:0;max-width:250px}.heroart .tag .b{font-size:28px}.heroart .burst{width:320px!important;height:320px!important;right:-50px!important}}
-
-/* marquee */
-.marq{background:var(--red);overflow:hidden;white-space:nowrap;border-top:3px solid #0b0b0b;border-bottom:3px solid #0b0b0b;transform:rotate(-1deg);margin:10px 0}
-.marq-in{display:inline-block;animation:marq 40s linear infinite;padding:12px 0}
-.marq span{font-family:'Bebas Neue';font-size:30px;letter-spacing:.04em;color:#fff;margin:0 22px}
-.marq span::after{content:"✦";margin-left:44px;color:#0b0b0b}
-
-/* titles */
-.sec-h{display:flex;align-items:flex-end;gap:18px;margin-bottom:38px;flex-wrap:wrap}
-.sec-n{font-family:'Bebas Neue';font-size:96px;line-height:.75;color:transparent;-webkit-text-stroke:2px var(--red)}
-.sec-h h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(42px,6vw,72px);line-height:.9;margin:0}
-.sec-h p{flex-basis:100%;margin:10px 0 0;color:var(--mut);max-width:720px;font-size:16.5px}
-
-/* why */
-.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.wcard{padding:40px 32px 34px;position:relative;transition:transform .35s}
-.wcard:hover{transform:translateY(-8px) rotate(-1deg)}
-.wcard .big{font-family:'Bebas Neue';font-size:88px;line-height:.8}
-.wcard h3{font-family:'Bebas Neue';font-weight:400;font-size:38px;margin:10px 0 10px;line-height:1}
-.wcard p{margin:0;font-size:14.5px}
-.wcard .pill{position:absolute;top:-14px;right:20px;font-family:'Bebas Neue';font-size:18px;padding:3px 12px;color:#0b0b0b;transform:rotate(3deg)}
-.c-ob{color:var(--red)}.c-fl{color:#d99a00}.c-bi{color:#1f9a85}
-.bg-ob{background:var(--red);color:#fff!important}.bg-fl{background:var(--yel)}.bg-bi{background:var(--teal)}
-.fuentes{font-size:11.5px;color:#8f8a80;margin:22px 0 0;line-height:1.5;max-width:980px}
-.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.pain{background:#151515;border:1px solid #2a2a2a;border-left:5px solid var(--red);padding:28px 26px}
-.pain .pk{font-family:'Bebas Neue';color:var(--red);font-size:20px;letter-spacing:.06em}
-.pain h3{font-family:'Bebas Neue';font-weight:400;font-size:30px;line-height:1;margin:8px 0 10px}
-.pain p{margin:0;color:#cfcac0;font-size:14.5px}
-.pains-out{font-family:'Bebas Neue';font-size:clamp(30px,4vw,46px);text-align:center;margin:44px 0 0;color:var(--yel)}
-@media(max-width:860px){.pains{grid-template-columns:1fr}}
-.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;padding:12px 26px}
-.plans{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:20px;align-items:stretch}
-.plan{background:#151515;border:2px solid #2a2a2a;padding:34px 28px 30px;display:flex;flex-direction:column;position:relative}
-.plan.star{background:var(--paper);color:var(--ink);border:none;transform:translateY(-14px);box-shadow:0 22px 44px rgba(0,0,0,.55)}
-.plan .pt{font-family:'Bebas Neue';font-size:34px;line-height:1}
-.plan .pd{font-size:14px;color:#cfcac0;margin:8px 0 18px}
-.plan.star .pd{color:#444}
-.plan .pp{font-family:'Bebas Neue';font-size:64px;line-height:.9;color:var(--red)}
-.plan .pp small{font-size:22px;color:inherit}
-.plan .pu{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:18px}
-.plan ul{list-style:none;padding:0;margin:0 0 22px;font-size:14px;flex:1}
-.plan li{padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed #ffffff22}
-.plan.star li{border-color:#00000018}
-.plan li::before{content:"✦";position:absolute;left:0;color:var(--red)}
-.plan .btn{text-align:center;font-size:22px;padding:12px}
-.plan.star .btn{background:var(--ink);color:#fff}
-.plan.star .sticker{top:-66px;right:-34px}
-.plan.star .btn:hover{background:var(--red)}
-@media(max-width:900px){.plans{grid-template-columns:1fr}.plan.star{transform:none;margin-top:30px}}
-.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:34px}
-.cred{text-align:center;padding:26px 16px 20px}
-.cred .n{font-family:'Bebas Neue';font-size:56px;line-height:.9;color:var(--red)}
-.cred .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
-.allies{background:#f3eee4;padding:22px;text-align:center}
-.allies img{max-width:100%;height:auto}
-@media(max-width:860px){.creds{grid-template-columns:repeat(2,1fr)}}
-.harv-m{align-self:center;margin:0 0 6px 6px}
-.harv{display:inline-block;margin:14px 0 0 6px;font-family:'Bebas Neue';font-size:20px;letter-spacing:.05em;color:var(--yel);border:1.5px solid var(--yel);padding:3px 12px;transform:rotate(1deg)}
-.harvard{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;align-items:center;background:var(--red);color:#fff;padding:40px 44px;margin-bottom:40px;transform:rotate(-.6deg)}
-.hv-k{font-family:'Bebas Neue';font-size:22px;letter-spacing:.08em;opacity:.85}
-.hv-t{font-family:'Bebas Neue';font-size:clamp(52px,7vw,92px);line-height:.85}
-.hv-t em{font-style:normal;color:#0b0b0b}
-.hv-r p{margin:0 0 12px;font-size:16.5px;font-weight:500}
-.hv-r .hv-s{font-weight:800}
-.tlh{font-family:'Bebas Neue';font-size:28px;letter-spacing:.03em;margin:0 0 16px;color:#fff}
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid #333;margin-bottom:40px}
-.ti2{padding:20px 18px 18px 0;border-bottom:1px solid #222;position:relative}
-.ti2::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:var(--red);border-radius:50%}
-.ti2 b{font-family:'Bebas Neue';font-weight:400;font-size:26px;color:var(--red);display:block;line-height:1;margin-top:6px}
-.ti2 span{font-family:'Bebas Neue';font-size:24px;display:block;line-height:1.05}
-.ti2 p{margin:4px 0 0;font-size:13.2px;color:#bdb8ae}
-.ti2.hl span{color:var(--yel)}.ti2.hl::before{background:var(--yel)}
-.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-bottom:28px}
-.fs{background:var(--paper);color:var(--ink);padding:18px 18px 16px;font-size:13.5px;box-shadow:0 12px 26px rgba(0,0,0,.45)}
-.fs b{font-family:'Bebas Neue';font-weight:400;font-size:24px;display:block;color:var(--red);line-height:1;margin-bottom:4px}
-.fa{font-size:30px;color:var(--red);font-weight:800}
-@media(max-width:900px){.harvard{grid-template-columns:1fr;padding:34px 28px}.tl{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr}.fa{text-align:center;transform:rotate(90deg)}}
-.stepsh{font-family:'Bebas Neue';font-size:26px;letter-spacing:.03em;margin:8px 0 14px}
-.whynote{margin-top:22px;display:flex;gap:18px;align-items:center;background:#151515;border:1px dashed #444;padding:20px 24px}
-.whynote img{width:110px;flex:none}
-.whynote p{margin:0;color:#e9e5dc}
-@media(max-width:860px){.why{grid-template-columns:1fr}}
-
-/* calendar */
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
-.fbtn{font-family:'Bebas Neue';font-size:20px;letter-spacing:.04em;padding:8px 16px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer;transition:transform .2s}
-.fbtn:hover{transform:translateY(-2px)}
-.fbtn.on{background:#fff;color:#0b0b0b}
-.months{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.m{perspective:1000px;height:250px;cursor:pointer;transition:opacity .3s,transform .3s}
-.m.dim{opacity:.18;transform:scale(.96)}
-.mi{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
-.m.flip .mi{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:20px 20px 16px;display:flex;flex-direction:column}
-.front{background:var(--paper);color:#0b0b0b}
-.front .mo{font-family:'Bebas Neue';font-size:24px;letter-spacing:.05em;color:#777}
-.front .ti{font-family:'Bebas Neue';font-size:31px;line-height:.95;margin:6px 0 auto}
-.front .ty{align-self:flex-start;font-family:'Bebas Neue';font-size:16px;padding:2px 10px;margin-top:10px}
-.front .more{font-size:11.5px;font-weight:700;color:#666;margin-top:8px;text-transform:uppercase;letter-spacing:.06em}
-.back{background:#161616;border:2px solid #fff;transform:rotateY(180deg);font-size:13.2px;overflow:auto}
-.back{justify-content:center}.back .mo2{font-family:"Bebas Neue";font-size:20px;color:#8f8a80;letter-spacing:.05em}.back p{font-size:14.5px}
-.back .lbl{font-family:'Bebas Neue';font-size:17px;letter-spacing:.05em;color:var(--red);margin-top:4px}
-.back p{margin:2px 0 8px;color:#e9e5dc;line-height:1.4}
-@media(max-width:980px){.months{grid-template-columns:repeat(3,1fr)}}
-@media(max-width:720px){.months{grid-template-columns:repeat(2,1fr)}.m{height:270px}.front .ti{font-size:26px}.back{font-size:12.5px}}
-@media(max-width:420px){.months{grid-template-columns:1fr}.m{height:230px}}
-
-/* method */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.step{background:#151515;border-top:6px solid var(--red);padding:24px 20px;position:relative}
-.step .k{font-family:'Bebas Neue';font-size:46px;line-height:.8;color:var(--red)}
-.step h3{font-family:'Bebas Neue';font-weight:400;font-size:27px;line-height:1;margin:10px 0 8px}
-.step p{margin:0;font-size:14px;color:#d9d5cc}
-.mrow{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;margin-bottom:46px}
-.mrow .q{font-family:'Bebas Neue';font-size:clamp(40px,5vw,62px);line-height:.92}
-.mrow .q em{font-style:normal;color:var(--red)}
-.mart{position:relative;height:300px}
-.mart .pc{position:absolute;left:0;bottom:0;width:300px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.6))}
-.mart .hand{position:absolute;z-index:2;right:20px;top:30px;width:200px}
-@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}.mrow{grid-template-columns:1fr}.mart{height:240px}.mart .pc{width:240px}}
-@media(max-width:520px){.steps{grid-template-columns:1fr}}
-
-/* includes */
-.inc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.ic{padding:24px 22px 22px;background:#151515;border:1px solid #2a2a2a;border-top:4px solid var(--red)}
-.ic .b{font-size:26px;line-height:1;display:block;margin-bottom:8px;color:#fff}.ic .k{font-family:"Bebas Neue";color:var(--red);font-size:18px;letter-spacing:.06em}
-.ic p{margin:0;font-size:13.5px;color:#cfcac0}
-
-@media(max-width:860px){.inc{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.inc{grid-template-columns:1fr}.pcard .now{font-size:96px}}
-
-/* price */
-.price{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:stretch}
-.pcard{padding:56px 40px 44px;text-align:center;transform:rotate(-1deg)}
-.pcard .was{font-size:15px;font-weight:600}
-.pcard .was s{color:#888}
-.pcard .now{font-family:'Bebas Neue';font-size:120px;line-height:.85;color:var(--red);margin:8px 0 0}
-.pcard .now small{font-size:34px;color:#0b0b0b}
-.pcard .per{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
-.pcard .pay{margin-top:22px;font-size:14px;border-top:2px dashed #0b0b0b55;padding-top:18px}
-.calc{background:#151515;border:2px solid #fff;padding:34px 30px;display:flex;flex-direction:column;justify-content:center}
-.calc h3{font-family:'Bebas Neue';font-weight:400;font-size:36px;margin:0 0 4px;line-height:1}
-.calc p{margin:0 0 18px;color:var(--mut);font-size:14.5px}
-.calc input{width:100%;accent-color:var(--red)}
-.calc .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
-.calc .row .b{font-size:24px}
-.calc .out{font-family:'Bebas Neue';font-size:80px;line-height:.9;color:var(--yel)}
-.calc .sm{font-size:12.5px;color:#9a958c;margin-top:12px}
-@media(max-width:860px){.price{grid-template-columns:1fr}.pcard{padding:52px 26px 40px}}
-
-/* conditions */
-.acc{border-top:2px solid #333}
-.acc details{border-bottom:2px solid #333}
-.acc summary{cursor:pointer;list-style:none;padding:18px 4px;font-family:'Bebas Neue';font-size:27px;letter-spacing:.02em;display:flex;justify-content:space-between;align-items:center}
-.acc summary::-webkit-details-marker{display:none}
-.acc summary::after{content:"+";color:var(--red);font-size:34px;transition:transform .3s}
-.acc details[open] summary::after{transform:rotate(45deg)}
-.acc details p{margin:0 4px 20px;color:#d9d5cc;max-width:820px}
-
-/* gift + cta */
-.gift{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--red);padding:34px 38px;transform:rotate(-1deg);color:#fff}
-.gift img{width:180px}
-.gift .b{font-size:clamp(34px,5vw,54px);line-height:.95}
-.gift p{margin:8px 0 0;font-weight:600}
-@media(max-width:700px){.gift{grid-template-columns:1fr;text-align:center}.gift img{margin:0 auto;width:140px}}
-.cta{text-align:center}
-.cta h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(50px,8vw,100px);line-height:.88;margin:0 0 26px}
-.cta h2 em{font-style:normal;color:var(--red)}
-.nsteps{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:34px}
-.nsteps div{background:#151515;border:1px solid #333;padding:14px 18px;font-size:14px;max-width:250px;text-align:left}
-.nsteps b{font-family:'Bebas Neue';font-size:26px;font-weight:400;color:var(--red);display:block;line-height:1}
-.btn{display:inline-block;background:#fff;color:#0b0b0b;text-decoration:none;font-family:'Bebas Neue';font-size:26px;letter-spacing:.04em;padding:14px 30px;transition:transform .2s,background .2s}
-.btn:hover{transform:translateY(-3px) rotate(-1deg);background:var(--red);color:#fff}
-.phone{width:min(420px,90%);margin:40px auto 0;display:block;filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}
-.carta{padding:40px 0 20px}
-.letter{max-width:860px;margin:0 auto;padding:54px 56px 44px;transform:rotate(-.6deg)}
-.letter .k2{font-family:'Bebas Neue';font-size:22px;letter-spacing:.06em;color:var(--red)}
-.letter .big2{font-family:'Bebas Neue';font-size:clamp(30px,4vw,44px);line-height:1;margin:10px 0 18px}
-.letter p{margin:0 0 14px;font-size:16px}
-.letter .firma{font-weight:700;margin:20px 0 0}
-@media(max-width:600px){.letter{padding:44px 26px 34px}}
-footer{border-top:1px solid #222;padding:34px 0;color:#9a958c;font-size:13.5px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-footer img{height:40px}
-.burst{position:absolute;pointer-events:none;z-index:0;background-size:contain;background-repeat:no-repeat;animation:spin 40s linear infinite}
-.burst.rv{animation-direction:reverse;animation-duration:55s}
-.spark{position:absolute;pointer-events:none;z-index:0;background-size:contain;background-repeat:no-repeat;animation:twk 3.2s ease-in-out infinite}
-@keyframes twk{0%,100%{transform:scale(.8) rotate(0)}50%{transform:scale(1.15) rotate(20deg)}}
-.b-red{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ff4b4b%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-yel{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ffc93c%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-wht{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23f3eee4%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-teal{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%2335c2a8%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}
-.s-yel{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ffc93c%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}.s-wht{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ffffff%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}.s-red{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ff4b4b%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}
-section,header.hero{overflow-x:clip}
-.wrap{position:relative;z-index:1}
-.sticker{position:absolute;top:-46px;right:-30px;width:150px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bebas Neue';font-size:24px;line-height:.95;color:#0b0b0b;transform:rotate(12deg);z-index:3}
-.sticker::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ffc93c%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;animation:spin 30s linear infinite;z-index:-1}
-@media(max-width:600px){.sticker{width:120px;height:120px;font-size:20px;right:-10px;top:-50px}}
-@media (prefers-reduced-motion:reduce){.burst,.spark,.sticker::before{animation:none}}
-
-.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.pil{padding:34px 32px 30px}
-.pil .pk{font-family:'Bebas Neue';color:var(--red);font-size:20px;letter-spacing:.06em}
-.pil h3{font-family:'Bebas Neue';font-weight:400;font-size:34px;line-height:1;margin:6px 0 10px}
-.pil p{margin:0 0 8px;font-size:14.5px}
-.pil .ej{font-size:13px;color:#555;border-top:1px dashed #0002;padding-top:10px;margin-top:12px}
-@media(max-width:860px){.pillars{grid-template-columns:1fr}}
-.listen{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-@media(max-width:1000px){.listen{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.listen{grid-template-columns:1fr}}
-.plan .inc2{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:0 0 6px;color:var(--red)}
-.common{margin-top:30px;background:#151515;border:1px dashed #444;padding:22px 26px}
-.common b{font-family:'Bebas Neue';font-weight:400;font-size:24px;display:block;margin-bottom:6px}
-.common ul{margin:0;padding-left:18px;color:#d9d5cc;font-size:14.5px;columns:2;column-gap:36px}
-@media(max-width:700px){.common ul{columns:1}}
-.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.kpi{background:#151515;border-top:4px solid var(--red);padding:22px 20px}
-.kpi b{font-family:'Bebas Neue';font-weight:400;font-size:26px;display:block;line-height:1;margin-bottom:8px}
-.kpi p{margin:0;font-size:13.5px;color:#cfcac0}
-@media(max-width:860px){.kpis{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:480px){.kpis{grid-template-columns:1fr}}
-@media print{
- nav,.marq,.btn,.burst,.spark,.floaty{display:none!important}
- .rev{opacity:1!important;transform:none!important}
- section,header{break-inside:auto;padding:36px 0!important;min-height:0!important}
- .plan,.pil,.pain,.kpi,.step,.wcard,.harvard,.ti2,.fs,details{break-inside:avoid}
- details>p{display:block!important}
- #propuesta,#planes,#tinta,#condiciones{break-before:page}
- .sec-h{break-after:avoid}
- body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-}
-.hero h1{font-size:clamp(54px,6.6vw,88px)}
-@media(max-width:600px){.hero h1{font-size:12.5vw}}
-#planes .plans{margin-top:44px}
-.stat{min-width:120px}
-@media(max-width:700px){#planes>.burst,#propuesta>.burst{display:none}}
+/* VOICE formal, quiet and confident: a consultancy document for an industrial board
+   IDEA an annual report from a manufacturer: black-and-white plant photography, hairline rules, generous air
+   PICTURE full-height black-and-white photo of the plant beside the title; the meeting photo opens the context
+   COLOUR black #0c0c0d and white fields, coral red #ff6363 used only as a thin signal
+   TYPE Archivo light/medium for titles, Bebas Neue only for numerals (Tinta), Inter for text
+   LAYOUT editorial grid: title left, photo right; hairline-ruled sections below; phone stacks title, photo, text */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0e0f);--ink:light-dark(#121212,#efefef);--soft:light-dark(#62626a,#a3a3ab);--line:light-dark(#dcdce0,#2b2b2f);--panel:light-dark(#f6f6f4,#151517);--red:#ff6363;--redink:light-dark(#d83a3a,#ff7a7a);--black:#0c0c0d}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;font-weight:400;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-weight:400;letter-spacing:-.025em;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:19px;font-weight:500;letter-spacing:-.01em}
+p{margin:0}
+.band{padding-block:clamp(56px,8vw,120px);padding-inline:max(6vw,18px)}
+.wrap{max-width:1160px;margin-inline:auto}
+.num{font-family:"Bebas Neue",Archivo,sans-serif;font-weight:400;line-height:.9}
+.label{display:flex;align-items:center;gap:12px;color:var(--soft);font-size:14px;margin-bottom:22px}
+.label::before{content:"";width:28px;height:1px;background:var(--red)}
+.lead{font-size:18px;line-height:1.6;color:var(--soft);font-weight:300;max-width:58ch}
+html{scroll-padding-top:60px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
-<body class="tx">
+<body>
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--black) 92%,transparent);backdrop-filter:blur(8px);color:#fff}
+.nav .in{display:flex;align-items:center;gap:20px;padding:14px max(6vw,18px)}
+.brand{font-family:"Bebas Neue",sans-serif;font-size:24px;letter-spacing:.03em;white-space:nowrap}
+.brand b{color:var(--red);font-weight:400}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{color:#b9b9c0;text-decoration:none;font-size:14px;white-space:nowrap;padding-block:6px;border-bottom:1px solid transparent}
+.links a:hover,.links a:focus-visible{color:#fff;border-color:var(--red);outline:none}
+@media(max-width:820px){.links{display:none}}
+</style>
+<style>
+.hero{background:var(--black);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88svh,760px)}
+.hero .txt{padding:clamp(48px,7vw,104px) clamp(24px,5vw,72px) clamp(40px,5vw,64px) max(6vw,18px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.hero .label{color:#a9a9b0}
+.hero h1{font-size:clamp(38px,4.8vw,66px);font-weight:300}
+.hero h1 strong{font-weight:600;display:block}
+.client{margin-top:22px;font:500 18px/1.3 Archivo,sans-serif;color:#d6d6db}
+.client span{color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #2e2e33}
+.stats div{padding:18px 16px 0 0}
+.stats div+div{padding-left:16px;border-left:1px solid #2e2e33}
+.stats .num{font-size:clamp(44px,4.6vw,60px)}
+.stats small{display:block;color:#a9a9b0;font-size:13.5px;line-height:1.4;margin-top:6px}
+.photo{position:relative;overflow:hidden;background:#1a1a1c}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:contrast(1.05) brightness(.92)}
+.photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 0,transparent 22%),linear-gradient(0deg,rgba(12,12,13,.55),transparent 40%)}
+.cap{position:absolute;left:clamp(16px,3vw,32px);bottom:20px;z-index:1;color:#d6d6db;font-size:13px;display:flex;gap:10px;align-items:center}
+.cap::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+@media(max-width:860px){.hero{grid-template-columns:1fr;min-height:0}.photo{height:280px;order:2}.photo::after{background:linear-gradient(0deg,rgba(12,12,13,.6),transparent 50%)}.hero .txt{order:1}}
+</style>
+<style>
+.idx .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);margin-top:36px}
+.idx a{display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;padding:18px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.idx a:hover b,.idx a:focus-visible b{color:var(--redink)}
+.idx .num{font-size:30px;color:var(--redink);grid-row:span 2}
+.idx b{font:500 17px/1.25 Archivo,sans-serif}
+.idx span{color:var(--soft);font-size:14.5px}
+@media(max-width:860px){.idx .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.idx .grid{grid-template-columns:1fr}}
+</style>
+<style>
+.ctx{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(32px,6vw,96px);align-items:center}
+.ctx figure{margin:0;position:relative}
+.ctx figure img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+.ctx figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.ctx h2{margin-bottom:22px}
+.plist{margin-top:34px;border-top:1px solid var(--line)}
+.pi{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.pi h3{font-size:16px}
+.pi p{color:var(--soft)}
+@media(max-width:860px){.ctx{grid-template-columns:1fr}.pi{grid-template-columns:1fr;gap:4px}}
+</style>
+<style>
+.objs{background:var(--panel)}
+.og{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:48px}
+.oc{border-top:1px solid var(--ink);padding-top:22px}
+.oc h3{font-size:22px;font-weight:400;margin-bottom:12px}
+.oc p{color:var(--soft)}
+@media(max-width:860px){.og{grid-template-columns:1fr}}
+</style>
+<style>
+.dark{background:var(--black);color:#fff}
+.dark .label{color:#a9a9b0}
+.dark .lead{color:#a9a9b0}
+.rhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end;margin-bottom:56px}
+.track{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid #2e2e33}
+.st{appearance:none;background:none;border:0;border-top:2px solid transparent;margin-top:-1px;color:#8d8d95;text-align:left;padding:20px 16px 18px 0;cursor:pointer;font:inherit;transition:color .3s,border-color .3s}
+.st .num{font-size:44px;display:block;margin-bottom:10px}
+.st b{display:block;font:500 17px/1.25 Archivo,sans-serif;color:inherit}
+.st em{font-style:normal;font-size:13px}
+.st:hover{color:#d6d6db}
+.st:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+.st[aria-selected=true]{color:#fff;border-top-color:var(--red)}
+.st[aria-selected=true] .num{color:var(--red)}
+.sd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:44px;padding-top:36px;border-top:1px solid #2e2e33;min-height:190px}
+.sd h3{font-size:clamp(26px,2.8vw,34px);font-weight:300;margin-bottom:14px}
+.sd p{color:#c8c8ce}
+.sd ul{list-style:none;margin:0;padding:0}
+.sd li{padding:11px 0;border-bottom:1px solid #2e2e33;color:#d6d6db}
+@media(max-width:860px){.rhead,.sd{grid-template-columns:1fr}.track{grid-template-columns:minmax(0,1fr)}.st{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;border-top:1px solid #2e2e33;border-left:2px solid transparent;margin:0;padding:12px 0 12px 12px}.st .num{margin:0;font-size:34px}.st[aria-selected=true]{border-left-color:var(--red);border-top-color:#2e2e33}}
+</style>
+<style>
+.tabs{display:flex;gap:clamp(18px,3vw,40px);flex-wrap:wrap;margin-top:44px;border-bottom:1px solid var(--line)}
+.tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;font:500 15px/1.3 Archivo,sans-serif;color:var(--soft);padding:14px 0;cursor:pointer;min-height:44px;text-align:left}
+.tab .tn{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:18px;margin-right:8px}
+.tab:hover{color:var(--ink)}
+.tab:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--red)}
+.prod{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);padding-top:48px}
+.prod .big{font-size:clamp(90px,11vw,150px);color:var(--redink)}
+.prod h3{font-size:clamp(26px,2.8vw,34px);font-weight:300;margin:4px 0 14px}
+.prod .when{display:block;margin-top:18px;font-size:14px;color:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.cols h4{font:500 13.5px/1.3 Inter,sans-serif;color:var(--soft);margin:0 0 6px}
+.cols dl{margin:0;border-top:1px solid var(--line)}
+.cols dt{font:500 16px/1.3 Archivo,sans-serif;padding-top:14px}
+.cols dd{margin:4px 0 0;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--soft)}
+.deliver{grid-column:1/-1;padding:18px 20px;background:var(--panel);border-left:2px solid var(--red)}
+.deliver b{font-weight:600}
+@media(max-width:860px){.prod,.cols{grid-template-columns:1fr}}
+</style>
+<style>
+.pband{position:relative;min-height:clamp(320px,42vw,520px);background:var(--black);color:#fff;overflow:hidden;display:flex;align-items:flex-end}
+.pband img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:contrast(1.05) brightness(.8)}
+.pband::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,12,13,.85) 0,rgba(12,12,13,.2) 60%,transparent)}
+.pband .in{position:relative;z-index:1;width:100%;padding:clamp(28px,5vw,64px) max(6vw,18px)}
+.pband p{font:300 clamp(24px,3vw,38px)/1.2 Archivo,sans-serif;letter-spacing:-.02em;max-width:24ch}
+.pband small{display:block;margin-top:12px;color:#c8c8ce;font-size:13px}
+</style>
+<style>
+.meas{background:var(--panel)}
+.mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:48px}
+.mg h3{font-size:14px;font-family:Inter,sans-serif;color:var(--soft);font-weight:500;margin-bottom:8px}
+.mrow{display:grid;grid-template-columns:170px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.mrow b{font:500 16px/1.35 Archivo,sans-serif}
+.mrow span{color:var(--soft)}
+@media(max-width:860px){.mg{grid-template-columns:1fr}.mrow{grid-template-columns:1fr;gap:2px}}
+</style>
+<style>
+.inv{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start;margin-top:48px}
+.pk{width:100%;border-collapse:collapse}
+.pk th{text-align:left;font:500 13.5px/1.3 Inter,sans-serif;color:var(--soft);padding:0 12px 12px 0;border-bottom:1px solid var(--ink)}
+.pk th:last-child,.pk td:last-child{text-align:right;padding-right:0}
+.pk td{padding:16px 12px 16px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.pk td:first-child{font-family:"Bebas Neue",sans-serif;font-size:22px;color:var(--redink);white-space:nowrap}
+.pk td b{font:500 16px/1.35 Archivo,sans-serif;display:block}
+.pk td span{color:var(--soft);font-size:14.5px}
+.pk td:last-child{color:var(--soft);font-size:14px;white-space:nowrap}
+.pk tr.gift td{background:color-mix(in srgb,var(--red) 8%,transparent)}
+.pk tr.gift td:first-child{padding-left:10px}
+.pk tr.gift td:last-child{color:var(--redink);font-weight:600;padding-right:10px}
+.total{background:var(--black);color:#fff;padding:clamp(24px,3vw,36px)}
+.total small{color:#a9a9b0;font-size:14px}
+.total .num{font-size:clamp(70px,8vw,104px);margin:10px 0 4px}
+.total .num span{font-size:.45em;color:#a9a9b0;margin-left:8px}
+.total .note{color:#a9a9b0;font-size:14px}
+.seg{display:flex;gap:24px;margin:26px 0 6px;border-bottom:1px solid #2e2e33}
+.seg button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;color:#8d8d95;font:500 15px/1.2 Archivo,sans-serif;padding:12px 0;cursor:pointer;min-height:44px}
+.seg button[aria-pressed=true]{color:#fff;border-bottom-color:var(--red)}
+.seg button:focus-visible{outline:1px solid var(--red);outline-offset:4px}
+.pay{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #2e2e33;padding:12px 0;font-size:15px;color:#d6d6db}
+.pay b{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:500;color:#fff}
+.total .fine{color:#8d8d95;font-size:13px;margin-top:16px;line-height:1.5}
+@media(max-width:860px){.inv{grid-template-columns:1fr}}
+</style>
+<style>
+.team{background:var(--panel)}
+.tg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:48px}
+.tc{border-top:1px solid var(--ink);padding-top:20px}
+.tc .num{font-size:64px}
+.tc p{color:var(--soft);margin-top:8px}
+@media(max-width:860px){.tg{grid-template-columns:1fr}}
+</style>
+<style>
+.close{position:relative;overflow:hidden}
+.close .bgp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28;filter:grayscale(1)}
+.close::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--black) 30%,rgba(12,12,13,.6));z-index:0}
+.close .wrap{position:relative;z-index:1}
+.close h2{font-size:clamp(34px,4.6vw,58px);font-weight:300;max-width:18ch}
+.close .two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:end}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid #2e2e33}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center;padding:16px 0;border-bottom:1px solid #2e2e33;color:#d6d6db}
+.steps .num{font-size:30px;color:var(--red)}
+.foot{border-top:1px solid #2e2e33;margin-top:72px;padding-top:24px;display:flex;flex-wrap:wrap;gap:10px 32px;color:#8d8d95;font-size:14px}
+.foot a{color:#d6d6db;text-decoration:none;border-bottom:1px solid #3a3a40}
+.foot .brand{color:#fff;font-size:20px;margin-right:auto}
+@media(max-width:860px){.close .two{grid-template-columns:1fr}}
+</style>
+<style>
+.hv{position:relative;background:#121214;display:flex;align-items:center;justify-content:center;padding:40px 24px;overflow:hidden}
+.hv svg{width:min(520px,100%);height:auto}
+.hv .cap{position:absolute;left:clamp(16px,3vw,32px);bottom:20px;color:#a9a9b0;font-size:13px;display:flex;gap:10px;align-items:center}
+.hv .cap::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
+.tl3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid #2e2e33}
+.tl3>div{padding:22px 22px 0 0;border-right:1px solid #2e2e33}
+.tl3>div+div{padding-left:22px}
+.tl3>div:last-child{border-right:0}
+.tl3 .num{font-size:20px;color:var(--red);letter-spacing:.04em}
+.tl3 h3{font-size:22px;font-weight:400;margin:6px 0 10px;color:#fff}
+.tl3 p{color:#c8c8ce;font-size:15px}
+@media(max-width:860px){.tl3{grid-template-columns:1fr}.tl3>div{border-right:0;border-bottom:1px solid #2e2e33;padding:20px 0!important}}
+.eco{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:48px}
+.eco .oc h3{font-size:19px}
+@media(max-width:960px){.eco{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.eco{grid-template-columns:1fr}}
+.ptag{display:inline-block;font:500 12px/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#0c0c0d;background:var(--red);padding:6px 9px;margin-left:10px;vertical-align:middle}
+.prod ul{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.prod li{padding:12px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.prod li b{color:var(--ink);font-weight:500}
+.prod .price{font-family:"Bebas Neue",sans-serif;font-size:clamp(64px,8vw,104px);line-height:.9;color:var(--redink);margin-top:18px}
+.prod .price span{display:block;font-family:Inter,sans-serif;font-size:14px;color:var(--soft);margin:6px 0 0}
+.prod .for{margin-top:14px;color:var(--soft)}
+.cmp td:last-child,.cmp th:last-child{text-align:center!important}
+.cmp td,.cmp th{text-align:center!important}
+.cmp td:first-child,.cmp th:first-child{text-align:left!important;font-family:Inter,sans-serif!important;font-size:15px!important;color:var(--ink)!important;white-space:normal!important}
+.cmp td{color:var(--soft);font-size:14.5px}
+.cmp td.ok{color:var(--redink)!important;font-weight:600}
+#stations{grid-template-columns:repeat(6,minmax(0,1fr))}
+@media(max-width:860px){#stations{grid-template-columns:minmax(0,1fr)}.hv{order:2;min-height:320px}.hero .txt{order:1}}
+.scroll{overflow-x:auto}
+.cmp{min-width:560px}
+.cmp tr.pr td{font-family:"Bebas Neue",sans-serif;font-size:26px;color:var(--ink)}
+.note2{margin-top:18px;color:var(--soft);font-size:14px;max-width:80ch}
+.harvl{margin-top:36px;padding:20px 22px;border-left:2px solid var(--red);background:var(--bg)}
+.harvl b{font-family:Archivo,sans-serif;font-weight:500}
+.cond{margin-top:40px;border-top:1px solid #2e2e33}
+.cond div{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid #2e2e33}
+.cond b{font:500 15px/1.35 Archivo,sans-serif;color:#fff}
+.cond span{color:#c8c8ce;font-size:15px}
+@media(max-width:860px){.cond div{grid-template-columns:1fr;gap:2px}}
+@media print{.nav{display:none}.band,.hero{break-inside:auto}#proposito,#planes,#equipo{break-before:page}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
 
-<nav><div class="wrap">
-<a href="#inicio" aria-label="Inicio"><img src="../images/logo-h.webp" alt="Tinta Digital"></a>
-<div class="nl"><a href="#escuchamos">Lo que escuchamos</a><a href="#propuesta">Propuesta</a><a href="#planes">Planes</a><a href="#medicion">Medición</a><a href="#tinta">Quiénes somos</a></div>
+
+<nav class="nav" aria-label="Secciones"><div class="in">
+  <div class="brand">TINTA <b>DIGITAL</b></div>
+  <div class="links"><a href="#contexto">Antecedentes</a><a href="#proposito">Propósito</a><a href="#angulos">Estrategia</a><a href="#planes">Planes</a><a href="#medicion">Medición</a><a href="#pasos">Condiciones</a></div>
 </div></nav>
 
-<header class="hero" id="inicio"><div class="wrap">
-<div>
-<span class="kick">Propuesta para Naturaleza y Cultura Internacional · 2027</span>
-<h1>Su trabajo cambia territorios.<br><em>Que el país lo sepa.</em></h1>
-<p class="lead">Un acompañamiento mensual de comunicación para 2027 que convierte el trabajo técnico de <b>Naturaleza y Cultura Internacional</b> en historias claras, oportunas y con crédito propio. Desde Quito, para todo el país.</p>
-<div class="stats">
-<div class="stat paper notape"><div class="n">12</div><div class="l">meses de acompañamiento</div></div>
-<div class="stat paper notape"><div class="n">3</div><div class="l">planes a elección</div></div>
-<div class="stat paper notape"><div class="n">$590</div><div class="l">desde, al mes</div></div>
-</div>
-</div>
-<div class="heroart">
-<div class="burst b-red" style="width:430px;height:430px;right:-40px;top:0;opacity:.95"></div>
-<div class="spark s-yel" style="width:70px;height:70px;left:30px;top:20px"></div>
-<div class="spark s-wht" style="width:40px;height:40px;right:10px;bottom:20px;animation-delay:1.2s"></div>
-<img class="lens floaty" style="z-index:1" src="../images/woman-lens.webp" alt="">
-<div class="tag paper"><span class="b">Detrás de cada noticia ambiental hay un trabajo que nadie cuenta.</span><p>Este año empezamos a contarlo.</p></div>
-</div>
-</div></header>
+<header class="hero" id="inicio">
+  <div class="txt">
+    <div>
+      <p class="label">Propuesta de acompañamiento de comunicación · 2027</p>
+      <h1>Una historia, <strong>muchos ángulos</strong></h1>
+      <p class="client">Naturaleza y Cultura Internacional</p>
+    </div>
+    <div class="stats" aria-label="Claves de la propuesta">
+      <div><div class="num">12</div><small>meses de acompañamiento</small></div>
+      <div><div class="num">3</div><small>planes según presupuesto</small></div>
+      <div><div class="num" style="color:var(--red)">5</div><small>canales de difusión, no solo uno</small></div>
+    </div>
+  </div>
+  <div class="hv" aria-hidden="true">
+    <svg viewBox="0 0 520 440" font-family="Inter, sans-serif">
+      <g stroke="#3a3a40" stroke-width="1">
+        <line x1="260" y1="220" x2="260" y2="58"/><line x1="260" y1="220" x2="420" y2="120"/><line x1="260" y1="220" x2="420" y2="320"/>
+        <line x1="260" y1="220" x2="260" y2="384"/><line x1="260" y1="220" x2="100" y2="320"/><line x1="260" y1="220" x2="100" y2="120"/>
+      </g>
+      <circle cx="260" cy="220" r="72" fill="#ff6363"/>
+      <text x="260" y="214" text-anchor="middle" fill="#0c0c0d" font-family="Bebas Neue, sans-serif" font-size="36" letter-spacing="1">1 HITO</text>
+      <text x="260" y="240" text-anchor="middle" fill="#0c0c0d" font-size="11">de su organización</text>
+      <g fill="#efefef" font-size="15" text-anchor="middle">
+        <circle cx="260" cy="58" r="5" fill="#ff6363"/><text x="260" y="40">Ciencia</text>
+        <circle cx="420" cy="120" r="5" fill="#ff6363"/><text x="420" y="102">Agua</text>
+        <circle cx="420" cy="320" r="5" fill="#ff6363"/><text x="420" y="348">Personas</text>
+        <circle cx="260" cy="384" r="5" fill="#ff6363"/><text x="260" y="412">Territorio</text>
+        <circle cx="100" cy="320" r="5" fill="#ff6363"/><text x="100" y="348">Opinión</text>
+        <circle cx="100" cy="120" r="5" fill="#ff6363"/><text x="100" y="102">Juventud</text>
+      </g>
+    </svg>
+    <span class="cap">Un mismo logro, seis historias distintas</span>
+  </div>
+</header>
 
-<div style="overflow:hidden;padding:8px 0"><div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div></div>
+<section class="band idx" aria-labelledby="idx-t" style="padding-bottom:0">
+  <div class="wrap">
+    <p class="label">Cómo leer esta propuesta</p>
+    <h2 id="idx-t">De lo que escuchamos a lo que haremos</h2>
+    <div class="grid">
+      <a href="#contexto"><span class="num">01</span><b>Antecedentes</b><span>Lo que escuchamos</span></a>
+      <a href="#proposito"><span class="num">02</span><b>Propósito</b><span>Qué buscamos</span></a>
+      <a href="#angulos"><span class="num">03</span><b>Estrategia</b><span>Una historia, muchos ángulos</span></a>
+      <a href="#difusion"><span class="num">04</span><b>Difusión</b><span>Por dónde circula</span></a>
+      <a href="#planes"><span class="num">05</span><b>Planes</b><span>Qué incluye y cuánto cuesta</span></a>
+      <a href="#medicion"><span class="num">06</span><b>Medición</b><span>Cómo sabremos que funciona</span></a>
+      <a href="#equipo"><span class="num">07</span><b>Equipo</b><span>Quiénes lo hacemos</span></a>
+      <a href="#pasos"><span class="num">08</span><b>Condiciones</b><span>Cómo empezamos</span></a>
+    </div>
+  </div>
+</section>
 
-<section id="escuchamos"><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">01</span><h2>Lo que escuchamos</h2><p>Esto es lo que el equipo de comunicación de Naturaleza y Cultura nos compartió. Cada parte de la propuesta responde a uno de estos retos.</p></div>
-<div class="listen">
-<div class="pain rev"><div class="pk">Visibilidad</div><h3>Que se reconozca el aporte</h3><p>Grandes logros, como la ampliación del Parque Nacional Podocarpus, se comunican sin que se vea el apoyo técnico y financiero de la organización.</p></div>
-<div class="pain rev"><div class="pk">Oportunidad</div><h3>Llegar a tiempo</h3><p>Hay que esperar el anuncio oficial, y cuando sale la historia ampliada, los medios ya cubrieron la noticia.</p></div>
-<div class="pain rev"><div class="pk">Presencia</div><h3>Una voz en Quito</h3><p>El trabajo está en el sur, Cuenca y la Amazonía, pero los medios nacionales se mueven desde Quito.</p></div>
-<div class="pain rev"><div class="pk">Lenguaje</div><h3>Claro, sin perder rigor</h3><p>El material técnico es valioso, pero necesita llegar a más gente sin desvalorizar el trabajo de los especialistas.</p></div>
-<div class="pain rev"><div class="pk">Sostenibilidad</div><h3>Un esquema que se pueda sostener</h3><p>Una comunicación constante durante todo el año, con un valor mensual que se pueda planificar.</p></div>
-</div>
-</div></section>
+<section class="band" id="contexto" aria-labelledby="ctx-t">
+  <div class="wrap">
+    <p class="label">01 · Antecedentes · Lo que escuchamos</p>
+    <h2 id="ctx-t">Un trabajo enorme que merece su propio espacio</h2>
+    <p class="lead" style="margin-top:18px">Naturaleza y Cultura Internacional trabaja en todo el país, con oficinas en el sur, Cuenca y Pastaza: áreas de conservación con gobiernos locales, la Plataforma Amazónica, el corredor transfronterizo con Perú y el bosque seco. Estos son los retos que nos compartieron.</p>
+    <div class="plist">
+      <div class="pi"><h3>Crédito propio</h3><p>Logros como la ampliación del Parque Nacional Podocarpus se comunican sin que se vea el apoyo técnico y financiero de la organización.</p></div>
+      <div class="pi"><h3>Llegar tarde</h3><p>Hay que esperar el anuncio oficial. Cuando sale la versión ampliada, los medios ya cubrieron la noticia y no la quieren repetir.</p></div>
+      <div class="pi"><h3>Lejos de Quito</h3><p>Los medios nacionales se mueven desde Quito, y el equipo está en el territorio.</p></div>
+      <div class="pi"><h3>Lenguaje técnico</h3><p>El material es riguroso, pero necesita llegar a más gente sin perder la voz de los especialistas.</p></div>
+      <div class="pi"><h3>Recursos limitados</h3><p>El presupuesto de comunicación es acotado y el equipo interno tiene una carga alta.</p></div>
+    </div>
+  </div>
+</section>
 
-<section id="propuesta"><div class="burst b-yel rv" style="width:260px;height:260px;right:-110px;bottom:40px;opacity:.9"></div><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">02</span><h2>Cómo lo resolvemos</h2><p>Cuatro líneas de trabajo que funcionan juntas durante todo el año.</p></div>
-<div class="pillars">
-<div class="pil paper rev"><div class="pk">01 · Planificación</div><h3>Preparar antes, publicar a tiempo</h3><p>Una agenda mensual de hitos y ventanas de publicación. Cuando hay un anuncio oficial, el contenido ampliado ya está listo y aprobado, para salir el mismo día sin adelantarse a nadie.</p><p class="ej">Se define con ustedes quién valida datos, mensajes y fechas en cada caso.</p></div>
-<div class="pil paper rev"><div class="pk">02 · Historias</div><h3>Historias con valor propio</h3><p>No repetimos la noticia: contamos qué cambia, por qué importa y quiénes lo hicieron posible. Revisamos reportajes, estudios y material de campo para encontrar historias que no caducan.</p><p class="ej">Ejemplos: la relación entre el bosque y el agua en Podocarpus, o cómo se construyó un proceso participativo en la Amazonía.</p></div>
-<div class="pil paper rev"><div class="pk">03 · Medios</div><h3>Relaciones con medios desde Quito</h3><p>Mapeo de periodistas y medios nacionales, envío de historias según su agenda y gestión de entrevistas con especialistas de la organización como fuentes en agua, biodiversidad y Amazonía.</p><p class="ej">Siempre cuidando la relación con el Ministerio, los gobiernos locales y los cooperantes.</p></div>
-<div class="pil paper rev"><div class="pk">04 · Amplificación</div><h3>Más allá de los medios tradicionales</h3><p>Las historias circulan en Tinta Digital, con más de 180 mil seguidores entre TikTok e Instagram, y con aliados como colectivos juveniles, universidades, medios independientes y divulgadores.</p><p class="ej">Así el mensaje no depende de que un solo medio lo publique.</p></div>
-</div>
-</div></section>
+<section class="band objs" id="proposito" aria-labelledby="obj-t">
+  <div class="wrap">
+    <p class="label">02 · Propósito · Qué buscamos</p>
+    <h2 id="obj-t">Tres resultados para 2027</h2>
+    <div class="og">
+      <div class="oc"><h3>Que se reconozca su aporte</h3><p>Más historias donde Naturaleza y Cultura aparece con nombre propio, sin entrar en disputa con el Ministerio, los gobiernos locales ni los cooperantes.</p></div>
+      <div class="oc"><h3>Que la historia no caduque</h3><p>Pasar de una noticia que se publica una vez a una historia que se cuenta durante semanas, desde enfoques que los medios todavía no han cubierto.</p></div>
+      <div class="oc"><h3>Llegar a más gente</h3><p>Sumar a periodistas, organizaciones sociales, activistas y audiencias jóvenes, además de los medios tradicionales.</p></div>
+    </div>
+  </div>
+</section>
 
-<section id="metodologia" style="padding-top:30px"><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">03</span><h2>Cómo trabajamos</h2><div class="harv harv-m">✦ Metodología invitada a Harvard</div><p>Un flujo claro, con su aprobación en cada paso. Cuidamos la voz institucional: lenguaje cercano, sin perder el rigor técnico.</p></div>
-<div class="flow rev">
-<div class="fs"><b>01 · Insumos</b>Ustedes comparten información, fotos y videos; nosotros proponemos el enfoque.</div>
-<div class="fa">→</div>
-<div class="fs"><b>02 · Texto y guion</b>Escribimos y ustedes hacen la primera revisión.</div>
-<div class="fa">→</div>
-<div class="fs"><b>03 · Diseño</b>Gráfica que mezcla la identidad de Naturaleza y Cultura con la de Tinta.</div>
-<div class="fa">→</div>
-<div class="fs"><b>04 · Publicación</b>Con su aprobación final, publicamos y medimos.</div>
-</div>
-</div></section>
+<section class="band dark" id="angulos" aria-labelledby="ang-t">
+  <div class="wrap">
+    <div class="rhead">
+      <div><p class="label">03 · Estrategia · Una historia, muchos ángulos</p><h2 id="ang-t">Cuando el Ministerio da la noticia, nosotros contamos lo que nadie contó</h2></div>
+      <p class="lead">Cada logro de Naturaleza y Cultura tiene varias historias dentro. Las preparamos antes del anuncio y las movemos después, cada una hacia el medio y la audiencia que le corresponde. Ejemplo con la ampliación del Parque Nacional Podocarpus; seleccione un ángulo.</p>
+    </div>
+    <div class="track" role="tablist" aria-label="Ángulos" id="stations"></div>
+    <div class="sd" id="stdetail" role="tabpanel" aria-live="polite"></div>
+    <div class="tl3">
+      <div><span class="num">ANTES DEL ANUNCIO</span><h3>Preparar</h3><p>Con su equipo elegimos los ángulos, preparamos textos, fotos y vocerías, y validamos los datos. Nada sale antes del anuncio oficial.</p></div>
+      <div><span class="num">EL DÍA DEL ANUNCIO</span><h3>Estar listos</h3><p>Naturaleza y Cultura publica su versión ampliada el mismo día y enviamos el ángulo principal a los medios.</p></div>
+      <div><span class="num">LAS SEMANAS SIGUIENTES</span><h3>Mantenerla viva</h3><p>Los demás ángulos salen escalonados hacia otros medios, aliados y redes. La historia sigue cuando la noticia oficial ya pasó.</p></div>
+    </div>
+  </div>
+</section>
 
-<section id="planes" style="padding-top:110px"><div class="burst b-red rv" style="width:300px;height:300px;right:-130px;top:40px;opacity:.85"></div><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">04</span><h2>Tres planes, un mismo objetivo</h2><p>Elijan el plan según el presupuesto de 2027. Todos son mensuales, con contrato anual y precio fijo durante el año. Valores en USD, netos, más IVA.</p></div>
-<div class="plans">
-<div class="plan rev"><div class="pt">Esencial</div><div class="pd">Presencia constante con historias propias cada mes.</div><div class="pp"><small>USD</small> 590</div><div class="pu">al mes</div>
-<div class="inc2">Cada mes</div>
-<ul><li>1 carrusel creativo y educativo (hasta 10 slides)</li><li>1 video informativo express (hasta 50 seg)</li><li>Planificación editorial mensual</li><li>Adaptación del material técnico a lenguaje claro</li><li>Publicación y difusión en Tinta Digital</li><li>Reporte mensual con enlaces y métricas</li></ul>
-<a class="btn" href="#contacto">Elegir Esencial</a></div>
-<div class="plan star rev"><div class="sticker">Recomen-<br>dado</div><div class="pt">Posicionamiento</div><div class="pd">Historias propias y presencia en medios nacionales desde Quito.</div><div class="pp"><small>USD</small> 1.090</div><div class="pu">al mes</div>
-<div class="inc2">Todo lo del Esencial, más</div>
-<ul><li>1 carrusel creativo + 1 video explicativo creativo (hasta 1 min 45 seg)</li><li>Gestión de medios: mapeo de periodistas y envío de 1 historia al mes</li><li>Gestión de entrevistas con especialistas</li><li>Kit listo para anuncios oficiales, para publicar el mismo día</li><li>Amplificación con colectivos juveniles y universidades</li><li>Reunión mensual de planificación</li></ul>
-<a class="btn" href="#contacto">Elegir Posicionamiento</a></div>
-<div class="plan rev"><div class="pt">Integral</div><div class="pd">Una agencia de comunicación al lado de su equipo todo el año.</div><div class="pp"><small>USD</small> 1.490</div><div class="pu">al mes</div>
-<div class="inc2">Todo lo de Posicionamiento, más</div>
-<ul><li>4 piezas al mes: 2 carruseles creativos y 2 videos</li><li>Gestión de medios prioritaria: 2 historias al mes</li><li>Cobertura especial de un hito del año</li><li>Taller semestral de lenguaje claro para el equipo técnico</li><li>Informe trimestral de indicadores</li></ul>
-<a class="btn" href="#contacto">Elegir Integral</a></div>
-</div>
-<div class="common rev"><b>En los tres planes</b><ul><li>Gráfica mixta con la identidad de ambas organizaciones</li><li>Hasta 2 rondas de correcciones por pieza</li><li>Precio fijo durante todo 2027</li><li>Producciones adicionales con tarifa preferente</li></ul></div>
-<p class="rev" style="color:var(--mut);font-size:13.5px;margin-top:18px">Como referencia, las dos piezas de diciembre (un carrusel creativo y un video explicativo) tienen un valor de USD 1.068. En el plan Posicionamiento, Naturaleza y Cultura recibe esas mismas dos piezas cada mes, más la gestión de medios, por USD 1.090.</p>
-</div></section>
+<section class="band" id="difusion" aria-labelledby="dif-t">
+  <div class="wrap">
+    <p class="label">04 · Difusión · Por dónde circula</p>
+    <h2 id="dif-t">Cinco canales, no solo uno</h2>
+    <p class="lead" style="margin-top:18px">El acompañamiento no se limita a lo que publica Tinta Digital. Cada historia se piensa para el canal donde más impacto tiene.</p>
+    <div class="eco">
+      <div class="oc"><h3>Canales de Naturaleza y Cultura</h3><p>Piezas listas para su web y sus redes, con su voz institucional.</p></div>
+      <div class="oc"><h3>Tinta Digital</h3><p>Más de 180 mil seguidores entre TikTok e Instagram, sobre todo audiencias jóvenes.</p></div>
+      <div class="oc"><h3>Red de periodistas</h3><p>Periodistas ambientales y de territorio que reciben historias con enfoques nuevos.</p></div>
+      <div class="oc"><h3>Sociedad civil y activistas</h3><p>Organizaciones, colectivos juveniles, universidades y activistas que replican y amplifican.</p></div>
+      <div class="oc"><h3>Medios nacionales</h3><p>Gestión desde Quito para notas, entrevistas y columnas de opinión.</p></div>
+    </div>
+  </div>
+</section>
 
-<section id="medicion" style="padding-top:30px"><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">05</span><h2>Cómo medimos el avance</h2><p>Indicadores simples, para que la dirección ejecutiva vea qué se logra con la inversión.</p></div>
-<div class="kpis">
-<div class="kpi rev"><b>Crédito propio</b><p>Menciones en medios que nombran el aporte de Naturaleza y Cultura.</p></div>
-<div class="kpi rev"><b>Gestión de prensa</b><p>Historias enviadas, entrevistas gestionadas y notas publicadas.</p></div>
-<div class="kpi rev"><b>Alcance</b><p>Personas alcanzadas e interacciones de las piezas propias y colaborativas.</p></div>
-<div class="kpi rev"><b>Historias contadas</b><p>Programas y territorios que llegaron al público durante el año.</p></div>
-</div>
-</div></section>
+<section class="band objs" id="planes" aria-labelledby="pl-t">
+  <div class="wrap">
+    <p class="label">05 · Planes · Qué incluye y cuánto cuesta</p>
+    <h2 id="pl-t">Tres planes, pensados para el presupuesto de una organización</h2>
+    <p class="lead" style="margin-top:18px">Cada plan tiene volúmenes mensuales claros. Valores mensuales en USD, netos, más IVA, con precio fijo durante 2027. Seleccione un plan.</p>
+    <div class="tabs" role="tablist" aria-label="Planes" id="ptabs"></div>
+    <div class="prod" id="pbody" role="tabpanel" aria-live="polite"></div>
+    <div class="scroll" style="margin-top:56px">
+      <table class="pk cmp">
+        <thead><tr><th>Comparación</th><th>Contenidos</th><th>Esencial</th><th>Integral</th></tr></thead>
+        <tbody>
+          <tr><td>Piezas al mes para sus canales</td><td>4</td><td>4</td><td>6</td></tr>
+          <tr><td>Historia al mes en Tinta Digital y red de aliados</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><td>Planificación editorial mensual</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><td>Hitos con estrategia de varios ángulos</td><td>—</td><td>1 por trimestre</td><td>2 por trimestre</td></tr>
+          <tr><td>Relaciones con medios desde Quito</td><td>—</td><td class="ok">✓</td><td class="ok">✓ prioritaria</td></tr>
+          <tr><td>Columnas de opinión para especialistas</td><td>—</td><td>1 por trimestre</td><td>1 al mes</td></tr>
+          <tr><td>Preparación de voceros y taller de lenguaje claro</td><td>—</td><td>—</td><td class="ok">✓ semestral</td></tr>
+          <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td><td>Mensual y trimestral de prensa</td></tr>
+          <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$1,090</td><td>$1,490</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note2">Las piezas pueden ser carruseles, artículos para web, notas de prensa, guiones o videos cortos, según lo que pida cada historia. Trabajamos con herramientas de inteligencia artificial para producir con agilidad, siempre con revisión editorial y validación de datos con su equipo.</p>
+  </div>
+</section>
 
-<section id="tinta" style="padding-top:30px"><div class="spark s-yel" style="width:60px;height:60px;right:6%;top:40px"></div><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">06</span><h2>Por qué confiar en Tinta Digital</h2><p>No hacemos comunicación de plantilla. Somos un equipo de educomunicación que hace que los temas complejos se entiendan y se apliquen, combinando investigación, ciencias sociales, pedagogía, creatividad y tecnología. Por eso nuestra metodología ha sido reconocida dentro y fuera del Ecuador.</p></div>
-<div class="harvard rev">
-<div class="hv-l"><div class="hv-k">2025</div><div class="hv-t">De Ecuador<br><em>a Harvard.</em></div></div>
-<div class="hv-r"><p>Nuestra metodología fue invitada a Harvard para compartir cómo usamos creatividad, nuevas narrativas y pedagogía para que las personas entiendan y apliquen lo que aprenden.</p><p class="hv-s">Esa misma forma de contar es la que llevaremos al trabajo de Naturaleza y Cultura.</p></div>
-</div>
-<div class="tlh rev">Reconocimientos que respaldan nuestro trabajo</div>
-<div class="tl rev">
-<div class="ti2"><b>2022</b><span>ICFJ · Washington</span><p>Nuestra idea fue incubada en el International Center for Journalists.</p></div>
-<div class="ti2"><b>2022</b><span>SembraMedia</span><p>Reconocimiento por nuestro trabajo digital con audiencias jóvenes.</p></div>
-<div class="ti2"><b>2023</b><span>TEDx</span><p>Nuestra metodología, presentada en TEDx.</p></div>
-<div class="ti2"><b>2024</b><span>UNICEF</span><p>Aliados de UNICEF y reconocidos por Naciones Unidas.</p></div>
-<div class="ti2"><b>2024</b><span>UDLA</span><p>Premio de impacto a la comunidad.</p></div>
-<div class="ti2 hl"><b>2025</b><span>Harvard</span><p>Invitación para compartir nuestra metodología creativa de educación.</p></div>
-<div class="ti2"><b>2025</b><span>PUCE</span><p>Premio de sostenibilidad.</p></div>
-<div class="ti2"><b>2026</b><span>KAS</span><p>Reconocimiento al impacto de metodologías educativas en Ecuador.</p></div>
-</div>
-<div class="creds">
-<div class="cred paper notape rev"><div class="n">+15</div><div class="l">años en comunicación de impacto</div></div>
-<div class="cred paper notape rev"><div class="n">+20</div><div class="l">provincias con nuestras metodologías</div></div>
-<div class="cred paper notape rev"><div class="n">+180 mil</div><div class="l">seguidores en TikTok e Instagram</div></div>
-<div class="cred paper notape rev"><div class="n">+15</div><div class="l">organizaciones aliadas</div></div>
-</div>
-<div class="allies rev"><img src="../images/aliados.webp" alt="Organizaciones y empresas aliadas de Tinta Digital"></div>
-</div></section>
+<section class="band meas" id="medicion" aria-labelledby="med-t">
+  <div class="wrap">
+    <p class="label">06 · Medición · Cómo sabremos que funciona</p>
+    <h2 id="med-t">Indicadores para la dirección ejecutiva</h2>
+    <p class="lead" style="margin-top:18px">Las metas con cifras se fijan con ustedes al cerrar el primer trimestre.</p>
+    <div class="mg">
+      <div>
+        <div class="mrow"><b>Crédito propio</b><span>Notas y menciones en medios que nombran el aporte de Naturaleza y Cultura.</span></div>
+        <div class="mrow"><b>Gestión de prensa</b><span>Historias enviadas, entrevistas gestionadas, columnas y notas publicadas.</span></div>
+      </div>
+      <div>
+        <div class="mrow"><b>Alcance</b><span>Personas alcanzadas e interacciones en sus canales, en Tinta Digital y en los aliados.</span></div>
+        <div class="mrow"><b>Red de aliados</b><span>Periodistas, organizaciones y activistas que replican las historias.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
-<section id="condiciones" style="padding-top:30px"><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">07</span><h2>Condiciones</h2></div>
-<div class="acc rev">
-<details open><summary>Duración y precio</summary><p>Contrato de 12 meses, de enero a diciembre de 2027. El valor mensual se mantiene fijo durante todo el año.</p></details>
-<details><summary>Forma de pago</summary><p>Pago mensual, con factura al inicio de cada mes. Transferencia bancaria a Nevolun S.A.S. B.I.C.</p></details>
-<details><summary>Valores netos y retenciones</summary><p>Los valores son netos, más IVA. Si Naturaleza y Cultura actúa como agente de retención, la base de la factura se ajusta para que el valor neto se mantenga, igual que en la proforma de diciembre.</p></details>
-<details><summary>Piezas y producciones adicionales</summary><p>Las piezas de cada mes se planifican en la reunión mensual. Producciones fuera del plan, como coberturas en territorio o videos con entrevista, se cotizan aparte con tarifa preferente.</p></details>
-<details><summary>Validez</summary><p>Propuesta válida por 30 días.</p></details>
-</div>
-</div></section>
+<section class="band team" id="equipo" aria-labelledby="team-t">
+  <div class="wrap">
+    <p class="label">07 · Equipo · Quiénes lo hacemos</p>
+    <h2 id="team-t">Tinta Digital, comunicación que educa</h2>
+    <div class="tg">
+      <div class="tc"><div class="num">+15</div><p>años de experiencia del equipo en comunicación de impacto.</p></div>
+      <div class="tc"><div class="num">+20</div><p>provincias del Ecuador donde se han aplicado nuestras metodologías.</p></div>
+      <div class="tc"><div class="num" style="color:var(--redink)">+180 mil</div><p>seguidores entre TikTok e Instagram.</p></div>
+    </div>
+    <p class="harvl"><b>De Ecuador a Harvard.</b> En 2025 nuestra metodología fue invitada a Harvard para compartir cómo usamos creatividad, nuevas narrativas y pedagogía para que las personas entiendan y apliquen lo que aprenden. Hemos trabajado con UNICEF, organismos de Naciones Unidas, cooperación internacional, academia y sociedad civil.</p>
+  </div>
+</section>
 
-<section class="cta" id="contacto"><div class="burst b-yel" style="width:300px;height:300px;left:-100px;top:20px;opacity:.9"></div><div class="burst b-wht rv" style="width:180px;height:180px;right:-50px;top:160px;opacity:.85"></div><div class="wrap">
-<h2 class="rev">Diciembre fue el primer paso.<br><em>Que 2027 sea el año de contarlo.</em></h2>
-<div class="nsteps rev">
-<div><b>1 · Elegir el plan</b>Según el presupuesto de comunicación de 2027.</div>
-<div><b>2 · Planificar</b>Agenda de hitos de los primeros tres meses.</div>
-<div><b>3 · Arrancar</b>Primeras historias en enero.</div>
-</div>
-<a class="btn" href="mailto:zury@nevolun.la?cc=info@nevolun.la&amp;subject=Propuesta%20de%20comunicaci%C3%B3n%202027%20-%20Naturaleza%20y%20Cultura">Conversemos</a>
-<img class="phone floaty" src="../images/phone.webp" alt="">
-</div></section>
-
-<footer><div class="wrap">
-<img src="../images/logo-h.webp" alt="Tinta Digital">
-<div>Tinta Digital · Nevolun S.A.S. B.I.C. · <a href="mailto:info@nevolun.la">info@nevolun.la</a> · <a href="https://www.nevolun.la">www.nevolun.la</a> · @tintadigitaal</div>
-</div></footer>
+<section class="band dark close" id="pasos" aria-labelledby="pasos-t">
+  <div class="wrap">
+    <p class="label">08 · Condiciones y próximos pasos · Quito, Ecuador</p>
+    <div class="two">
+      <h2 id="pasos-t">Que 2027 sea el año en que el país conozca su trabajo</h2>
+      <ol class="steps">
+        <li><span class="num">1</span><span>Elegir el plan según el presupuesto de 2027</span></li>
+        <li><span class="num">2</span><span>Definir juntos los hitos del primer trimestre</span></li>
+        <li><span class="num">3</span><span>Arrancar en enero</span></li>
+      </ol>
+    </div>
+    <div class="cond">
+      <div><b>Duración y precio</b><span>Contrato de 12 meses, de enero a diciembre de 2027, con valor mensual fijo.</span></div>
+      <div><b>Forma de pago</b><span>Mensual, con factura al inicio de cada mes, por transferencia a Nevolun S.A.S. B.I.C.</span></div>
+      <div><b>Valores netos</b><span>Valores más IVA. Si Naturaleza y Cultura actúa como agente de retención, la base de la factura se ajusta para mantener el valor neto.</span></div>
+      <div><b>Volúmenes</b><span>Las piezas y gestiones de cada mes se planifican en la reunión mensual y no se acumulan de un mes a otro.</span></div>
+      <div><b>Adicionales</b><span>Coberturas en territorio, viáticos y producciones fuera del plan se cotizan aparte, con tarifa preferente.</span></div>
+      <div><b>Validez</b><span>Propuesta válida por 30 días.</span></div>
+    </div>
+    <div class="foot"><span class="brand">TINTA <b style="color:var(--red);font-weight:400">DIGITAL</b></span><span>Nevolun S.A.S. B.I.C.</span><a href="mailto:info@nevolun.la">info@nevolun.la</a><a href="https://www.nevolun.la">www.nevolun.la</a><span>@tintadigitaal</span></div>
+  </div>
+</section>
 
 <script>
-const T=['Historias que no caducan','Crédito propio','Voz en Quito','Lenguaje claro','Agua y bosques','Amazonía conectada','Abejas nativas','Conservación con comunidades'];
-const mq=document.getElementById('marq');const s=T.map(t=>`<span>${t}</span>`).join('');mq.innerHTML=s+s;
-const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
-document.querySelectorAll('.rev').forEach(el=>io?io.observe(el):el.classList.add('in'));
-window.addEventListener('beforeprint',()=>{document.querySelectorAll('.rev').forEach(e=>e.classList.add('in'));document.querySelectorAll('details').forEach(d=>d.open=true)});
+{
+const ST=[
+ {n:'1',t:'Ciencia',m:'Medios de ciencia y ambiente',d:'El dato que nadie ha contado: según Naturaleza y Cultura, en la zona ampliada están los últimos remanentes de Podocarpus, árboles que llegan a medir hasta 47 metros.',l:['Nota o reportaje corto con el especialista','Fotos y datos validados por su equipo']},
+ {n:'2',t:'Agua',m:'Medios locales y regionales',d:'Qué significa la ampliación para las fuentes de agua y para las personas que viven cerca del parque.',l:['Historia explicativa en lenguaje claro','Mapa o gráfico sencillo para medios y redes']},
+ {n:'3',t:'Personas',m:'Crónica y medios independientes',d:'Quiénes hicieron posible la ampliación: técnicos, guardaparques, comunidades y gobiernos locales.',l:['Crónica o perfil','Testimonios en video corto']},
+ {n:'4',t:'Territorio',m:'Medios de economía y gobiernos locales',d:'Qué cambia para el territorio: gestión, oportunidades y el trabajo conjunto con el Ministerio y los gobiernos locales.',l:['Nota de contexto','Entrevista con vocería institucional']},
+ {n:'5',t:'Opinión',m:'Espacios de opinión',d:'Una columna firmada por un especialista de Naturaleza y Cultura sobre por qué importa conservar y conectar estos bosques.',l:['Redacción de la columna con el especialista','Gestión de publicación en medios nacionales']},
+ {n:'6',t:'Juventud',m:'Redes, colectivos y universidades',d:'La misma historia en lenguaje cercano, para audiencias jóvenes que comparten y se movilizan.',l:['Carrusel o video en Tinta Digital','Envío a colectivos juveniles y universidades']}
+];
+const PR=[
+ {k:'01',t:'Contenidos',tag:'',p:'690',s:'Historias propias cada mes y difusión en una red de aliados.',f:'Para empezar a tener presencia constante con un presupuesto acotado.',L:[['4 piezas al mes','para sus canales: carruseles, artículos, notas o guiones, según la historia.'],['1 historia al mes en Tinta Digital','enviada también a nuestra red de periodistas, organizaciones sociales y activistas.'],['Planificación editorial','una reunión mensual para elegir historias y fechas.'],['Lenguaje claro','adaptamos el material técnico sin perder el rigor.'],['Reporte mensual','con enlaces y métricas.']]},
+ {k:'02',t:'Esencial',tag:'Recomendado',p:'1,090',s:'Contenidos más relaciones públicas: la estrategia de varios ángulos en marcha.',f:'Para que los medios nacionales empiecen a contar su trabajo con nombre propio.',L:[['Todo lo del plan Contenidos','4 piezas al mes, historia en Tinta Digital y red de aliados.'],['1 hito por trimestre con varios ángulos','preparado antes del anuncio oficial y movido en las semanas siguientes.'],['Relaciones con medios desde Quito','mapeo de periodistas y envío de una historia al mes con un enfoque nuevo.'],['Entrevistas y columnas','gestión de entrevistas con sus especialistas y una columna de opinión por trimestre.'],['Informe trimestral de prensa','además del reporte mensual.']]},
+ {k:'03',t:'Integral',tag:'',p:'1,490',s:'Un equipo de comunicación externo trabajando junto al suyo todo el año.',f:'Para los años con muchos hitos o anuncios importantes.',L:[['Todo lo del plan Esencial',''],['6 piezas al mes','incluido un video corto editado.'],['2 hitos por trimestre con varios ángulos','y relaciones con medios prioritarias.'],['1 columna de opinión al mes','redactada con sus especialistas.'],['Voceros y lenguaje claro','preparación de especialistas para entrevistas y un taller semestral para el equipo técnico.']]}
+];
+const stations=document.getElementById('stations'),sd=document.getElementById('stdetail');
+ST.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.setAttribute('role','tab');b.innerHTML=`<span class="num">${s.n}</span><b>${s.t}</b><em>${s.m}</em>`;b.onclick=()=>showSt(i);stations.appendChild(b)});
+
+const showSt=i=>{const s=ST[i];stations.querySelectorAll('.st').forEach((b,j)=>b.setAttribute('aria-selected',j===i));sd.innerHTML=`<div><h3>${s.t}</h3><p>${s.d}</p></div><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul>`};
+showSt(0);
+const tabs=document.getElementById('ptabs'),pb=document.getElementById('pbody');
+PR.forEach((p,i)=>{const b=document.createElement('button');b.className='tab';b.setAttribute('role','tab');b.innerHTML=`<span class="tn">${p.k}</span>${p.t}`;b.onclick=()=>showP(i);tabs.appendChild(b)});
+const showP=i=>{const p=PR[i];tabs.querySelectorAll('.tab').forEach((b,j)=>b.setAttribute('aria-selected',j===i));pb.innerHTML=`<div><div class="big num">${p.k}</div><h3>${p.t}${p.tag?`<span class="ptag">${p.tag}</span>`:''}</h3><p class="lead" style="font-size:16.5px">${p.s}</p><div class="price">$${p.p}<span>USD al mes + IVA</span></div><p class="for">${p.f}</p></div><ul>${p.L.map(x=>`<li><b>${x[0]}</b>${x[1]?' · '+x[1]:''}</li>`).join('')}</ul>`};
+showP(1);
+}
 </script>
 </body>
 </html>
