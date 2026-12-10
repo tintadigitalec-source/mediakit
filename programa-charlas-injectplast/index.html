@@ -15,7 +15,10 @@
 html{scroll-behavior:smooth}
 body{margin:0;background:#0b0b0b;color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
 .tx{background-color:#0b0b0b;background-image:linear-gradient(rgba(8,8,8,.5),rgba(8,8,8,.5)),url(../images/texture.webp);background-size:auto,700px}
-.paper{background-image:url(../images/paper.webp);background-size:100% 100%;background-repeat:no-repeat;color:var(--ink)}
+.paper{background:var(--paper);color:var(--ink);position:relative;box-shadow:0 18px 40px rgba(0,0,0,.5);border-radius:2px}
+.paper::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(232,220,190,.82);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.25);z-index:4}
+.notape::before{display:none}
+.wcard::before{left:30%}
 .b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.01em}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 section{padding:90px 0;position:relative}
@@ -48,13 +51,13 @@ h1 em{font-style:normal;color:var(--red)}
 .lead{font-size:18px;max-width:560px;color:#e9e5dc}
 .lead b{color:#fff}
 .stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
-.stat{padding:28px 26px 22px 40px;min-width:140px;text-align:center;transform:rotate(-1.5deg)}
+.stat{padding:22px 24px 16px;min-width:140px;text-align:center;transform:rotate(-1.5deg)}
 .stat:nth-child(2){transform:rotate(1.5deg)}
 .stat .n{font-family:'Bebas Neue';font-size:54px;line-height:.9;color:var(--red)}
 .stat .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 .heroart{position:relative;height:520px}
 .heroart .lens{position:absolute;right:0;top:20px;width:min(380px,100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}
-.heroart .tag{position:absolute;z-index:2;left:0;bottom:40px;padding:38px 30px 34px 52px;max-width:300px;transform:rotate(-4deg)}
+.heroart .tag{position:absolute;z-index:2;left:0;bottom:40px;padding:30px 28px 26px;max-width:290px;transform:rotate(-4deg)}
 .heroart .tag p{margin:0;font-weight:700;font-size:15px}
 .heroart .tag .b{font-size:34px;line-height:1;color:var(--red);display:block;margin-bottom:6px}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.heroart{height:470px}.heroart .lens{width:270px;top:0}.heroart .tag{bottom:0;max-width:250px}.heroart .tag .b{font-size:28px}.heroart .burst{width:320px!important;height:320px!important;right:-50px!important}}
@@ -73,7 +76,7 @@ h1 em{font-style:normal;color:var(--red)}
 
 /* why */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.wcard{padding:56px 13% 52px 17%;position:relative;transition:transform .35s}
+.wcard{padding:40px 32px 34px;position:relative;transition:transform .35s}
 .wcard:hover{transform:translateY(-8px) rotate(-1deg)}
 .wcard .big{font-family:'Bebas Neue';font-size:88px;line-height:.8}
 .wcard h3{font-family:'Bebas Neue';font-weight:400;font-size:34px;margin:8px 0 6px;line-height:1}
@@ -126,15 +129,15 @@ h1 em{font-style:normal;color:var(--red)}
 
 /* includes */
 .inc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.ic{padding:42px 12% 36px 17%;text-align:center}
-.ic .b{font-size:28px;line-height:1;display:block;margin-bottom:6px}
-.ic p{margin:0;font-size:13.5px}
-.inc .ic:nth-child(odd){transform:rotate(-1deg)}.inc .ic:nth-child(even){transform:rotate(1deg)}
+.ic{padding:24px 22px 22px;background:#151515;border:1px solid #2a2a2a;border-top:4px solid var(--red)}
+.ic .b{font-size:26px;line-height:1;display:block;margin-bottom:8px;color:#fff}.ic .k{font-family:"Bebas Neue";color:var(--red);font-size:18px;letter-spacing:.06em}
+.ic p{margin:0;font-size:13.5px;color:#cfcac0}
+
 @media(max-width:860px){.inc{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.inc{grid-template-columns:1fr}.pcard .now{font-size:96px}}
 
 /* price */
 .price{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:stretch}
-.pcard{padding:64px 12% 56px 17%;text-align:center;transform:rotate(-1deg)}
+.pcard{padding:56px 40px 44px;text-align:center;transform:rotate(-1deg)}
 .pcard .was{font-size:15px;font-weight:600}
 .pcard .was s{color:#888}
 .pcard .now{font-family:'Bebas Neue';font-size:120px;line-height:.85;color:var(--red);margin:8px 0 0}
@@ -149,7 +152,7 @@ h1 em{font-style:normal;color:var(--red)}
 .calc .row .b{font-size:24px}
 .calc .out{font-family:'Bebas Neue';font-size:80px;line-height:.9;color:var(--yel)}
 .calc .sm{font-size:12.5px;color:#9a958c;margin-top:12px}
-@media(max-width:860px){.price{grid-template-columns:1fr}.pcard{padding:58px 12% 50px 18%}}
+@media(max-width:860px){.price{grid-template-columns:1fr}.pcard{padding:52px 26px 40px}}
 
 /* conditions */
 .acc{border-top:2px solid #333}
@@ -205,9 +208,9 @@ section,header.hero{overflow-x:clip}
 <h1>12 meses.<br>12 charlas.<br><em>Un equipo que crece.</em></h1>
 <p class="lead">Un programa anual de charlas para los colaboradores de <b>Injectplast</b>: los temas que la ley pide socializar, las fechas que mueven el bolsillo de cada trabajador y lo que fortalece la cultura de la empresa. Todo con el método de Tinta Digital: <b>aprender haciendo</b>.</p>
 <div class="stats">
-<div class="stat paper"><div class="n">12</div><div class="l">charlas al año</div></div>
-<div class="stat paper"><div class="n">90'</div><div class="l">por charla</div></div>
-<div class="stat paper"><div class="n">50</div><div class="l">personas por sesión</div></div>
+<div class="stat paper notape"><div class="n">12</div><div class="l">charlas al año</div></div>
+<div class="stat paper notape"><div class="n">90'</div><div class="l">por charla</div></div>
+<div class="stat paper notape"><div class="n">50</div><div class="l">personas por sesión</div></div>
 </div>
 </div>
 <div class="heroart">
@@ -261,14 +264,14 @@ section,header.hero{overflow-x:clip}
 <section id="incluye" style="padding-top:20px"><div class="wrap">
 <div class="sec-h rev"><span class="sec-n">04</span><h2>Lo que recibe la empresa cada mes</h2></div>
 <div class="inc">
-<div class="ic paper rev"><span class="b">Charla presencial</span><p>90 minutos en las instalaciones de Injectplast, con 2 facilitadores.</p></div>
-<div class="ic paper rev"><span class="b">Presentación propia</span><p>Diseño de Tinta Digital adaptado a la empresa.</p></div>
-<div class="ic paper rev"><span class="b">Guía rápida</span><p>Material de resumen para cada asistente.</p></div>
-<div class="ic paper rev"><span class="b">Registro de asistencia</span><p>Listado firmado, útil como respaldo ante el Ministerio del Trabajo.</p></div>
-<div class="ic paper rev"><span class="b">Informe mensual</span><p>Asistencia, resumen e inquietudes del personal.</p></div>
-<div class="ic paper rev"><span class="b">Movilización</span><p>Traslado del equipo hasta la planta.</p></div>
-<div class="ic paper rev"><span class="b">Precio fijo 2027</span><p>El valor mensual no cambia en todo el año.</p></div>
-<div class="ic paper rev"><span class="b">Difusión en redes</span><p>Nota de cada charla en Tinta Digital, con autorización de la empresa.</p></div>
+<div class="ic rev"><div class="k">01</div><span class="b">Charla presencial</span><p>90 minutos en las instalaciones de Injectplast, con 2 facilitadores.</p></div>
+<div class="ic rev"><div class="k">02</div><span class="b">Presentación propia</span><p>Diseño de Tinta Digital adaptado a la empresa.</p></div>
+<div class="ic rev"><div class="k">03</div><span class="b">Guía rápida</span><p>Material de resumen para cada asistente.</p></div>
+<div class="ic rev"><div class="k">04</div><span class="b">Registro de asistencia</span><p>Listado firmado, útil como respaldo ante el Ministerio del Trabajo.</p></div>
+<div class="ic rev"><div class="k">05</div><span class="b">Informe mensual</span><p>Asistencia, resumen e inquietudes del personal.</p></div>
+<div class="ic rev"><div class="k">06</div><span class="b">Movilización</span><p>Traslado del equipo hasta la planta.</p></div>
+<div class="ic rev"><div class="k">07</div><span class="b">Precio fijo 2027</span><p>El valor mensual no cambia en todo el año.</p></div>
+<div class="ic rev"><div class="k">08</div><span class="b">Difusión en redes</span><p>Nota de cada charla en Tinta Digital, con autorización de la empresa.</p></div>
 </div>
 </div></section>
 
