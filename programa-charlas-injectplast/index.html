@@ -85,6 +85,33 @@ h1 em{font-style:normal;color:var(--red)}
 .c-ob{color:var(--red)}.c-fl{color:#d99a00}.c-bi{color:#1f9a85}
 .bg-ob{background:var(--red);color:#fff!important}.bg-fl{background:var(--yel)}.bg-bi{background:var(--teal)}
 .fuentes{font-size:11.5px;color:#8f8a80;margin:22px 0 0;line-height:1.5;max-width:980px}
+.harv{display:inline-block;margin:14px 0 0 6px;font-family:'Bebas Neue';font-size:20px;letter-spacing:.05em;color:var(--yel);border:1.5px solid var(--yel);padding:3px 12px;transform:rotate(1deg)}
+.harvard{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;align-items:center;background:var(--red);color:#fff;padding:40px 44px;margin-bottom:40px;transform:rotate(-.6deg)}
+.hv-k{font-family:'Bebas Neue';font-size:22px;letter-spacing:.08em;opacity:.85}
+.hv-t{font-family:'Bebas Neue';font-size:clamp(52px,7vw,92px);line-height:.85}
+.hv-t em{font-style:normal;color:#0b0b0b}
+.hv-r p{margin:0 0 12px;font-size:16.5px;font-weight:500}
+.hv-r .hv-s{font-weight:800}
+.tlh{font-family:'Bebas Neue';font-size:28px;letter-spacing:.03em;margin:0 0 16px;color:#fff}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid #333;margin-bottom:40px}
+.ti2{padding:20px 18px 18px 0;border-bottom:1px solid #222;position:relative}
+.ti2::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;background:var(--red);border-radius:50%}
+.ti2 b{font-family:'Bebas Neue';font-weight:400;font-size:26px;color:var(--red);display:block;line-height:1;margin-top:6px}
+.ti2 span{font-family:'Bebas Neue';font-size:24px;display:block;line-height:1.05}
+.ti2 p{margin:4px 0 0;font-size:13.2px;color:#bdb8ae}
+.ti2.hl span{color:var(--yel)}.ti2.hl::before{background:var(--yel)}
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-bottom:28px}
+.fs{background:var(--paper);color:var(--ink);padding:18px 18px 16px;font-size:13.5px;box-shadow:0 12px 26px rgba(0,0,0,.45)}
+.fs b{font-family:'Bebas Neue';font-weight:400;font-size:24px;display:block;color:var(--red);line-height:1;margin-bottom:4px}
+.fa{font-size:30px;color:var(--red);font-weight:800}
+@media(max-width:900px){.harvard{grid-template-columns:1fr;padding:34px 28px}.tl{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr}.fa{text-align:center;transform:rotate(90deg)}}
+.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:34px}
+.cred{text-align:center;padding:26px 16px 20px}
+.cred .n{font-family:'Bebas Neue';font-size:56px;line-height:.9;color:var(--red)}
+.cred .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.allies{background:#f3eee4;padding:22px;text-align:center}
+.allies img{max-width:100%;height:auto}
+@media(max-width:860px){.creds{grid-template-columns:repeat(2,1fr)}}
 .whynote{margin-top:22px;display:flex;gap:18px;align-items:center;background:#151515;border:1px dashed #444;padding:20px 24px}
 .whynote img{width:110px;flex:none}
 .whynote p{margin:0;color:#e9e5dc}
@@ -208,12 +235,13 @@ section,header.hero{overflow-x:clip}
 
 <nav><div class="wrap">
 <a href="#inicio" aria-label="Inicio"><img src="../images/logo-h.webp" alt="Tinta Digital"></a>
-<div class="nl"><a href="#por-que">Por qué</a><a href="#calendario">Calendario</a><a href="#metodologia">Metodología</a><a href="#inversion">Inversión</a><a href="#condiciones">Condiciones</a></div>
+<div class="nl"><a href="#por-que">Por qué</a><a href="#calendario">Calendario</a><a href="#metodologia">Metodología</a><a href="#tinta">Quiénes somos</a><a href="#inversion">Inversión</a><a href="#condiciones">Condiciones</a></div>
 </div></nav>
 
 <header class="hero" id="inicio"><div class="wrap">
 <div>
 <span class="kick">Propuesta para Injectplast · 2027</span>
+<div class="harv">✦ Metodología invitada a Harvard</div>
 <h1>12 meses.<br>12 charlas.<br><em>Un equipo que crece.</em></h1>
 <p class="lead">Un programa anual de charlas de hasta 90 minutos para los colaboradores de <b>Injectplast</b>: los temas que la ley pide socializar, las fechas que mueven el bolsillo de cada trabajador y lo que fortalece la cultura de la empresa. Todo con el método de Tinta Digital: <b>aprender haciendo</b>.</p>
 <div class="stats">
@@ -262,6 +290,15 @@ section,header.hero{overflow-x:clip}
 <div><div class="q">Nadie aprende de finanzas mirando diapositivas. <em>Se aprende armando su propio presupuesto.</em></div><p style="color:#d9d5cc;margin-top:18px">Cada charla de hasta 90 minutos combina información clara con práctica. Dos facilitadores de Tinta Digital guían la sesión para que participen todos, también el personal de planta.</p></div>
 <div class="mart"><div class="burst b-teal" style="width:300px;height:300px;left:-20px;top:-10px;opacity:.9"></div><div class="spark s-yel" style="width:50px;height:50px;right:40px;bottom:30px"></div><img class="pc" style="z-index:1" src="../images/man-pc.webp" alt=""><img class="hand point" src="../images/hand.webp" alt=""></div>
 </div>
+<div class="flow rev">
+<div class="fs"><b>01 · Necesidad</b>Cada persona llega con un reto real de su trabajo o su vida.</div>
+<div class="fa">→</div>
+<div class="fs"><b>02 · Experiencia</b>Aprende haciendo, no solo escuchando.</div>
+<div class="fa">→</div>
+<div class="fs"><b>03 · Resultado</b>Sale con algo útil que puede aplicar al día siguiente.</div>
+<div class="fa">→</div>
+<div class="fs"><b>04 · Conversación</b>Lo comparte con su equipo y con su familia.</div>
+</div>
 <div class="steps">
 <div class="step rev"><div class="k">01</div><h3>Casos reales</h3><p>Situaciones del día a día del trabajo y de la vida de cada colaborador.</p></div>
 <div class="step rev"><div class="k">02</div><h3>Dinámicas en grupo</h3><p>Juegos de roles y retos cortos donde cada persona participa.</p></div>
@@ -285,8 +322,34 @@ section,header.hero{overflow-x:clip}
 </div>
 </div></section>
 
+<section id="tinta" style="padding-top:30px"><div class="spark s-yel" style="width:60px;height:60px;right:6%;top:40px"></div><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">05</span><h2>Por qué confiar en Tinta Digital</h2><p>No damos charlas de diapositivas. Somos un equipo de educomunicación que hace que los temas complejos se entiendan y se apliquen, combinando investigación, ciencias sociales, pedagogía, creatividad y tecnología. Por eso nuestra metodología ha sido reconocida dentro y fuera del Ecuador.</p></div>
+<div class="harvard rev">
+<div class="hv-l"><div class="hv-k">2025</div><div class="hv-t">De Ecuador<br><em>a Harvard.</em></div></div>
+<div class="hv-r"><p>Nuestra metodología fue invitada a Harvard para compartir cómo usamos creatividad, nuevas narrativas y pedagogía para que las personas entiendan y apliquen lo que aprenden.</p><p class="hv-s">Esa misma forma de enseñar es la que llevaremos al equipo de Injectplast.</p></div>
+</div>
+<div class="tlh rev">Reconocimientos que respaldan nuestro trabajo</div>
+<div class="tl rev">
+<div class="ti2"><b>2022</b><span>ICFJ · Washington</span><p>Nuestra idea fue incubada en el International Center for Journalists.</p></div>
+<div class="ti2"><b>2022</b><span>SembraMedia</span><p>Reconocimiento por nuestro trabajo digital con audiencias jóvenes.</p></div>
+<div class="ti2"><b>2023</b><span>TEDx</span><p>Nuestra metodología, presentada en TEDx.</p></div>
+<div class="ti2"><b>2024</b><span>UNICEF</span><p>Aliados de UNICEF y reconocidos por Naciones Unidas.</p></div>
+<div class="ti2"><b>2024</b><span>UDLA</span><p>Premio de impacto a la comunidad.</p></div>
+<div class="ti2 hl"><b>2025</b><span>Harvard</span><p>Invitación para compartir nuestra metodología creativa de educación.</p></div>
+<div class="ti2"><b>2025</b><span>PUCE</span><p>Premio de sostenibilidad.</p></div>
+<div class="ti2"><b>2026</b><span>KAS</span><p>Reconocimiento al impacto de metodologías educativas en Ecuador.</p></div>
+</div>
+<div class="creds">
+<div class="cred paper notape rev"><div class="n">+15</div><div class="l">años en comunicación de impacto</div></div>
+<div class="cred paper notape rev"><div class="n">+20</div><div class="l">provincias con nuestras metodologías</div></div>
+<div class="cred paper notape rev"><div class="n">+180 mil</div><div class="l">seguidores en TikTok e Instagram</div></div>
+<div class="cred paper notape rev"><div class="n">+15</div><div class="l">organizaciones aliadas</div></div>
+</div>
+<div class="allies rev"><img src="../images/aliados.webp" alt="Organizaciones y empresas aliadas de Tinta Digital"></div>
+</div></section>
+
 <section id="inversion" style="padding-top:110px"><div class="burst b-red rv" style="width:340px;height:340px;right:-120px;bottom:30px;opacity:.85"></div><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">05</span><h2>Inversión</h2><p>Por ser un programa anual, cada charla tiene un precio preferente.</p></div>
+<div class="sec-h rev"><span class="sec-n">06</span><h2>Inversión</h2><p>Por ser un programa anual, cada charla tiene un precio preferente.</p></div>
 <div class="price">
 <div class="pcard paper rev" style="position:relative"><div class="sticker">Precio<br>preferente<br>2027</div>
 <div class="was">Charla individual: <s>USD 900</s></div>
@@ -307,7 +370,7 @@ section,header.hero{overflow-x:clip}
 </div></section>
 
 <section id="condiciones" style="padding-top:30px"><div class="wrap">
-<div class="sec-h rev"><span class="sec-n">06</span><h2>Condiciones</h2></div>
+<div class="sec-h rev"><span class="sec-n">07</span><h2>Condiciones</h2></div>
 <div class="acc rev">
 <details open><summary>Duración y precio</summary><p>Contrato de 12 meses, de enero a diciembre de 2027. El precio mensual se mantiene fijo todo el año.</p></details>
 <details><summary>Tamaño del grupo</summary><p>Hasta 50 trabajadores por charla. Si la empresa necesita más sesiones el mismo mes, cada sesión adicional se cotiza aparte.</p></details>
