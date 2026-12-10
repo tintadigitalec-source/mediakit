@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+
+<title>Programa anual de formación para colaboradores 2027 · Tinta Digital</title>
+<meta name="description" content="Charlas mensuales para colaboradores: cumplimiento de la normativa laboral, finanzas personales, bienestar y cultura. Programa de Tinta Digital.">
+<link rel="icon" href="../images/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#0b0b0b;--red:#ff4b4b;--paper:#f3eee4;--yel:#ffc93c;--teal:#35c2a8;--txt:#f4f1ea;--mut:#bdb8ae}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b0b0b;color:var(--txt);font-family:Montserrat,system-ui,sans-serif;line-height:1.55;overflow-x:hidden}
+.tx{background-color:#0b0b0b;background-image:linear-gradient(rgba(8,8,8,.5),rgba(8,8,8,.5)),url(../images/texture.webp);background-size:auto,700px}
+.paper{background:var(--paper);color:var(--ink);position:relative;box-shadow:0 18px 40px rgba(0,0,0,.5);border-radius:2px}
+.paper::before{content:"";position:absolute;top:-11px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(232,220,190,.82);transform:rotate(-3deg);box-shadow:0 1px 2px rgba(0,0,0,.25);z-index:4}
+.notape::before{display:none}
+.wcard::before{left:30%}
+.b{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+section{padding:90px 0;position:relative}
+a{color:#fff}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@keyframes point{0%,100%{transform:translateX(0)}50%{transform:translateX(12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.floaty{animation:floaty 6s ease-in-out infinite}
+.point{animation:point 1.4s ease-in-out infinite}
+.rev{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.rev.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.floaty,.point,.marq-in,.spin{animation:none}.rev{opacity:1;transform:none}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,11,.92);backdrop-filter:blur(6px);border-bottom:1px solid #222}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+nav img{height:42px}
+.nl{display:flex;gap:4px}
+.nl a{text-decoration:none;font-family:'Bebas Neue',Impact,sans-serif;font-size:21px;letter-spacing:.04em;padding:8px 8px;color:#fff}
+.nl a:hover{color:var(--red)}
+@media(max-width:820px){.nl{display:none}}
+@media(max-width:600px){h1{font-size:12.5vw}}
+
+/* hero */
+.hero{padding:70px 0 40px;min-height:88vh;display:flex;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .9fr;gap:30px;align-items:center}
+.kick{display:inline-block;background:var(--red);color:#fff;font-family:'Bebas Neue';font-size:22px;letter-spacing:.06em;padding:4px 14px;transform:rotate(-2deg)}
+h1{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(58px,9vw,124px);line-height:.88;margin:22px 0 18px}
+h1 em{font-style:normal;color:var(--red)}
+.lead{font-size:18px;max-width:560px;color:#e9e5dc}
+.lead b{color:#fff}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.stat{padding:22px 24px 16px;min-width:140px;text-align:center;transform:rotate(-1.5deg)}
+.stat:nth-child(2){transform:rotate(1.5deg)}
+.stat .n{font-family:'Bebas Neue';font-size:54px;line-height:.9;color:var(--red)}
+.stat .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.heroart{position:relative;height:520px}
+.heroart .lens{position:absolute;right:0;top:20px;width:min(380px,100%);filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}
+.heroart .tag{position:absolute;z-index:2;left:-20px;bottom:-10px;padding:30px 28px 26px;max-width:290px;transform:rotate(-4deg)}
+.heroart .tag p{margin:0;font-weight:700;font-size:15px}
+.heroart .tag .b{font-size:30px;line-height:1;color:var(--red);display:block;margin-bottom:6px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.heroart{height:470px}.heroart .lens{width:270px;top:0}.heroart .tag{bottom:0;left:0;max-width:250px}.heroart .tag .b{font-size:28px}.heroart .burst{width:320px!important;height:320px!important;right:-50px!important}}
+
+/* marquee */
+.marq{background:var(--red);overflow:hidden;white-space:nowrap;border-top:3px solid #0b0b0b;border-bottom:3px solid #0b0b0b;transform:rotate(-1deg);margin:10px 0}
+.marq-in{display:inline-block;animation:marq 40s linear infinite;padding:12px 0}
+.marq span{font-family:'Bebas Neue';font-size:30px;letter-spacing:.04em;color:#fff;margin:0 22px}
+.marq span::after{content:"✦";margin-left:44px;color:#0b0b0b}
+
+/* titles */
+.sec-h{display:flex;align-items:flex-end;gap:18px;margin-bottom:38px;flex-wrap:wrap}
+.sec-n{font-family:'Bebas Neue';font-size:96px;line-height:.75;color:transparent;-webkit-text-stroke:2px var(--red)}
+.sec-h h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(42px,6vw,72px);line-height:.9;margin:0}
+.sec-h p{flex-basis:100%;margin:10px 0 0;color:var(--mut);max-width:720px;font-size:16.5px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.wcard{padding:40px 32px 34px;position:relative;transition:transform .35s}
+.wcard:hover{transform:translateY(-8px) rotate(-1deg)}
+.wcard .big{font-family:'Bebas Neue';font-size:88px;line-height:.8}
+.wcard h3{font-family:'Bebas Neue';font-weight:400;font-size:38px;margin:10px 0 10px;line-height:1}
+.wcard p{margin:0;font-size:14.5px}
+.wcard .pill{position:absolute;top:-14px;right:20px;font-family:'Bebas Neue';font-size:18px;padding:3px 12px;color:#0b0b0b;transform:rotate(3deg)}
+.c-ob{color:var(--red)}.c-fl{color:#d99a00}.c-bi{color:#1f9a85}
+.bg-ob{background:var(--red);color:#fff!important}.bg-fl{background:var(--yel)}.bg-bi{background:var(--teal)}
+.fuentes{font-size:11.5px;color:#8f8a80;margin:22px 0 0;line-height:1.5;max-width:980px}
+.pains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pain{background:#151515;border:1px solid #2a2a2a;border-left:5px solid var(--red);padding:28px 26px}
+.pain .pk{font-family:'Bebas Neue';color:var(--red);font-size:20px;letter-spacing:.06em}
+.pain h3{font-family:'Bebas Neue';font-weight:400;font-size:30px;line-height:1;margin:8px 0 10px}
+.pain p{margin:0;color:#cfcac0;font-size:14.5px}
+.pains-out{font-family:'Bebas Neue';font-size:clamp(30px,4vw,46px);text-align:center;margin:44px 0 0;color:var(--yel)}
+@media(max-width:860px){.pains{grid-template-columns:1fr}}
+.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;padding:12px 26px}
+.plans{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:20px;align-items:stretch}
+.plan{background:#151515;border:2px solid #2a2a2a;padding:34px 28px 30px;display:flex;flex-direction:column;position:relative}
+.plan.star{background:var(--paper);color:var(--ink);border:none;transform:translateY(-14px);box-shadow:0 22px 44px rgba(0,0,0,.55)}
+.plan .pt{font-family:'Bebas Neue';font-size:34px;line-height:1}
+.plan .pd{font-size:14px;color:#cfcac0;margin:8px 0 18px}
+.plan.star .pd{color:#444}
+.plan .pp{font-family:'Bebas Neue';font-size:64px;line-height:.9;color:var(--red)}
+.plan .pp small{font-size:22px;color:inherit}
+.plan .pu{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:18px}
+.plan ul{list-style:none;padding:0;margin:0 0 22px;font-size:14px;flex:1}
+.plan li{padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed #ffffff22}
+.plan.star li{border-color:#00000018}
+.plan li::before{content:"✦";position:absolute;left:0;color:var(--red)}
+.plan .btn{text-align:center;font-size:22px;padding:12px}
+.plan.star .btn{background:var(--ink);color:#fff}
+.plan.star .sticker{top:-66px;right:-34px}
+.plan.star .btn:hover{background:var(--red)}
+@media(max-width:900px){.plans{grid-template-columns:1fr}.plan.star{transform:none;margin-top:30px}}
+.creds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:34px}
+.cred{text-align:center;padding:26px 16px 20px}
+.cred .n{font-family:'Bebas Neue';font-size:56px;line-height:.9;color:var(--red)}
+.cred .l{font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.allies{background:#f3eee4;padding:22px;text-align:center}
+.allies img{max-width:100%;height:auto}
+@media(max-width:860px){.creds{grid-template-columns:repeat(2,1fr)}}
+.whynote{margin-top:22px;display:flex;gap:18px;align-items:center;background:#151515;border:1px dashed #444;padding:20px 24px}
+.whynote img{width:110px;flex:none}
+.whynote p{margin:0;color:#e9e5dc}
+@media(max-width:860px){.why{grid-template-columns:1fr}}
+
+/* calendar */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.fbtn{font-family:'Bebas Neue';font-size:20px;letter-spacing:.04em;padding:8px 16px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer;transition:transform .2s}
+.fbtn:hover{transform:translateY(-2px)}
+.fbtn.on{background:#fff;color:#0b0b0b}
+.months{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.m{perspective:1000px;height:250px;cursor:pointer;transition:opacity .3s,transform .3s}
+.m.dim{opacity:.18;transform:scale(.96)}
+.mi{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.m.flip .mi{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;padding:20px 20px 16px;display:flex;flex-direction:column}
+.front{background:var(--paper);color:#0b0b0b}
+.front .mo{font-family:'Bebas Neue';font-size:24px;letter-spacing:.05em;color:#777}
+.front .ti{font-family:'Bebas Neue';font-size:31px;line-height:.95;margin:6px 0 auto}
+.front .ty{align-self:flex-start;font-family:'Bebas Neue';font-size:16px;padding:2px 10px;margin-top:10px}
+.front .more{font-size:11.5px;font-weight:700;color:#666;margin-top:8px;text-transform:uppercase;letter-spacing:.06em}
+.back{background:#161616;border:2px solid #fff;transform:rotateY(180deg);font-size:13.2px;overflow:auto}
+.back{justify-content:center}.back .mo2{font-family:"Bebas Neue";font-size:20px;color:#8f8a80;letter-spacing:.05em}.back p{font-size:14.5px}
+.back .lbl{font-family:'Bebas Neue';font-size:17px;letter-spacing:.05em;color:var(--red);margin-top:4px}
+.back p{margin:2px 0 8px;color:#e9e5dc;line-height:1.4}
+@media(max-width:980px){.months{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.months{grid-template-columns:repeat(2,1fr)}.m{height:270px}.front .ti{font-size:26px}.back{font-size:12.5px}}
+@media(max-width:420px){.months{grid-template-columns:1fr}.m{height:230px}}
+
+/* method */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.step{background:#151515;border-top:6px solid var(--red);padding:24px 20px;position:relative}
+.step .k{font-family:'Bebas Neue';font-size:46px;line-height:.8;color:var(--red)}
+.step h3{font-family:'Bebas Neue';font-weight:400;font-size:27px;line-height:1;margin:10px 0 8px}
+.step p{margin:0;font-size:14px;color:#d9d5cc}
+.mrow{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;margin-bottom:46px}
+.mrow .q{font-family:'Bebas Neue';font-size:clamp(40px,5vw,62px);line-height:.92}
+.mrow .q em{font-style:normal;color:var(--red)}
+.mart{position:relative;height:300px}
+.mart .pc{position:absolute;left:0;bottom:0;width:300px;filter:drop-shadow(0 14px 24px rgba(0,0,0,.6))}
+.mart .hand{position:absolute;z-index:2;right:20px;top:30px;width:200px}
+@media(max-width:980px){.steps{grid-template-columns:repeat(2,1fr)}.mrow{grid-template-columns:1fr}.mart{height:240px}.mart .pc{width:240px}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+
+/* includes */
+.inc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.ic{padding:24px 22px 22px;background:#151515;border:1px solid #2a2a2a;border-top:4px solid var(--red)}
+.ic .b{font-size:26px;line-height:1;display:block;margin-bottom:8px;color:#fff}.ic .k{font-family:"Bebas Neue";color:var(--red);font-size:18px;letter-spacing:.06em}
+.ic p{margin:0;font-size:13.5px;color:#cfcac0}
+
+@media(max-width:860px){.inc{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.inc{grid-template-columns:1fr}.pcard .now{font-size:96px}}
+
+/* price */
+.price{display:grid;grid-template-columns:1.05fr 1fr;gap:34px;align-items:stretch}
+.pcard{padding:56px 40px 44px;text-align:center;transform:rotate(-1deg)}
+.pcard .was{font-size:15px;font-weight:600}
+.pcard .was s{color:#888}
+.pcard .now{font-family:'Bebas Neue';font-size:120px;line-height:.85;color:var(--red);margin:8px 0 0}
+.pcard .now small{font-size:34px;color:#0b0b0b}
+.pcard .per{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:13px}
+.pcard .pay{margin-top:22px;font-size:14px;border-top:2px dashed #0b0b0b55;padding-top:18px}
+.calc{background:#151515;border:2px solid #fff;padding:34px 30px;display:flex;flex-direction:column;justify-content:center}
+.calc h3{font-family:'Bebas Neue';font-weight:400;font-size:36px;margin:0 0 4px;line-height:1}
+.calc p{margin:0 0 18px;color:var(--mut);font-size:14.5px}
+.calc input{width:100%;accent-color:var(--red)}
+.calc .row{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px}
+.calc .row .b{font-size:24px}
+.calc .out{font-family:'Bebas Neue';font-size:80px;line-height:.9;color:var(--yel)}
+.calc .sm{font-size:12.5px;color:#9a958c;margin-top:12px}
+@media(max-width:860px){.price{grid-template-columns:1fr}.pcard{padding:52px 26px 40px}}
+
+/* conditions */
+.acc{border-top:2px solid #333}
+.acc details{border-bottom:2px solid #333}
+.acc summary{cursor:pointer;list-style:none;padding:18px 4px;font-family:'Bebas Neue';font-size:27px;letter-spacing:.02em;display:flex;justify-content:space-between;align-items:center}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";color:var(--red);font-size:34px;transition:transform .3s}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc details p{margin:0 4px 20px;color:#d9d5cc;max-width:820px}
+
+/* gift + cta */
+.gift{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:var(--red);padding:34px 38px;transform:rotate(-1deg);color:#fff}
+.gift img{width:180px}
+.gift .b{font-size:clamp(34px,5vw,54px);line-height:.95}
+.gift p{margin:8px 0 0;font-weight:600}
+@media(max-width:700px){.gift{grid-template-columns:1fr;text-align:center}.gift img{margin:0 auto;width:140px}}
+.cta{text-align:center}
+.cta h2{font-family:'Bebas Neue';font-weight:400;font-size:clamp(50px,8vw,100px);line-height:.88;margin:0 0 26px}
+.cta h2 em{font-style:normal;color:var(--red)}
+.nsteps{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+.nsteps div{background:#151515;border:1px solid #333;padding:14px 18px;font-size:14px;max-width:250px;text-align:left}
+.nsteps b{font-family:'Bebas Neue';font-size:26px;font-weight:400;color:var(--red);display:block;line-height:1}
+.btn{display:inline-block;background:#fff;color:#0b0b0b;text-decoration:none;font-family:'Bebas Neue';font-size:26px;letter-spacing:.04em;padding:14px 30px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg);background:var(--red);color:#fff}
+.phone{width:min(420px,90%);margin:40px auto 0;display:block;filter:drop-shadow(0 18px 30px rgba(0,0,0,.6))}
+.carta{padding:40px 0 20px}
+.letter{max-width:860px;margin:0 auto;padding:54px 56px 44px;transform:rotate(-.6deg)}
+.letter .k2{font-family:'Bebas Neue';font-size:22px;letter-spacing:.06em;color:var(--red)}
+.letter .big2{font-family:'Bebas Neue';font-size:clamp(30px,4vw,44px);line-height:1;margin:10px 0 18px}
+.letter p{margin:0 0 14px;font-size:16px}
+.letter .firma{font-weight:700;margin:20px 0 0}
+@media(max-width:600px){.letter{padding:44px 26px 34px}}
+footer{border-top:1px solid #222;padding:34px 0;color:#9a958c;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:40px}
+.burst{position:absolute;pointer-events:none;z-index:0;background-size:contain;background-repeat:no-repeat;animation:spin 40s linear infinite}
+.burst.rv{animation-direction:reverse;animation-duration:55s}
+.spark{position:absolute;pointer-events:none;z-index:0;background-size:contain;background-repeat:no-repeat;animation:twk 3.2s ease-in-out infinite}
+@keyframes twk{0%,100%{transform:scale(.8) rotate(0)}50%{transform:scale(1.15) rotate(20deg)}}
+.b-red{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ff4b4b%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-yel{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ffc93c%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-wht{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23f3eee4%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}.b-teal{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%2335c2a8%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E")}
+.s-yel{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ffc93c%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}.s-wht{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ffffff%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}.s-red{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpath%20fill%3D%27%23ff4b4b%27%20d%3D%27M50%200%20C55%2038%2062%2045%20100%2050%20C62%2055%2055%2062%2050%20100%20C45%2062%2038%2055%200%2050%20C38%2045%2045%2038%2050%200Z%27%2F%3E%3C%2Fsvg%3E")}
+section,header.hero{overflow-x:clip}
+.wrap{position:relative;z-index:1}
+.sticker{position:absolute;top:-46px;right:-30px;width:150px;height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Bebas Neue';font-size:24px;line-height:.95;color:#0b0b0b;transform:rotate(12deg);z-index:3}
+.sticker::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Cpolygon%20fill%3D%27%23ffc93c%27%20points%3D%27100.0%2C50.0%2086.4%2C56.4%2097.0%2C67.1%2078.6%2C66.5%2088.3%2C82.1%2073.8%2C78.3%2075.0%2C93.3%2061.3%2C81.0%2058.7%2C99.2%2050.0%2C87.0%2041.3%2C99.2%2038.7%2C81.0%2025.0%2C93.3%2026.2%2C78.3%2011.7%2C82.1%2021.4%2C66.5%203.0%2C67.1%2013.6%2C56.4%200.0%2C50.0%2017.5%2C44.3%203.0%2C32.9%2018.0%2C31.5%2011.7%2C17.9%2028.8%2C24.7%2025.0%2C6.7%2037.3%2C15.2%2041.3%2C0.8%2050.0%2C17.0%2058.7%2C0.8%2062.7%2C15.2%2075.0%2C6.7%2071.2%2C24.7%2088.3%2C17.9%2082.0%2C31.5%2097.0%2C32.9%2082.5%2C44.3%27%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;animation:spin 30s linear infinite;z-index:-1}
+@media(max-width:600px){.sticker{width:120px;height:120px;font-size:20px;right:-10px;top:-50px}}
+@media (prefers-reduced-motion:reduce){.burst,.spark,.sticker::before{animation:none}}
+</style>
+</head>
+<body class="tx">
+
+<nav><div class="wrap">
+<a href="#inicio" aria-label="Inicio"><img src="../images/logo-h.webp" alt="Tinta Digital"></a>
+<div class="nl"><a href="#por-que">Por qué</a><a href="#calendario">Temas</a><a href="#metodologia">Metodología</a><a href="#formatos">Formatos</a><a href="#contacto">Contacto</a></div>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+<div>
+<span class="kick">Programa de formación para colaboradores · 2027</span>
+<h1>Tu equipo,<br>al día con la ley<br><em>y comprometido.</em></h1>
+<p class="lead">Una charla al mes, en tu empresa, para todo tu personal. Cubrimos los temas que la normativa laboral te pide socializar, acompañamos las fechas que mueven el bolsillo de cada trabajador y fortalecemos la cultura de tu equipo. <b>Tú cumples; nosotros lo hacemos práctico.</b></p>
+<div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#contacto">Agenda una reunión</a><a class="btn ghost" href="#formatos">Ver formatos</a></div>
+<div class="stats">
+<div class="stat paper notape"><div class="n">12</div><div class="l">charlas al año</div></div>
+<div class="stat paper notape"><div class="n">90'</div><div class="l">minutos máx.</div></div>
+<div class="stat paper notape"><div class="n">50</div><div class="l">personas por sesión</div></div>
+</div>
+</div>
+<div class="heroart">
+<div class="burst b-red" style="width:430px;height:430px;right:-40px;top:0;opacity:.95"></div>
+<div class="spark s-yel" style="width:70px;height:70px;left:30px;top:20px"></div>
+<div class="spark s-wht" style="width:40px;height:40px;right:10px;bottom:20px;animation-delay:1.2s"></div>
+<img class="lens floaty" style="z-index:1" src="../images/woman-lens.webp" alt="">
+<div class="tag paper"><span class="b">¿Ya sensibilizaste a tu personal este año?</span><p>Acoso laboral, drogas y riesgos psicosociales: tres programas obligatorios para empleadores con 10 o más trabajadores.</p></div>
+</div>
+</div></header>
+
+<div style="overflow:hidden;padding:8px 0"><div class="marq" aria-hidden="true"><div class="marq-in" id="marq"></div></div></div>
+
+<section id="dolor"><div class="wrap">
+<div class="sec-h rev"><h2>¿Te suena familiar?</h2></div>
+<div class="pains">
+<div class="pain rev"><div class="pk">01</div><h3>“Tenemos que socializar el protocolo y no hay quién lo haga.”</h3><p>La normativa pide programas de prevención y su sensibilización, pero talento humano ya está a tope.</p></div>
+<div class="pain rev"><div class="pk">02</div><h3>“Las capacitaciones se olvidan al salir de la sala.”</h3><p>Presentaciones largas, gente mirando el reloj y cero aplicación en el trabajo.</p></div>
+<div class="pain rev"><div class="pk">03</div><h3>“Cobran utilidades o décimos y a las semanas piden adelantos.”</h3><p>Finanzas personales desordenadas se convierten en estrés, ausencias y menos productividad.</p></div>
+</div>
+<p class="pains-out rev">Con un solo programa anual resuelves las tres cosas.</p>
+</div></section>
+
+<section id="por-que"><div class="burst b-yel rv" style="width:260px;height:260px;right:-110px;bottom:40px;opacity:.9"></div><div class="spark s-red" style="width:56px;height:56px;right:6%;top:70px"></div><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">01</span><h2>Por qué este programa</h2><p>Cada charla responde a una necesidad concreta de tu empresa. Así, cada hora fuera del puesto de trabajo se convierte en una inversión.</p></div>
+<div class="why">
+<div class="wcard paper rev"><span class="pill bg-ob">Cumplimiento</span><h3>Obligaciones del empleador</h3><p>Acoso laboral, prevención de drogas y riesgos psicosociales: programas que la normativa laboral exige a empleadores con 10 o más trabajadores.</p></div>
+<div class="wcard paper rev"><span class="pill bg-fl">Calendario</span><h3>Fechas legales de pago</h3><p>Proyección de gastos personales, utilidades, décimo cuarto y décimo tercero: la charla llega justo cuando el trabajador recibe o declara su dinero.</p></div>
+<div class="wcard paper rev"><span class="pill bg-bi">Cultura</span><h3>Bienestar y cultura</h3><p>Metas, escucha, orgullo por lo que hace la empresa, prevención de estafas y seguridad personal.</p></div>
+</div>
+<p class="fuentes rev">Fuentes: Acuerdo Ministerial MDT-2025-102, Norma para la prevención y atención de casos de discriminación, violencia y acoso laboral en el sector privado, reformado por el Acuerdo Ministerial MDT-2025-186 (protocolo interno y programa de prevención de riesgos psicosociales para empleadores con 10 o más trabajadores) · Acuerdo Interministerial MDT-MSP-2019-038, programa de prevención integral del uso y consumo de drogas en espacios laborales · Código del Trabajo: utilidades, décimo tercero y décimo cuarto.</p>
+<div class="whynote rev"><img src="../images/seg-rights.webp" alt=""><p><b>Respaldo ante un control:</b> el Ministerio del Trabajo realiza controles aleatorios del cumplimiento del protocolo interno. El registro de asistencia firmado y el informe trimestral sirven como evidencia de la sensibilización que piden los programas obligatorios.</p></div>
+</div></section>
+
+<section id="calendario"><div class="spark s-yel" style="width:64px;height:64px;right:5%;top:60px;animation-delay:.6s"></div><div class="spark s-wht" style="width:34px;height:34px;left:4%;bottom:60px;animation-delay:1.6s"></div><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">02</span><h2>12 temas para todo el año</h2><p>Toca cada tarjeta para ver qué gana la empresa con cada charla. Filtra por tipo.</p></div>
+<div class="filters" role="group" aria-label="Filtrar charlas">
+<button class="fbtn on" data-f="all">Todas</button>
+<button class="fbtn" data-f="ob">Obligación del empleador</button>
+<button class="fbtn" data-f="fl">Fecha legal</button>
+<button class="fbtn" data-f="bi">Bienestar y cultura</button>
+</div>
+<div class="months" id="months"></div>
+<p style="color:var(--mut);font-size:13.5px;margin-top:22px">Las fechas exactas y el enfoque de cada charla se acuerdan con la empresa según sus necesidades. Los temas se pueden reordenar o reemplazar según lo que más necesite tu empresa.</p>
+</div></section>
+
+<section id="metodologia"><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">03</span><h2>Metodología: aprender haciendo</h2></div>
+<div class="mrow rev">
+<div><div class="q">Nadie aprende de finanzas mirando diapositivas. <em>Se aprende armando su propio presupuesto.</em></div><p style="color:#d9d5cc;margin-top:18px">Cada charla de hasta 90 minutos combina información clara con práctica. Dos facilitadores de Tinta Digital guían la sesión para que participen todos, también el personal operativo.</p></div>
+<div class="mart"><div class="burst b-teal" style="width:300px;height:300px;left:-20px;top:-10px;opacity:.9"></div><div class="spark s-yel" style="width:50px;height:50px;right:40px;bottom:30px"></div><img class="pc" style="z-index:1" src="../images/man-pc.webp" alt=""><img class="hand point" src="../images/hand.webp" alt=""></div>
+</div>
+<div class="steps">
+<div class="step rev"><div class="k">01</div><h3>Casos reales</h3><p>Situaciones del día a día del trabajo y de la vida de cada colaborador.</p></div>
+<div class="step rev"><div class="k">02</div><h3>Dinámicas en grupo</h3><p>Juegos de roles y retos cortos donde cada persona participa.</p></div>
+<div class="step rev"><div class="k">03</div><h3>Escucha al personal</h3><p>Al cierre, una ficha corta en papel recoge opiniones, dudas e inquietudes.</p></div>
+<div class="step rev"><div class="k">04</div><h3>Anonimato</h3><p>En acoso, drogas y salud mental los comentarios son anónimos y se presentan agrupados.</p></div>
+<div class="step rev"><div class="k">05</div><h3>Informe a la empresa</h3><p>Cada tres meses, un resumen de lo que el personal piensa y pide, para que la empresa pueda actuar.</p></div>
+</div>
+</div></section>
+
+<section id="incluye" style="padding-top:20px"><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">04</span><h2>Lo que recibe la empresa</h2></div>
+<div class="inc">
+<div class="ic rev"><div class="k">01</div><span class="b">Charla presencial</span><p>Hasta 90 minutos en las instalaciones de tu empresa, con 2 facilitadores.</p></div>
+<div class="ic rev"><div class="k">02</div><span class="b">Presentación propia</span><p>Diseño de Tinta Digital adaptado a la empresa.</p></div>
+<div class="ic rev"><div class="k">03</div><span class="b">Materiales</span><p>Guías o insumos para las dinámicas, según el enfoque de cada charla.</p></div>
+<div class="ic rev"><div class="k">04</div><span class="b">Registro de asistencia</span><p>Listado firmado, útil como respaldo ante el Ministerio del Trabajo.</p></div>
+<div class="ic rev"><div class="k">05</div><span class="b">Informe trimestral</span><p>Asistencia, avances e inquietudes del personal, cada tres meses.</p></div>
+<div class="ic rev"><div class="k">06</div><span class="b">Movilización</span><p>Traslado del equipo hasta tu empresa.</p></div>
+<div class="ic rev"><div class="k">07</div><span class="b">Precio fijo 2027</span><p>En el programa anual, el valor no cambia en todo el año.</p></div>
+<div class="ic rev"><div class="k">08</div><span class="b">Difusión en redes</span><p>Nota de cada charla en Tinta Digital, con autorización de la empresa.</p></div>
+</div>
+</div></section>
+
+<section id="formatos" style="padding-top:110px"><div class="burst b-red rv" style="width:340px;height:340px;right:-120px;bottom:30px;opacity:.85"></div><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">05</span><h2>Elige el formato para tu empresa</h2><p>Todos los formatos incluyen 2 facilitadores, materiales, registro de asistencia y difusión en redes. Valores en USD, más IVA.</p></div>
+<div class="plans">
+<div class="plan rev"><div class="pt">Charla individual</div><div class="pd">Para una fecha puntual o para conocer el método.</div><div class="pp"><small>USD</small> 900</div><div class="pu">por charla</div><ul><li>Un tema del catálogo</li><li>Hasta 90 minutos</li><li>Hasta 50 personas</li></ul><a class="btn" href="#contacto">Cotizar</a></div>
+<div class="plan star rev"><div class="sticker">El más<br>completo</div><div class="pt">Programa anual</div><div class="pd">12 charlas, una por mes, de enero a diciembre.</div><div class="pp"><small>USD</small> 750</div><div class="pu">por charla mensual</div><ul><li>Los 12 temas del año</li><li>Las 3 charlas de los programas obligatorios</li><li>Informe trimestral para la empresa</li><li>Precio fijo todo 2027</li><li>Pago mensual</li></ul><a class="btn" href="#contacto">Quiero el programa anual</a></div>
+<div class="plan rev"><div class="pt">Paquete cumplimiento</div><div class="pd">Las 3 charlas que acompañan los programas obligatorios.</div><div class="pp"><small>USD</small> 850</div><div class="pu">por charla</div><ul><li>Acoso laboral y discriminación</li><li>Prevención de drogas</li><li>Salud mental y riesgos psicosociales</li></ul><a class="btn" href="#contacto">Cotizar</a></div>
+</div>
+<div style="margin-top:56px"><div class="calc rev" style="max-width:640px;margin:0 auto">
+<h3>¿Cuánto es por trabajador?</h3>
+<p>Mueve la barra según cuántas personas asisten a cada charla.</p>
+<input type="range" id="ppl" min="20" max="50" value="50" aria-label="Asistentes por charla">
+<div class="row"><span class="b"><span id="pplv">50</span> asistentes</span></div>
+<div class="out">USD <span id="per">15</span></div>
+<div style="font-weight:700">por trabajador, por charla</div>
+<div class="sm">Con el programa anual, valor sin IVA.</div>
+</div></div>
+</div></section>
+
+<section id="tinta" style="padding-top:30px"><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">06</span><h2>Por qué Tinta Digital</h2><p>Somos un equipo de educomunicación: convertimos temas complejos en contenidos claros que la gente entiende y aplica.</p></div>
+<div class="creds">
+<div class="cred paper notape rev"><div class="n">+15</div><div class="l">años en comunicación de impacto</div></div>
+<div class="cred paper notape rev"><div class="n">+5</div><div class="l">años de educomunicación</div></div>
+<div class="cred paper notape rev"><div class="n">+180 mil</div><div class="l">seguidores en TikTok e Instagram</div></div>
+<div class="cred paper notape rev"><div class="n">2</div><div class="l">facilitadores en cada charla</div></div>
+</div>
+<div class="allies rev"><img src="../images/aliados.webp" alt="Organizaciones y empresas aliadas de Tinta Digital"></div>
+</div></section>
+
+<section id="condiciones" style="padding-top:30px"><div class="wrap">
+<div class="sec-h rev"><span class="sec-n">07</span><h2>Condiciones</h2></div>
+<div class="acc rev">
+<details open><summary>Duración y precio</summary><p>En el programa anual, el contrato es de 12 meses y el precio mensual se mantiene fijo todo el año. La forma de pago es mensual, al inicio de cada mes.</p></details>
+<details><summary>Ciudades</summary><p>Charlas presenciales en Quito y sus alrededores. Para otras ciudades, la movilización se cotiza aparte.</p></details>
+<details><summary>Tamaño del grupo</summary><p>Hasta 50 trabajadores por charla. Si la empresa necesita más sesiones el mismo mes, cada sesión adicional se cotiza aparte.</p></details>
+<details><summary>Reprogramación</summary><p>La empresa puede mover una charla avisando con al menos 48 horas de anticipación. Una charla cancelada con menos aviso se considera dictada.</p></details>
+<details><summary>Espacio y logística</summary><p>La empresa facilita la sala, el proyector y la convocatoria del personal.</p></details>
+<details><summary>Propiedad del contenido</summary><p>Las charlas, presentaciones y guías son creación y propiedad de Tinta Digital (Nevolun S.A.S. B.I.C.). La empresa recibe una licencia para usar los materiales de forma interna con su personal; no pueden venderse, editarse ni entregarse a terceros sin autorización escrita.</p></details>
+<details><summary>Confidencialidad</summary><p>La información interna que la empresa comparta para adaptar las charlas se usa solo para este programa.</p></details>
+</div>
+</div></section>
+
+<section style="padding-top:30px"><div class="wrap">
+<div class="gift rev" style="position:relative"><div class="spark s-yel" style="width:60px;height:60px;right:24px;top:-24px"></div><img src="../images/girl-smile.webp" alt=""><div><div class="b">Cortesía: la charla del mes, en redes</div><p>Con autorización de la empresa, Tinta Digital publica una nota de cada charla para que se vea el compromiso de tu empresa con su gente, ante una comunidad de más de 180 mil seguidores entre TikTok e Instagram.</p></div></div>
+</div></section>
+
+<section class="cta" id="contacto"><div class="burst b-yel" style="width:300px;height:300px;left:-100px;top:20px;opacity:.9"></div><div class="burst b-wht rv" style="width:180px;height:180px;right:-50px;top:160px;opacity:.85"></div><div class="spark s-red" style="width:60px;height:60px;left:22%;top:30px"></div><div class="wrap">
+<h2 class="rev">Empieza 2027<br><em>con tu equipo al día.</em></h2>
+<div class="nsteps rev">
+<div><b>1 · Conversamos</b>Una reunión corta para conocer a tu equipo y sus necesidades.</div>
+<div><b>2 · Propuesta a medida</b>Ajustamos los temas y el formato a tu empresa.</div>
+<div><b>3 · Primera charla</b>Arrancamos en el mes que elijas.</div>
+</div>
+<p style="color:#cfcac0;margin:-10px 0 24px">Cupos limitados por mes para cuidar la calidad de cada charla.</p><a class="btn" href="mailto:info@nevolun.la?subject=Programa%20de%20formaci%C3%B3n%20para%20colaboradores%202027">Agenda una reunión</a>
+<img class="phone floaty" src="../images/phone.webp" alt="">
+</div></section>
+
+<footer><div class="wrap">
+<img src="../images/logo-h.webp" alt="Tinta Digital">
+<div>Tinta Digital · Nevolun S.A.S. B.I.C. · <a href="mailto:info@nevolun.la">info@nevolun.la</a> · <a href="https://www.nevolun.la">www.nevolun.la</a> · @tintadigitaal</div>
+</div></footer>
+
+<script>
+const M=[
+["Enero","Mis metas como parte del equipo","bi","Colaboradores que definen sus objetivos de trabajo para el año y cómo cumplirlos desde su rol en la empresa."],
+["Febrero","Lidiando con mis finanzas","fl","Personal orientado para entregar a tiempo su proyección de gastos personales, con menos dudas y errores para talento humano."],
+["Marzo","Trabajo libre de acoso y discriminación","ob","Apoya la socialización del protocolo interno contra la discriminación, violencia y acoso laboral que exige la normativa."],
+["Abril","Utilidades con propósito","fl","Acompaña el pago de utilidades (hasta el 15 de abril): trabajadores que las usan mejor, con menos deudas y más tranquilidad."],
+["Mayo","Prevención del consumo de alcohol, tabaco y drogas","ob","Apoya la sensibilización del programa de prevención de drogas en espacios laborales."],
+["Junio","Salud mental en el trabajo","ob","Apoya el programa de prevención de riesgos psicosociales: equipos que reconocen el estrés y piden ayuda a tiempo."],
+["Julio","Cultura de escucha","bi","Mejor comunicación entre áreas y con los jefes: menos errores y menos conflictos."],
+["Agosto","Décimo cuarto y regreso a clases","fl","Acompaña el pago del décimo cuarto en la Sierra (hasta el 15 de agosto) y la temporada escolar de las familias."],
+["Septiembre","El orgullo de lo que hacemos","bi","Un equipo que conoce y valora lo que produce su empresa, y la representa mejor."],
+["Octubre","Estafas digitales y cuidado de mis datos","bi","Personal que cuida sus datos y los de la empresa frente a fraudes digitales."],
+["Noviembre","Seguridad personal: extorsión y prevención","bi","Colaboradores preparados para reconocer y actuar ante extorsiones."],
+["Diciembre","Finanzas con propósito","fl","Acompaña el pago del décimo tercero (hasta el 24 de diciembre) para cerrar el año con finanzas sanas."]];
+const T={ob:["Obligación del empleador","bg-ob"],fl:["Fecha legal","bg-fl"],bi:["Bienestar y cultura","bg-bi"]};
+const box=document.getElementById('months');
+M.forEach(m=>{const d=document.createElement('div');d.className='m rev';d.dataset.t=m[2];d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label',m[0]+': '+m[1]);
+d.innerHTML=`<div class="mi"><div class="face front"><div class="mo">${m[0]}</div><div class="ti">${m[1]}</div><span class="ty ${T[m[2]][1]}">${T[m[2]][0]}</span><div class="more">Toca para ver más ↻</div></div><div class="face back"><div class="mo2">${m[0]}</div><div class="lbl">Qué gana la empresa</div><p>${m[3]}</p></div></div>`;
+const t=()=>d.classList.toggle('flip');d.onclick=t;d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();t()}};box.appendChild(d)});
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('on'));b.classList.add('on');const f=b.dataset.f;document.querySelectorAll('.m').forEach(m=>m.classList.toggle('dim',f!=='all'&&m.dataset.t!==f))});
+const mq=document.getElementById('marq');const s=M.map(m=>`<span>${m[1]}</span>`).join('');mq.innerHTML=s+s;
+const ppl=document.getElementById('ppl');const up=()=>{document.getElementById('pplv').textContent=ppl.value;const v=750/ppl.value;document.getElementById('per').textContent=Number.isInteger(v)?v:v.toFixed(2)};ppl.oninput=up;up();
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
+document.querySelectorAll('.rev').forEach(el=>io?io.observe(el):el.classList.add('in'));
+</script>
+</body>
+</html>
