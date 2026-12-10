@@ -314,7 +314,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       </div>
       <div class="total" aria-live="polite">
         <small>Paquete integral · USD</small>
-        <div class="num">$12,800</div>
+        <div class="num">$12,900</div>
         <p class="note">No incluye impuestos. Oferta válida por 30 días.</p>
         <div class="seg" role="group" aria-label="Forma de pago">
           <button type="button" id="pay50" aria-pressed="true">50 % y 50 %</button>
@@ -412,7 +412,7 @@ const dl=a=>`<dl>${a.map(([x,y])=>`<dt>${x}</dt><dd>${y}</dd>`).join('')}</dl>`;
 const showP=i=>{const p=PR[i];tabs.querySelectorAll('.tab').forEach((b,j)=>b.setAttribute('aria-selected',j===i));pb.innerHTML=`<div><div class="num big">${p.k}</div><h3>${p.t}</h3><p class="lead">${p.s}</p><span class="when">${p.w}</span></div><div class="cols"><div><h4>${p.a}</h4>${dl(p.A)}</div><div><h4>${p.b}</h4>${dl(p.B)}</div><p class="deliver"><b>Entregable:</b> ${p.e}</p></div>`};
 tabs.addEventListener('click',e=>{const b=e.target.closest('.tab');if(b)showP(+b.id.slice(2))});
 showP(0);
-const TOTAL=12800,fmt=v=>'$'+v.toLocaleString('en-US');
+const TOTAL=12900,fmt=v=>'$'+v.toLocaleString('en-US');
 const plans={pay50:[['Al firmar',TOTAL/2],['Al entregar la estrategia, mes 3',TOTAL/2]],pay5:[1,2,3,4,5].map(m=>[`Cuota ${m}, mes ${m}`,TOTAL/5])};
 const showPay=id=>{['pay50','pay5'].forEach(k=>$(k).setAttribute('aria-pressed',k===id));$('plan').innerHTML=plans[id].map(([a,v])=>`<div class="pay"><span>${a}</span><b>${fmt(v)}</b></div>`).join('')};
 $('pay50').addEventListener('click',()=>showPay('pay50'));$('pay5').addEventListener('click',()=>showPay('pay5'));
