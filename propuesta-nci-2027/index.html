@@ -237,6 +237,19 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .scroll{overflow-x:auto}
 .cmp{min-width:560px}
 .cmp tr.pr td{font-family:"Bebas Neue",sans-serif;font-size:26px;color:var(--ink)}
+.vs{margin-top:40px;border-top:1px solid var(--ink)}
+.vh{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;padding:12px 0;font:500 13.5px/1.3 Inter,sans-serif;color:var(--soft);border-bottom:1px solid var(--line)}
+.vh span:last-child{color:var(--redink)}
+.vr{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;padding:18px 0;border-bottom:1px solid var(--line)}
+.vr p:first-child{color:var(--soft);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 60%,transparent)}
+.vr b{font:500 18px/1.35 Archivo,sans-serif;color:var(--ink)}
+.vr p:last-child{color:var(--soft)}
+@media(max-width:700px){.vh{display:none}.vr{grid-template-columns:1fr;gap:6px}}
+.comp{margin-top:44px;border-top:1px solid var(--line)}
+.ci{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.ci .num{font-size:40px;color:var(--redink)}
+.ci h3{font-size:20px;margin-bottom:6px}
+.ci p{color:var(--soft);max-width:78ch}
 .note2{margin-top:18px;color:var(--soft);font-size:14px;max-width:80ch}
 .harvl{margin-top:36px;padding:20px 22px;border-left:2px solid var(--red);background:var(--bg)}
 .harvl b{font-family:Archivo,sans-serif;font-weight:500}
@@ -245,13 +258,13 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .cond b{font:500 15px/1.35 Archivo,sans-serif;color:#fff}
 .cond span{color:#c8c8ce;font-size:15px}
 @media(max-width:860px){.cond div{grid-template-columns:1fr;gap:2px}}
-@media print{.nav{display:none}.band,.hero{break-inside:auto}#proposito,#planes,#equipo{break-before:page}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{.nav{display:none}.band,.hero{break-inside:auto}#objetivo,#propuesta,#planes,#equipo{break-before:page}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 </style>
 
 
 <nav class="nav" aria-label="Secciones"><div class="in">
   <div class="brand">TINTA <b>DIGITAL</b></div>
-  <div class="links"><a href="#contexto">Antecedentes</a><a href="#proposito">Propósito</a><a href="#angulos">Estrategia</a><a href="#planes">Planes</a><a href="#medicion">Medición</a><a href="#pasos">Condiciones</a></div>
+  <div class="links"><a href="#objetivo">Objetivo</a><a href="#angulos">La idea</a><a href="#propuesta">Propuesta</a><a href="#planes">Planes</a><a href="#pasos">Condiciones</a></div>
 </div></nav>
 
 <header class="hero" id="inicio">
@@ -263,8 +276,8 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
     </div>
     <div class="stats" aria-label="Claves de la propuesta">
       <div><div class="num">12</div><small>meses de acompañamiento</small></div>
-      <div><div class="num">3</div><small>planes según presupuesto</small></div>
-      <div><div class="num" style="color:var(--red)">5</div><small>canales de difusión, no solo uno</small></div>
+      <div><div class="num">6</div><small>ángulos por cada gran logro</small></div>
+      <div><div class="num" style="color:var(--red)">3</div><small>planes según presupuesto</small></div>
     </div>
   </div>
   <div class="hv" aria-hidden="true">
@@ -274,7 +287,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
         <line x1="260" y1="220" x2="260" y2="384"/><line x1="260" y1="220" x2="100" y2="320"/><line x1="260" y1="220" x2="100" y2="120"/>
       </g>
       <circle cx="260" cy="220" r="72" fill="#ff6363"/>
-      <text x="260" y="214" text-anchor="middle" fill="#0c0c0d" font-family="Bebas Neue, sans-serif" font-size="36" letter-spacing="1">1 HITO</text>
+      <text x="260" y="214" text-anchor="middle" fill="#0c0c0d" font-family="Bebas Neue, sans-serif" font-size="36" letter-spacing="1">1 LOGRO</text>
       <text x="260" y="240" text-anchor="middle" fill="#0c0c0d" font-size="11">de su organización</text>
       <g fill="#efefef" font-size="15" text-anchor="middle">
         <circle cx="260" cy="58" r="5" fill="#ff6363"/><text x="260" y="40">Ciencia</text>
@@ -292,13 +305,13 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <section class="band idx" aria-labelledby="idx-t" style="padding-bottom:0">
   <div class="wrap">
     <p class="label">Cómo leer esta propuesta</p>
-    <h2 id="idx-t">De lo que escuchamos a lo que haremos</h2>
+    <h2 id="idx-t">Del objetivo a los planes</h2>
     <div class="grid">
-      <a href="#contexto"><span class="num">01</span><b>Antecedentes</b><span>Lo que escuchamos</span></a>
-      <a href="#proposito"><span class="num">02</span><b>Propósito</b><span>Qué buscamos</span></a>
-      <a href="#angulos"><span class="num">03</span><b>Estrategia</b><span>Una historia, muchos ángulos</span></a>
-      <a href="#difusion"><span class="num">04</span><b>Difusión</b><span>Por dónde circula</span></a>
-      <a href="#planes"><span class="num">05</span><b>Planes</b><span>Qué incluye y cuánto cuesta</span></a>
+      <a href="#contexto"><span class="num">01</span><b>Punto de partida</b><span>Lo que escuchamos</span></a>
+      <a href="#objetivo"><span class="num">02</span><b>Objetivo</b><span>Qué queremos lograr</span></a>
+      <a href="#angulos"><span class="num">03</span><b>La idea</b><span>Una historia, muchos ángulos</span></a>
+      <a href="#propuesta"><span class="num">04</span><b>Propuesta</b><span>Qué incluye el acompañamiento</span></a>
+      <a href="#planes"><span class="num">05</span><b>Planes</b><span>Qué incluye cada uno y cuánto cuesta</span></a>
       <a href="#medicion"><span class="num">06</span><b>Medición</b><span>Cómo sabremos que funciona</span></a>
       <a href="#equipo"><span class="num">07</span><b>Equipo</b><span>Quiénes lo hacemos</span></a>
       <a href="#pasos"><span class="num">08</span><b>Condiciones</b><span>Cómo empezamos</span></a>
@@ -308,26 +321,32 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 
 <section class="band" id="contexto" aria-labelledby="ctx-t">
   <div class="wrap">
-    <p class="label">01 · Antecedentes · Lo que escuchamos</p>
-    <h2 id="ctx-t">Un trabajo enorme que merece su propio espacio</h2>
-    <p class="lead" style="margin-top:18px">Naturaleza y Cultura Internacional trabaja en todo el país, con oficinas en el sur, Cuenca y Pastaza: áreas de conservación con gobiernos locales, la Plataforma Amazónica, el corredor transfronterizo con Perú y el bosque seco. Estos son los retos que nos compartieron.</p>
+    <p class="label">01 · Punto de partida · Lo que escuchamos</p>
+    <h2 id="ctx-t">Un trabajo enorme que no siempre se ve</h2>
+    <p class="lead" style="margin-top:18px">Naturaleza y Cultura Internacional trabaja en todo el país: áreas de conservación con gobiernos locales, la Plataforma Amazónica, el corredor transfronterizo con Perú y el bosque seco. Estos son los retos que nos compartieron.</p>
     <div class="plist">
       <div class="pi"><h3>Crédito propio</h3><p>Logros como la ampliación del Parque Nacional Podocarpus se comunican sin que se vea el apoyo técnico y financiero de la organización.</p></div>
       <div class="pi"><h3>Llegar tarde</h3><p>Hay que esperar el anuncio oficial. Cuando sale la versión ampliada, los medios ya cubrieron la noticia y no la quieren repetir.</p></div>
       <div class="pi"><h3>Lejos de Quito</h3><p>Los medios nacionales se mueven desde Quito, y el equipo está en el territorio.</p></div>
       <div class="pi"><h3>Lenguaje técnico</h3><p>El material es riguroso, pero necesita llegar a más gente sin perder la voz de los especialistas.</p></div>
-      <div class="pi"><h3>Recursos limitados</h3><p>El presupuesto de comunicación es acotado y el equipo interno tiene una carga alta.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band objs" id="proposito" aria-labelledby="obj-t">
+<section class="band objs" id="objetivo" aria-labelledby="obj-t">
   <div class="wrap">
-    <p class="label">02 · Propósito · Qué buscamos</p>
-    <h2 id="obj-t">Tres resultados para 2027</h2>
+    <p class="label">02 · Objetivo · Qué queremos lograr</p>
+    <h2 id="obj-t">Que el país conozca lo que cambia gracias a Naturaleza y Cultura</h2>
+    <p class="lead" style="margin-top:18px">No se trata de contar más lo que la organización hace, sino lo que logra. Los medios no publican una actividad; publican un cambio que le importa a la gente.</p>
+    <div class="vs">
+      <div class="vh"><span>Hoy se cuenta</span><span>Proponemos contar</span></div>
+      <div class="vr"><p>Se amplió el Parque Nacional Podocarpus.</p><p><b>Los últimos Podocarpus, árboles de hasta 47 metros, quedan protegidos.</b> Así se logró y quiénes lo hicieron posible.</p></div>
+      <div class="vr"><p>Se declara un área de conservación en Orellana.</p><p><b>Pueblos y nacionalidades decidieron en consulta cómo proteger su bosque</b>, en un proceso participativo de casi dos años.</p></div>
+      <div class="vr"><p>Se realizó el Festival de las Abejas Nativas.</p><p><b>Por qué las abejas nativas de Puyango importan para el bosque y para quienes viven de él.</b></p></div>
+    </div>
     <div class="og">
-      <div class="oc"><h3>Que se reconozca su aporte</h3><p>Más historias donde Naturaleza y Cultura aparece con nombre propio, sin entrar en disputa con el Ministerio, los gobiernos locales ni los cooperantes.</p></div>
-      <div class="oc"><h3>Que la historia no caduque</h3><p>Pasar de una noticia que se publica una vez a una historia que se cuenta durante semanas, desde enfoques que los medios todavía no han cubierto.</p></div>
+      <div class="oc"><h3>Crédito propio</h3><p>Más historias donde Naturaleza y Cultura aparece con nombre propio como parte del logro, sin entrar en disputa con el Ministerio, los gobiernos locales ni los cooperantes.</p></div>
+      <div class="oc"><h3>Historias que no caducan</h3><p>Pasar de una noticia que se publica una vez a una historia que se cuenta durante semanas, desde enfoques que los medios todavía no han cubierto.</p></div>
       <div class="oc"><h3>Llegar a más gente</h3><p>Sumar a periodistas, organizaciones sociales, activistas y audiencias jóvenes, además de los medios tradicionales.</p></div>
     </div>
   </div>
@@ -336,39 +355,40 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <section class="band dark" id="angulos" aria-labelledby="ang-t">
   <div class="wrap">
     <div class="rhead">
-      <div><p class="label">03 · Estrategia · Una historia, muchos ángulos</p><h2 id="ang-t">Cuando el Ministerio da la noticia, nosotros contamos lo que nadie contó</h2></div>
-      <p class="lead">Cada logro de Naturaleza y Cultura tiene varias historias dentro. Las preparamos antes del anuncio y las movemos después, cada una hacia el medio y la audiencia que le corresponde. Ejemplo con la ampliación del Parque Nacional Podocarpus; seleccione un ángulo.</p>
+      <div><p class="label">03 · La idea · Una historia, muchos ángulos</p><h2 id="ang-t">Cuando sale la noticia oficial, nosotros contamos lo que nadie contó</h2></div>
+      <p class="lead">Cada gran logro de Naturaleza y Cultura tiene varias historias dentro. En lugar de enviar un mismo boletín a todos, cada ángulo se escribe para el medio y la audiencia que le corresponde. Así los medios reciben algo nuevo aunque ya hayan cubierto el anuncio. Ejemplo con la ampliación del Parque Nacional Podocarpus; seleccione un ángulo.</p>
     </div>
     <div class="track" role="tablist" aria-label="Ángulos" id="stations"></div>
     <div class="sd" id="stdetail" role="tabpanel" aria-live="polite"></div>
     <div class="tl3">
-      <div><span class="num">ANTES DEL ANUNCIO</span><h3>Preparar</h3><p>Con su equipo elegimos los ángulos, preparamos textos, fotos y vocerías, y validamos los datos. Nada sale antes del anuncio oficial.</p></div>
+      <div><span class="num">ANTES DEL ANUNCIO</span><h3>Preparar</h3><p>Con su equipo elegimos los ángulos, escribimos las notas y validamos los datos. Nada sale antes del anuncio oficial.</p></div>
       <div><span class="num">EL DÍA DEL ANUNCIO</span><h3>Estar listos</h3><p>Naturaleza y Cultura publica su versión ampliada el mismo día y enviamos el ángulo principal a los medios.</p></div>
       <div><span class="num">LAS SEMANAS SIGUIENTES</span><h3>Mantenerla viva</h3><p>Los demás ángulos salen escalonados hacia otros medios, aliados y redes. La historia sigue cuando la noticia oficial ya pasó.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="difusion" aria-labelledby="dif-t">
+<section class="band" id="propuesta" aria-labelledby="prop-t">
   <div class="wrap">
-    <p class="label">04 · Difusión · Por dónde circula</p>
-    <h2 id="dif-t">Cinco canales, no solo uno</h2>
-    <p class="lead" style="margin-top:18px">El acompañamiento no se limita a lo que publica Tinta Digital. Cada historia se piensa para el canal donde más impacto tiene.</p>
-    <div class="eco">
-      <div class="oc"><h3>Canales de Naturaleza y Cultura</h3><p>Piezas listas para su web y sus redes, con su voz institucional.</p></div>
-      <div class="oc"><h3>Tinta Digital</h3><p>Más de 180 mil seguidores entre TikTok e Instagram, sobre todo audiencias jóvenes.</p></div>
-      <div class="oc"><h3>Red de periodistas</h3><p>Periodistas ambientales y de territorio que reciben historias con enfoques nuevos.</p></div>
-      <div class="oc"><h3>Sociedad civil y activistas</h3><p>Organizaciones, colectivos juveniles, universidades y activistas que replican y amplifican.</p></div>
-      <div class="oc"><h3>Medios nacionales</h3><p>Gestión desde Quito para notas, entrevistas y columnas de opinión.</p></div>
+    <p class="label">04 · Propuesta · Qué incluye el acompañamiento</p>
+    <h2 id="prop-t">Cinco componentes que trabajan juntos</h2>
+    <p class="lead" style="margin-top:18px">Cada plan combina estos componentes en distinta cantidad. Así es cada uno.</p>
+    <div class="comp">
+      <div class="ci"><span class="num">01</span><div><h3>Piezas para sus canales</h3><p>Carruseles, artículos para web, notas o guiones de video corto, listos para que Naturaleza y Cultura publique en su web y sus redes con su voz institucional. Convertimos el material técnico en historias claras.</p></div></div>
+      <div class="ci"><span class="num">02</span><div><h3>Publicación en Tinta Digital y red de aliados</h3><p>Una historia publicada en Tinta Digital, con más de 180 mil seguidores entre TikTok e Instagram, y compartida con nuestra red de periodistas, organizaciones de la sociedad civil, colectivos juveniles y activistas que la replican.</p></div></div>
+      <div class="ci"><span class="num">03</span><div><h3>Base de medios y periodistas</h3><p>Un mapa de medios y periodistas activos que cubren ambiente, Amazonía, agua y territorio, con el contacto y el tema que le interesa a cada uno. Es la base a la que se envían las historias.</p></div></div>
+      <div class="ci"><span class="num">04</span><div><h3>Historia del mes para medios</h3><p>Además de los grandes logros, cada mes elegimos una historia del trabajo cotidiano, por ejemplo las abejas nativas de Puyango, y la enviamos con enfoque periodístico a los medios de la base que cubren ese tema.</p></div></div>
+      <div class="ci"><span class="num">05</span><div><h3>Paquete de ángulos</h3><p>Para cada gran logro: un mapa con los 6 ángulos, 6 notas cortas escritas para distintos tipos de medio, envío segmentado y calendario antes, durante y después del anuncio. Incluye publicaciones aseguradas en Tinta Digital y medios aliados.</p></div></div>
     </div>
+    <p class="note2">En todos los planes: una reunión mensual de planificación, adaptación del lenguaje técnico, gráfica que respeta la identidad de Naturaleza y Cultura y reporte mensual con enlaces y métricas. Trabajamos con herramientas de inteligencia artificial para producir con agilidad, siempre con revisión editorial y validación de datos con su equipo.</p>
   </div>
 </section>
 
 <section class="band objs" id="planes" aria-labelledby="pl-t">
   <div class="wrap">
-    <p class="label">05 · Planes · Qué incluye y cuánto cuesta</p>
-    <h2 id="pl-t">Tres planes, pensados para el presupuesto de una organización</h2>
-    <p class="lead" style="margin-top:18px">Cada plan tiene volúmenes mensuales claros. Valores mensuales en USD, netos, más IVA, con precio fijo durante 2027. Seleccione un plan.</p>
+    <p class="label">05 · Planes · Qué incluye cada uno y cuánto cuesta</p>
+    <h2 id="pl-t">Tres planes; cada uno incluye todo lo del anterior</h2>
+    <p class="lead" style="margin-top:18px">Volúmenes mensuales claros, en USD, netos, más IVA y con precio fijo durante 2027. Seleccione un plan para ver qué gana con él.</p>
     <div class="tabs" role="tablist" aria-label="Planes" id="ptabs"></div>
     <div class="prod" id="pbody" role="tabpanel" aria-live="polite"></div>
     <div class="scroll" style="margin-top:56px">
@@ -376,18 +396,17 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
         <thead><tr><th>Comparación</th><th>Contenidos</th><th>Esencial</th><th>Integral</th></tr></thead>
         <tbody>
           <tr><td>Piezas al mes para sus canales</td><td>4</td><td>4</td><td>6</td></tr>
-          <tr><td>Historia al mes en Tinta Digital y red de aliados</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-          <tr><td>Planificación editorial mensual</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
-          <tr><td>Hitos con estrategia de varios ángulos</td><td>—</td><td>1 por trimestre</td><td>2 por trimestre</td></tr>
-          <tr><td>Relaciones con medios desde Quito</td><td>—</td><td class="ok">✓</td><td class="ok">✓ prioritaria</td></tr>
-          <tr><td>Columnas de opinión para especialistas</td><td>—</td><td>1 por trimestre</td><td>1 al mes</td></tr>
-          <tr><td>Preparación de voceros y taller de lenguaje claro</td><td>—</td><td>—</td><td class="ok">✓ semestral</td></tr>
+          <tr><td>Publicaciones al mes en Tinta Digital y red de aliados</td><td>1</td><td>1</td><td>2</td></tr>
+          <tr><td>Base de medios y periodistas activos</td><td>—</td><td>25</td><td>35</td></tr>
+          <tr><td>Historia del mes enviada a medios</td><td>—</td><td>1 al mes</td><td>2 al mes</td></tr>
+          <tr><td>Paquetes de ángulos para grandes logros</td><td>—</td><td>4 al año</td><td>6 al año</td></tr>
+          <tr><td>Publicaciones aseguradas por paquete</td><td>—</td><td>3</td><td>3</td></tr>
           <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td><td>Mensual y trimestral de prensa</td></tr>
           <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$1,090</td><td>$1,490</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note2">Las piezas pueden ser carruseles, artículos para web, notas de prensa, guiones o videos cortos, según lo que pida cada historia. Trabajamos con herramientas de inteligencia artificial para producir con agilidad, siempre con revisión editorial y validación de datos con su equipo.</p>
+    <p class="note2">Las publicaciones aseguradas son en Tinta Digital y medios aliados. En los demás medios gestionamos el envío y el seguimiento; la decisión de publicar es de cada editor.</p>
   </div>
 </section>
 
@@ -399,7 +418,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
     <div class="mg">
       <div>
         <div class="mrow"><b>Crédito propio</b><span>Notas y menciones en medios que nombran el aporte de Naturaleza y Cultura.</span></div>
-        <div class="mrow"><b>Gestión de prensa</b><span>Historias enviadas, entrevistas gestionadas, columnas y notas publicadas.</span></div>
+        <div class="mrow"><b>Gestión de prensa</b><span>Historias enviadas, medios contactados y notas publicadas.</span></div>
       </div>
       <div>
         <div class="mrow"><b>Alcance</b><span>Personas alcanzadas e interacciones en sus canales, en Tinta Digital y en los aliados.</span></div>
@@ -426,10 +445,10 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   <div class="wrap">
     <p class="label">08 · Condiciones y próximos pasos · Quito, Ecuador</p>
     <div class="two">
-      <h2 id="pasos-t">Que 2027 sea el año en que el país conozca su trabajo</h2>
+      <h2 id="pasos-t">Que 2027 sea el año en que el país conozca lo que logran</h2>
       <ol class="steps">
         <li><span class="num">1</span><span>Elegir el plan según el presupuesto de 2027</span></li>
-        <li><span class="num">2</span><span>Definir juntos los hitos del primer trimestre</span></li>
+        <li><span class="num">2</span><span>Definir juntos los grandes logros del primer trimestre</span></li>
         <li><span class="num">3</span><span>Arrancar en enero</span></li>
       </ol>
     </div>
@@ -437,7 +456,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <div><b>Duración y precio</b><span>Contrato de 12 meses, de enero a diciembre de 2027, con valor mensual fijo.</span></div>
       <div><b>Forma de pago</b><span>Mensual, con factura al inicio de cada mes, por transferencia a Nevolun S.A.S. B.I.C.</span></div>
       <div><b>Valores netos</b><span>Valores más IVA. Si Naturaleza y Cultura actúa como agente de retención, la base de la factura se ajusta para mantener el valor neto.</span></div>
-      <div><b>Volúmenes</b><span>Las piezas y gestiones de cada mes se planifican en la reunión mensual y no se acumulan de un mes a otro.</span></div>
+      <div><b>Volúmenes</b><span>Las piezas y envíos de cada mes se planifican en la reunión mensual y no se acumulan de un mes a otro. Los paquetes de ángulos se usan cuando haya un gran logro que contar.</span></div>
       <div><b>Adicionales</b><span>Coberturas en territorio, viáticos y producciones fuera del plan se cotizan aparte, con tarifa preferente.</span></div>
       <div><b>Validez</b><span>Propuesta válida por 30 días.</span></div>
     </div>
@@ -448,17 +467,17 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <script>
 {
 const ST=[
- {n:'1',t:'Ciencia',m:'Medios de ciencia y ambiente',d:'El dato que nadie ha contado: según Naturaleza y Cultura, en la zona ampliada están los últimos remanentes de Podocarpus, árboles que llegan a medir hasta 47 metros.',l:['Nota o reportaje corto con el especialista','Fotos y datos validados por su equipo']},
- {n:'2',t:'Agua',m:'Medios locales y regionales',d:'Qué significa la ampliación para las fuentes de agua y para las personas que viven cerca del parque.',l:['Historia explicativa en lenguaje claro','Mapa o gráfico sencillo para medios y redes']},
- {n:'3',t:'Personas',m:'Crónica y medios independientes',d:'Quiénes hicieron posible la ampliación: técnicos, guardaparques, comunidades y gobiernos locales.',l:['Crónica o perfil','Testimonios en video corto']},
- {n:'4',t:'Territorio',m:'Medios de economía y gobiernos locales',d:'Qué cambia para el territorio: gestión, oportunidades y el trabajo conjunto con el Ministerio y los gobiernos locales.',l:['Nota de contexto','Entrevista con vocería institucional']},
- {n:'5',t:'Opinión',m:'Espacios de opinión',d:'Una columna firmada por un especialista de Naturaleza y Cultura sobre por qué importa conservar y conectar estos bosques.',l:['Redacción de la columna con el especialista','Gestión de publicación en medios nacionales']},
- {n:'6',t:'Juventud',m:'Redes, colectivos y universidades',d:'La misma historia en lenguaje cercano, para audiencias jóvenes que comparten y se movilizan.',l:['Carrusel o video en Tinta Digital','Envío a colectivos juveniles y universidades']}
+ {n:'1',t:'Ciencia',m:'Medios de ciencia y ambiente',d:'El dato que nadie ha contado: según Naturaleza y Cultura, en la zona ampliada están los últimos remanentes de Podocarpus, árboles que llegan a medir hasta 47 metros.',l:['Objetivo: posicionar el rigor técnico de la organización','Nota con datos validados por su equipo y fotos']},
+ {n:'2',t:'Agua',m:'Medios locales y regionales del sur',d:'Qué significa la ampliación para las fuentes de agua y para las personas que viven cerca del parque.',l:['Objetivo: mostrar el beneficio directo para la gente','Nota explicativa con un gráfico sencillo']},
+ {n:'3',t:'Personas',m:'Medios independientes y crónica',d:'Quiénes hicieron posible la ampliación: técnicos, guardaparques, comunidades y gobiernos locales.',l:['Objetivo: dar rostro al trabajo de la organización','Crónica corta con testimonios']},
+ {n:'4',t:'Territorio',m:'Medios de economía y gobiernos locales',d:'Qué cambia para el territorio y cómo se trabajó junto al Ministerio y los gobiernos locales.',l:['Objetivo: reforzar el rol de aliado técnico, sin disputar el anuncio','Nota de contexto']},
+ {n:'5',t:'Opinión',m:'Espacios de opinión y análisis',d:'Una reflexión de un especialista de Naturaleza y Cultura sobre por qué importa conservar y conectar estos bosques.',l:['Objetivo: posicionar a la organización como referente','Texto de análisis redactado con el especialista']},
+ {n:'6',t:'Juventud',m:'Redes, colectivos y universidades',d:'La misma historia en lenguaje cercano, para audiencias jóvenes que comparten y se movilizan.',l:['Objetivo: llegar a nuevas audiencias','Carrusel o video en Tinta Digital y envío a colectivos']}
 ];
 const PR=[
- {k:'01',t:'Contenidos',tag:'',p:'690',s:'Historias propias cada mes y difusión en una red de aliados.',f:'Para empezar a tener presencia constante con un presupuesto acotado.',L:[['4 piezas al mes','para sus canales: carruseles, artículos, notas o guiones, según la historia.'],['1 historia al mes en Tinta Digital','enviada también a nuestra red de periodistas, organizaciones sociales y activistas.'],['Planificación editorial','una reunión mensual para elegir historias y fechas.'],['Lenguaje claro','adaptamos el material técnico sin perder el rigor.'],['Reporte mensual','con enlaces y métricas.']]},
- {k:'02',t:'Esencial',tag:'Recomendado',p:'1,090',s:'Contenidos más relaciones públicas: la estrategia de varios ángulos en marcha.',f:'Para que los medios nacionales empiecen a contar su trabajo con nombre propio.',L:[['Todo lo del plan Contenidos','4 piezas al mes, historia en Tinta Digital y red de aliados.'],['1 hito por trimestre con varios ángulos','preparado antes del anuncio oficial y movido en las semanas siguientes.'],['Relaciones con medios desde Quito','mapeo de periodistas y envío de una historia al mes con un enfoque nuevo.'],['Entrevistas y columnas','gestión de entrevistas con sus especialistas y una columna de opinión por trimestre.'],['Informe trimestral de prensa','además del reporte mensual.']]},
- {k:'03',t:'Integral',tag:'',p:'1,490',s:'Un equipo de comunicación externo trabajando junto al suyo todo el año.',f:'Para los años con muchos hitos o anuncios importantes.',L:[['Todo lo del plan Esencial',''],['6 piezas al mes','incluido un video corto editado.'],['2 hitos por trimestre con varios ángulos','y relaciones con medios prioritarias.'],['1 columna de opinión al mes','redactada con sus especialistas.'],['Voceros y lenguaje claro','preparación de especialistas para entrevistas y un taller semestral para el equipo técnico.']]}
+ {k:'01',t:'Contenidos',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['1 publicación al mes en Tinta Digital','compartida con nuestra red de periodistas, organizaciones y activistas.'],['Planificación mensual','y reporte con enlaces y métricas.']]},
+ {k:'02',t:'Esencial',tag:'Recomendado',p:'1,090',s:'Todo lo del plan Contenidos, más gestión de medios y paquetes de ángulos.',f:'Lo que gana frente a Contenidos: sus historias llegan a los medios, y sus grandes logros se cuentan con nombre propio desde varios ángulos.',L:[['Todo lo del plan Contenidos','4 piezas al mes y 1 publicación en Tinta Digital.'],['Base de 25 medios y periodistas activos','mapeados por tema.'],['Historia del mes','enviada a los medios de la base que cubren ese tema.'],['4 paquetes de ángulos al año','uno por trimestre, para sus grandes logros.'],['3 publicaciones aseguradas por paquete','en Tinta Digital y medios aliados, además del envío a toda la base.'],['Informe trimestral de prensa','además del reporte mensual.']]},
+ {k:'03',t:'Integral',tag:'',p:'1,490',s:'Todo lo del plan Esencial, con más volumen para años con muchos logros.',f:'Lo que gana frente a Esencial: más piezas, más medios y más grandes logros contados durante el año.',L:[['6 piezas al mes','para sus canales.'],['2 publicaciones al mes en Tinta Digital','y red de aliados.'],['Base de 35 medios y periodistas activos',''],['2 historias del mes','enviadas a medios.'],['6 paquetes de ángulos al año','uno cada dos meses, con 3 publicaciones aseguradas cada uno.']]}
 ];
 const stations=document.getElementById('stations'),sd=document.getElementById('stdetail');
 ST.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.setAttribute('role','tab');b.innerHTML=`<span class="num">${s.n}</span><b>${s.t}</b><em>${s.m}</em>`;b.onclick=()=>showSt(i);stations.appendChild(b)});
