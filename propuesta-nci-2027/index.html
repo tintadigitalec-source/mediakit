@@ -241,7 +241,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 #stations{grid-template-columns:repeat(6,minmax(0,1fr))}
 @media(max-width:860px){#stations{grid-template-columns:minmax(0,1fr)}.hv{order:2;min-height:320px}.hero .txt{order:1}}
 .scroll{overflow-x:auto}
-.cmp{min-width:560px}
+.cmp{min-width:440px}
 .cmp tr.pr td{font-family:"Bebas Neue",sans-serif;font-size:26px;color:var(--ink)}
 .vs{margin-top:40px;border-top:1px solid var(--ink)}
 .vh{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;padding:12px 0;font:500 13.5px/1.3 Inter,sans-serif;color:var(--soft);border-bottom:1px solid var(--line)}
@@ -256,7 +256,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .ci .num{font-size:40px;color:var(--redink)}
 .ci h3{font-size:20px;margin-bottom:6px}
 .ci p{color:var(--soft);max-width:78ch}
-.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.choose{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
 .choose div{border-top:1px solid var(--ink);padding-top:16px}
 .choose b{display:block;font:500 13.5px/1.3 Inter,sans-serif;color:var(--redink);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
 .choose span{color:var(--soft);font-size:15px}
@@ -302,7 +302,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
     <div class="stats" aria-label="Claves de la propuesta">
       <div><div class="num">12</div><small>meses de acompañamiento</small></div>
       <div><div class="num">6</div><small>ángulos por cada gran logro</small></div>
-      <div><div class="num" style="color:var(--red)">3</div><small>planes según presupuesto</small></div>
+      <div><div class="num" style="color:var(--red)">2</div><small>planes según presupuesto</small></div>
     </div>
   </div>
   <div class="photo">
@@ -408,28 +408,27 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   <div class="wrap">
     <p class="label">05 · Planes · Qué incluye cada uno y cuánto cuesta</p>
     <h2 id="pl-t">Elijan hasta dónde quieren llegar en 2027</h2>
-    <p class="lead" style="margin-top:18px">Cada plan incluye todo lo del anterior. Volúmenes mensuales claros, en USD, netos, más IVA y con precio fijo durante 2027. Seleccione un plan para ver qué gana con él.</p>
+    <p class="lead" style="margin-top:18px">El segundo plan incluye todo lo del primero. Volúmenes mensuales claros, en USD, netos, más IVA y con precio fijo durante 2027. Seleccione un plan para ver qué gana con él.</p>
     <div class="tabs" role="tablist" aria-label="Planes" id="ptabs"></div>
     <div class="prod" id="pbody" role="tabpanel" aria-live="polite"></div>
     <div class="scroll" style="margin-top:56px">
       <table class="pk cmp">
-        <thead><tr><th>Comparación</th><th>Contenidos</th><th>Esencial</th><th>Integral</th></tr></thead>
+        <thead><tr><th>Comparación</th><th>Manejo digital</th><th>Manejo digital + medios</th></tr></thead>
         <tbody>
-          <tr><td>Piezas al mes para sus canales</td><td>4</td><td>4</td><td>6</td></tr>
-          <tr><td>Publicaciones al mes en Tinta Digital y red de aliados</td><td>1</td><td>1</td><td>2</td></tr>
-          <tr><td>Base de medios y periodistas activos</td><td>—</td><td>25</td><td>35</td></tr>
-          <tr><td>Historia del mes enviada a medios</td><td>—</td><td>1 al mes</td><td>2 al mes</td></tr>
-          <tr><td>Paquetes de ángulos para grandes logros</td><td>—</td><td>4 al año</td><td>6 al año</td></tr>
-          <tr><td>Publicaciones aseguradas por paquete</td><td>—</td><td>3</td><td>3</td></tr>
-          <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td><td>Mensual y trimestral de prensa</td></tr>
-          <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$1,090</td><td>$1,490</td></tr>
+          <tr><td>Piezas al mes para sus canales</td><td>4</td><td>4</td></tr>
+          <tr><td>Publicaciones al mes en Tinta Digital y red de aliados</td><td>1</td><td>1</td></tr>
+          <tr><td>Base de medios y periodistas activos</td><td>—</td><td>25</td></tr>
+          <tr><td>Historia del mes enviada a medios</td><td>—</td><td>1 al mes</td></tr>
+          <tr><td>Paquetes de ángulos para grandes logros</td><td>—</td><td>4 al año</td></tr>
+          <tr><td>Publicaciones aseguradas por paquete</td><td>—</td><td>3</td></tr>
+          <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td></tr>
+          <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$1,090</td></tr>
         </tbody>
       </table>
     </div>
     <div class="choose">
-      <div><b>Contenidos</b><span>si hoy lo urgente es tener historias claras y constantes en sus propios canales.</span></div>
-      <div><b>Esencial</b><span>si el reto principal es que los medios cuenten sus logros con nombre propio. Es el que resuelve lo que nos compartieron.</span></div>
-      <div><b>Integral</b><span>si 2027 trae muchos anuncios importantes y necesitan más volumen todo el año.</span></div>
+      <div><b>Manejo digital</b><span>si hoy lo urgente es tener historias claras y constantes en sus propios canales.</span></div>
+      <div><b>Manejo digital + medios</b><span>si el reto principal es que los medios cuenten sus logros con nombre propio. Es el que resuelve lo que nos compartieron.</span></div>
     </div>
     <p class="note2">Las publicaciones aseguradas son en Tinta Digital y medios aliados. En los demás medios gestionamos el envío y el seguimiento; la decisión de publicar es de cada editor.</p>
   </div>
@@ -474,7 +473,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <div>
         <h2 id="pasos-t">Que 2027 sea el año en que el país conozca lo que logran</h2>
         <p class="cmsg">Naturaleza y Cultura ya hace lo más difícil: conservar bosques, agua y territorios junto a las comunidades. Lo que queremos es que eso también se sepa. Nos encantaría acompañarles en 2027 como parte de su equipo: conocemos los temas, conocemos a los medios y sabemos contar historias que la gente entiende y comparte.</p>
-        <p class="cmsg">Les recomendamos el plan <strong>Esencial</strong>: es el que mejor equilibra presupuesto y alcance, y desde el primer mes pone a una base de medios a trabajar con sus historias.</p>
+        <p class="cmsg">Les recomendamos el plan <strong>Manejo digital + medios</strong>: es el que mejor equilibra presupuesto y alcance, y desde el primer mes pone a una base de medios a trabajar con sus historias.</p>
       </div>
       <ol class="steps">
         <li><span class="num">1</span><span>Elegir el plan según el presupuesto de 2027</span></li>
@@ -507,9 +506,8 @@ const ST=[
  {n:'6',t:'Juventud',m:'Redes, colectivos y universidades',d:'La misma historia en lenguaje cercano, para audiencias jóvenes que comparten y se movilizan.',l:['Objetivo: llegar a nuevas audiencias','Carrusel o video en Tinta Digital y envío a colectivos']}
 ];
 const PR=[
- {k:'01',t:'Contenidos',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['1 publicación al mes en Tinta Digital','compartida con nuestra red de periodistas, organizaciones y activistas.'],['Planificación mensual','y reporte con enlaces y métricas.']]},
- {k:'02',t:'Esencial',tag:'Recomendado',p:'1,090',s:'Todo lo del plan Contenidos, más gestión de medios y paquetes de ángulos.',f:'Lo que gana frente a Contenidos: sus historias llegan a los medios, y sus grandes logros se cuentan con nombre propio desde varios ángulos.',L:[['Todo lo del plan Contenidos','4 piezas al mes y 1 publicación en Tinta Digital.'],['Base de 25 medios y periodistas activos','mapeados por tema.'],['Historia del mes','enviada a los medios de la base que cubren ese tema.'],['4 paquetes de ángulos al año','uno por trimestre, para sus grandes logros.'],['3 publicaciones aseguradas por paquete','en Tinta Digital y medios aliados, además del envío a toda la base.'],['Informe trimestral de prensa','además del reporte mensual.']]},
- {k:'03',t:'Integral',tag:'',p:'1,490',s:'Todo lo del plan Esencial, con más volumen para años con muchos logros.',f:'Lo que gana frente a Esencial: más piezas, más medios y más grandes logros contados durante el año.',L:[['6 piezas al mes','para sus canales.'],['2 publicaciones al mes en Tinta Digital','y red de aliados.'],['Base de 35 medios y periodistas activos',''],['2 historias del mes','enviadas a medios.'],['6 paquetes de ángulos al año','uno cada dos meses, con 3 publicaciones aseguradas cada uno.']]}
+ {k:'01',t:'Manejo digital',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['1 publicación al mes en Tinta Digital','compartida con nuestra red de periodistas, organizaciones y activistas.'],['Planificación mensual','y reporte con enlaces y métricas.']]},
+ {k:'02',t:'Manejo digital + medios',tag:'Recomendado',p:'1,090',s:'Todo lo del manejo digital, más el envío de sus historias a medios y paquetes de ángulos.',f:'Lo que gana frente al manejo digital: sus historias llegan a los medios, y sus grandes logros se cuentan con nombre propio desde varios ángulos.',L:[['Todo lo del manejo digital','4 piezas al mes y 1 publicación en Tinta Digital.'],['Base de 25 medios y periodistas activos','mapeados por tema.'],['Historia del mes','enviada a los medios de la base que cubren ese tema.'],['4 paquetes de ángulos al año','uno por trimestre, para sus grandes logros.'],['3 publicaciones aseguradas por paquete','en Tinta Digital y medios aliados, además del envío a toda la base.'],['Informe trimestral de prensa','además del reporte mensual.']]}
 ];
 const stations=document.getElementById('stations'),sd=document.getElementById('stdetail');
 ST.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.setAttribute('role','tab');b.innerHTML=`<span class="num">${s.n}</span><b>${s.t}</b><em>${s.m}</em>`;b.onclick=()=>showSt(i);stations.appendChild(b)});
