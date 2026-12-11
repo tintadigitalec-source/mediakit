@@ -250,6 +250,11 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .ci .num{font-size:40px;color:var(--redink)}
 .ci h3{font-size:20px;margin-bottom:6px}
 .ci p{color:var(--soft);max-width:78ch}
+.choose{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
+.choose div{border-top:1px solid var(--ink);padding-top:16px}
+.choose b{display:block;font:500 13.5px/1.3 Inter,sans-serif;color:var(--redink);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+.choose span{color:var(--soft);font-size:15px}
+@media(max-width:860px){.choose{grid-template-columns:1fr}}
 .note2{margin-top:18px;color:var(--soft);font-size:14px;max-width:80ch}
 .harvl{margin-top:36px;padding:20px 22px;border-left:2px solid var(--red);background:var(--bg)}
 .harvl b{font-family:Archivo,sans-serif;font-weight:500}
@@ -273,6 +278,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <p class="label">Propuesta de acompañamiento de comunicación · 2027</p>
       <h1>Una historia, <strong>muchos ángulos</strong></h1>
       <p class="client">Naturaleza y Cultura Internacional</p>
+      <p class="lead" style="margin-top:18px;color:#c8c8ce">Para que cada logro de su organización llegue a los medios, a sus aliados y a la gente, con nombre propio y a tiempo.</p>
     </div>
     <div class="stats" aria-label="Claves de la propuesta">
       <div><div class="num">12</div><small>meses de acompañamiento</small></div>
@@ -287,7 +293,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
         <line x1="260" y1="220" x2="260" y2="384"/><line x1="260" y1="220" x2="100" y2="320"/><line x1="260" y1="220" x2="100" y2="120"/>
       </g>
       <circle cx="260" cy="220" r="72" fill="#ff6363"/>
-      <text x="260" y="214" text-anchor="middle" fill="#0c0c0d" font-family="Bebas Neue, sans-serif" font-size="36" letter-spacing="1">1 LOGRO</text>
+      <text x="260" y="214" text-anchor="middle" fill="#0c0c0d" font-family="Bebas Neue, sans-serif" font-size="34" textLength="112" lengthAdjust="spacingAndGlyphs">1 LOGRO</text>
       <text x="260" y="240" text-anchor="middle" fill="#0c0c0d" font-size="11">de su organización</text>
       <g fill="#efefef" font-size="15" text-anchor="middle">
         <circle cx="260" cy="58" r="5" fill="#ff6363"/><text x="260" y="40">Ciencia</text>
@@ -330,6 +336,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <div class="pi"><h3>Lejos de Quito</h3><p>Los medios nacionales se mueven desde Quito, y el equipo está en el territorio.</p></div>
       <div class="pi"><h3>Lenguaje técnico</h3><p>El material es riguroso, pero necesita llegar a más gente sin perder la voz de los especialistas.</p></div>
     </div>
+    <p class="lead" style="margin-top:28px;color:var(--ink)">Lo que no se cuenta no se ve: ni ante el país, ni ante los aliados y cooperantes que hacen posible el trabajo.</p>
   </div>
 </section>
 
@@ -371,8 +378,8 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <section class="band" id="propuesta" aria-labelledby="prop-t">
   <div class="wrap">
     <p class="label">04 · Propuesta · Qué incluye el acompañamiento</p>
-    <h2 id="prop-t">Cinco componentes que trabajan juntos</h2>
-    <p class="lead" style="margin-top:18px">Cada plan combina estos componentes en distinta cantidad. Así es cada uno.</p>
+    <h2 id="prop-t">Lo que recibe Naturaleza y Cultura</h2>
+    <p class="lead" style="margin-top:18px">Cinco componentes que trabajan juntos. Cada plan los combina en distinta cantidad.</p>
     <div class="comp">
       <div class="ci"><span class="num">01</span><div><h3>Piezas para sus canales</h3><p>Carruseles, artículos para web, notas o guiones de video corto, listos para que Naturaleza y Cultura publique en su web y sus redes con su voz institucional. Convertimos el material técnico en historias claras.</p></div></div>
       <div class="ci"><span class="num">02</span><div><h3>Publicación en Tinta Digital y red de aliados</h3><p>Una historia publicada en Tinta Digital, con más de 180 mil seguidores entre TikTok e Instagram, y compartida con nuestra red de periodistas, organizaciones de la sociedad civil, colectivos juveniles y activistas que la replican.</p></div></div>
@@ -387,8 +394,8 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <section class="band objs" id="planes" aria-labelledby="pl-t">
   <div class="wrap">
     <p class="label">05 · Planes · Qué incluye cada uno y cuánto cuesta</p>
-    <h2 id="pl-t">Tres planes; cada uno incluye todo lo del anterior</h2>
-    <p class="lead" style="margin-top:18px">Volúmenes mensuales claros, en USD, netos, más IVA y con precio fijo durante 2027. Seleccione un plan para ver qué gana con él.</p>
+    <h2 id="pl-t">Elijan hasta dónde quieren llegar en 2027</h2>
+    <p class="lead" style="margin-top:18px">Cada plan incluye todo lo del anterior. Volúmenes mensuales claros, en USD, netos, más IVA y con precio fijo durante 2027. Seleccione un plan para ver qué gana con él.</p>
     <div class="tabs" role="tablist" aria-label="Planes" id="ptabs"></div>
     <div class="prod" id="pbody" role="tabpanel" aria-live="polite"></div>
     <div class="scroll" style="margin-top:56px">
@@ -406,6 +413,11 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
         </tbody>
       </table>
     </div>
+    <div class="choose">
+      <div><b>Contenidos</b><span>si hoy lo urgente es tener historias claras y constantes en sus propios canales.</span></div>
+      <div><b>Esencial</b><span>si el reto principal es que los medios cuenten sus logros con nombre propio. Es el que resuelve lo que nos compartieron.</span></div>
+      <div><b>Integral</b><span>si 2027 trae muchos anuncios importantes y necesitan más volumen todo el año.</span></div>
+    </div>
     <p class="note2">Las publicaciones aseguradas son en Tinta Digital y medios aliados. En los demás medios gestionamos el envío y el seguimiento; la decisión de publicar es de cada editor.</p>
   </div>
 </section>
@@ -414,7 +426,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   <div class="wrap">
     <p class="label">06 · Medición · Cómo sabremos que funciona</p>
     <h2 id="med-t">Indicadores para la dirección ejecutiva</h2>
-    <p class="lead" style="margin-top:18px">Las metas con cifras se fijan con ustedes al cerrar el primer trimestre.</p>
+    <p class="lead" style="margin-top:18px">Cada trimestre, un informe que la dirección ejecutiva puede leer en cinco minutos. Las metas con cifras se fijan con ustedes al cerrar el primer trimestre.</p>
     <div class="mg">
       <div>
         <div class="mrow"><b>Crédito propio</b><span>Notas y menciones en medios que nombran el aporte de Naturaleza y Cultura.</span></div>
