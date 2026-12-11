@@ -392,7 +392,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <div class="ci"><span class="num">01</span><div><h3>Piezas para sus canales</h3><p>Carruseles, artículos para web, notas o guiones de video corto, listos para que Naturaleza y Cultura publique en su web y sus redes con su voz institucional. Convertimos el material técnico en historias claras.</p></div></div>
       <div class="ci"><span class="num">02</span><div><h3>Publicación en Tinta Digital y red de aliados</h3><p>Una historia publicada en Tinta Digital, con más de 180 mil seguidores entre TikTok e Instagram, y compartida con nuestra red de periodistas, organizaciones de la sociedad civil, colectivos juveniles y activistas que la replican.</p></div></div>
       <div class="ci"><span class="num">03</span><div><h3>Base de medios y periodistas</h3><p>Un mapa de medios y periodistas activos que cubren ambiente, Amazonía, agua y territorio, con el contacto y el tema que le interesa a cada uno. Es la base a la que se envían las historias.</p></div></div>
-      <div class="ci"><span class="num">04</span><div><h3>Historia del mes para medios</h3><p>Además de los grandes logros, cada mes elegimos una historia del trabajo cotidiano, por ejemplo las abejas nativas de Puyango, y la enviamos con enfoque periodístico a los medios de la base que cubren ese tema.</p></div></div>
+      <div class="ci"><span class="num">04</span><div><h3>Historia del mes para medios</h3><p>Además de los grandes logros, cada mes elegimos una historia del trabajo cotidiano, por ejemplo las abejas nativas de Puyango, la redactamos como boletín de prensa y la enviamos a los medios de la base que cubren ese tema.</p></div></div>
       <div class="ci"><span class="num">05</span><div><h3>Paquete de ángulos</h3><p>Para cada gran logro: un mapa con los 6 ángulos, 6 notas cortas escritas para distintos tipos de medio, envío segmentado y calendario antes, durante y después del anuncio. Incluye publicaciones aseguradas en Tinta Digital y medios aliados.</p></div></div>
     </div>
     <p class="note2">En todos los planes: una reunión mensual de planificación, adaptación del lenguaje técnico, gráfica que respeta la identidad de Naturaleza y Cultura y reporte mensual con enlaces y métricas. Trabajamos con herramientas de inteligencia artificial para producir con agilidad, siempre con revisión editorial y validación de datos con su equipo.</p>
@@ -415,14 +415,14 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
       <table class="pk cmp">
         <thead><tr><th>Comparación</th><th>Manejo digital</th><th>Manejo digital + medios</th></tr></thead>
         <tbody>
-          <tr><td>Piezas al mes para sus canales</td><td>4</td><td>4</td></tr>
+          <tr><td>Piezas al mes para sus canales</td><td>4</td><td>5</td></tr>
           <tr><td>Publicaciones al mes en Tinta Digital y red de aliados</td><td>1</td><td>1</td></tr>
           <tr><td>Base de medios y periodistas activos</td><td>—</td><td>25</td></tr>
-          <tr><td>Historia del mes enviada a medios</td><td>—</td><td>1 al mes</td></tr>
+          <tr><td>Historia del mes con boletín de prensa, enviada a medios</td><td>—</td><td>1 al mes</td></tr>
           <tr><td>Paquetes de ángulos para grandes logros</td><td>—</td><td>4 al año</td></tr>
           <tr><td>Publicaciones aseguradas por paquete</td><td>—</td><td>3</td></tr>
           <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td></tr>
-          <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$1,090</td></tr>
+          <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$890</td></tr>
         </tbody>
       </table>
     </div>
@@ -507,7 +507,7 @@ const ST=[
 ];
 const PR=[
  {k:'01',t:'Manejo digital',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['1 publicación al mes en Tinta Digital','compartida con nuestra red de periodistas, organizaciones y activistas.'],['Planificación mensual','y reporte con enlaces y métricas.']]},
- {k:'02',t:'Manejo digital + medios',tag:'Recomendado',p:'1,090',s:'Todo lo del manejo digital, más el envío de sus historias a medios y paquetes de ángulos.',f:'Lo que gana frente al manejo digital: sus historias llegan a los medios, y sus grandes logros se cuentan con nombre propio desde varios ángulos.',L:[['Todo lo del manejo digital','4 piezas al mes y 1 publicación en Tinta Digital.'],['Base de 25 medios y periodistas activos','mapeados por tema.'],['Historia del mes','enviada a los medios de la base que cubren ese tema.'],['4 paquetes de ángulos al año','uno por trimestre, para sus grandes logros.'],['3 publicaciones aseguradas por paquete','en Tinta Digital y medios aliados, además del envío a toda la base.'],['Informe trimestral de prensa','además del reporte mensual.']]}
+ {k:'02',t:'Manejo digital + medios',tag:'Recomendado',p:'890',s:'Todo lo del manejo digital, más el envío de sus historias a medios y paquetes de ángulos.',f:'Lo que gana frente al manejo digital: sus historias llegan a los medios, y sus grandes logros se cuentan con nombre propio desde varios ángulos.',L:[['5 piezas al mes','para su web y redes, una más que en el manejo digital.'],['1 publicación al mes en Tinta Digital','compartida con nuestra red de periodistas, organizaciones y activistas.'],['Base de 25 medios y periodistas activos','mapeados por tema.'],['Historia del mes con boletín de prensa','enviada a los medios de la base que cubren ese tema.'],['4 paquetes de ángulos al año','uno por trimestre, para sus grandes logros.'],['3 publicaciones aseguradas por paquete','en Tinta Digital y medios aliados, además del envío a toda la base.'],['Informe trimestral de prensa','además del reporte mensual.']]}
 ];
 const stations=document.getElementById('stations'),sd=document.getElementById('stdetail');
 ST.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.setAttribute('role','tab');b.innerHTML=`<span class="num">${s.n}</span><b>${s.t}</b><em>${s.m}</em>`;b.onclick=()=>showSt(i);stations.appendChild(b)});
