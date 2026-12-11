@@ -205,6 +205,30 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .lchip img{height:34px;width:auto;display:block}
 .lchip span{font:500 13px/1 Inter,sans-serif;color:#62626a}
 .hero h1{font-size:clamp(36px,4.4vw,60px)}
+.hero .photo img{object-position:60% 50%}
+.rto{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:48px}
+.rto .oc{border-color:#fff}
+.rto .oc h3{font-size:clamp(24px,2.4vw,30px);font-weight:300}
+.rto .oc p{color:#c8c8ce}
+.rto .big{font-family:"Bebas Neue",sans-serif;font-size:clamp(64px,7vw,96px);line-height:.9;color:var(--red);margin:18px 0 6px}
+.src{color:#8d8d95!important;font-size:12.5px;margin-top:10px}
+.bridge{margin-top:48px;padding-top:28px;border-top:1px solid #2e2e33;font:300 clamp(22px,2.4vw,30px)/1.3 Archivo,sans-serif;max-width:40ch}
+.bridge strong{font-weight:600}
+.tphotos{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;margin-top:44px}
+.tphotos figure{margin:0;position:relative;overflow:hidden}
+.tphotos img{width:100%;height:100%;object-fit:cover;display:block}
+.tphotos figcaption{position:absolute;left:0;bottom:0;right:0;padding:24px 14px 10px;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent);color:#fff;font-size:13px}
+.tphotos .wide{grid-column:1/-1;aspect-ratio:1200/371}
+.tphotos .a{aspect-ratio:4/3}
+.hv2{background:var(--black);color:#fff;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;justify-content:flex-end}
+.hv2 .num{font-size:clamp(56px,6vw,84px);color:var(--red)}
+.hv2 h3{font-size:clamp(24px,2.4vw,30px);font-weight:300;margin:8px 0 10px}
+.hv2 p{color:#c8c8ce}
+.cred{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:44px}
+.cred div{border-top:1px solid var(--ink);padding-top:16px}
+.cred .num{font-size:clamp(40px,4vw,54px);color:var(--redink)}
+.cred b{display:block;font:500 16px/1.3 Archivo,sans-serif;margin-top:6px}
+.cred span{color:var(--soft);font-size:14px}
 .kitg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:48px}
 .kitc figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:#151517}
 .kitc img{width:100%;height:100%;object-fit:cover;display:block}
@@ -215,14 +239,18 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .spec div+div{padding-left:16px;border-left:1px solid var(--line)}
 .spec .num{font-size:clamp(40px,4vw,54px);color:var(--redink)}
 .spec small{display:block;color:var(--soft);font-size:14px;line-height:1.4;margin-top:6px}
+.ejes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,4vw,48px);margin-top:44px}
+.eje{border-top:1px solid #2e2e33;padding:22px 0 26px}
+.eje .tag{font:600 12px/1 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.eje h3{font-size:24px;font-weight:400;margin:10px 0;color:#fff}
+.eje p{color:#c8c8ce;font-size:15px}
+.eje.new{background:color-mix(in srgb,var(--red) 12%,transparent);border-top:2px solid var(--red);padding:22px 20px 26px;margin-top:-1px}
 .pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,3vw,36px);margin-top:48px}
 .pil figure{margin:0 0 18px;aspect-ratio:3/2;overflow:hidden}
 .pil img{width:100%;height:100%;object-fit:cover;display:block}
-.pil .num{font-size:34px;color:var(--red)}
+.pil .num{font-size:34px;color:var(--redink)}
 .pil h3{font-size:22px;font-weight:400;margin:6px 0 10px}
-.pil p{color:#c8c8ce;font-size:15px}
-.pil .why{margin-top:12px;padding-top:12px;border-top:1px solid #2e2e33;color:#a9a9b0;font-size:14px}
-.pil .why b{color:#fff;font-weight:500}
+.pil p{color:var(--soft);font-size:15px}
 .aud{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start;margin-top:48px}
 .aud figure{margin:0;aspect-ratio:4/5;overflow:hidden}
 .aud figure img{width:100%;height:100%;object-fit:cover;display:block}
@@ -240,16 +268,19 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .cal b{display:block;font:500 17px/1.3 Archivo,sans-serif;margin:8px 0 6px;color:#fff}
 .cal span{color:#a9a9b0;font-size:14.5px}
 .cal .hl .num{color:#fff;background:var(--red);display:inline-block;padding:2px 8px}
+.give{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,48px)}
+.give h4{font:600 12px/1.3 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--redink);margin:22px 0 4px}
 .incl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.incl li{padding:13px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px}
+.incl li{padding:11px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:24px minmax(0,1fr);gap:6px;font-size:15px}
 .incl li::before{content:"✓";color:var(--redink);font-weight:600}
 .ipl{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,6vw,96px);align-items:center}
-.ipl figure{margin:0;position:relative}
+.ipl figure{margin:0}
 .ipl figure img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
 .ipl figcaption{font-size:13px;color:var(--soft);margin-top:10px}
-@media(max-width:960px){.kitg{grid-template-columns:repeat(2,minmax(0,1fr))}.pil,.ben{grid-template-columns:repeat(2,minmax(0,1fr))}.cal{grid-template-columns:1fr}.cal div+div{padding-left:0;border-left:0;border-top:1px solid #2e2e33}.cal div{padding-bottom:16px}}
-@media(max-width:860px){.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec div:nth-child(3){padding-left:0;border-left:0}.aud,.ipl{grid-template-columns:1fr}}
-@media(max-width:560px){.kitg,.pil,.ben{grid-template-columns:1fr}.pres td:first-child{width:auto}.pres tr{display:grid}.pres td{padding:6px 0}.pres td:first-child{padding-top:16px}.pres th:last-child{display:none}}
+.inv2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:start;margin-top:40px}
+@media(max-width:960px){.kitg{grid-template-columns:repeat(2,minmax(0,1fr))}.pil,.ben,.ejes,.cred{grid-template-columns:repeat(2,minmax(0,1fr))}.cal{grid-template-columns:1fr}.cal div+div{padding-left:0;border-left:0;border-top:1px solid #2e2e33}.cal div{padding-bottom:16px}.inv2{grid-template-columns:1fr}}
+@media(max-width:860px){.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec div:nth-child(3){padding-left:0;border-left:0}.aud,.ipl,.rto{grid-template-columns:1fr}.tphotos{grid-template-columns:1fr}}
+@media(max-width:560px){.kitg,.pil,.ben,.ejes,.cred,.give{grid-template-columns:1fr}.pres td:first-child{width:auto}.pres tr{display:grid}.pres td{padding:6px 0}.pres td:first-child{padding-top:16px}.pres th:last-child{display:none}}
 @media print{.nav{display:none}}
 .close .bgp{opacity:.12}
 .close::before{background:linear-gradient(90deg,var(--black) 35%,rgba(12,12,13,.85))}
@@ -257,79 +288,80 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 
 <nav class="nav" aria-label="Secciones"><div class="in">
   <span class="brand">TINTA <b>DIGITAL</b></span>
-  <div class="links"><a href="#tinta">Quiénes somos</a><a href="#box">Tinta Box</a><a href="#pilares">Pilares</a><a href="#audiencias">Audiencias</a><a href="#injectplast">Para Injectplast</a><a href="#inversion">Inversión</a></div>
+  <div class="links"><a href="#tinta">Quiénes somos</a><a href="#reto">El reto</a><a href="#box">Tinta Box</a><a href="#ejes">Ejes</a><a href="#injectplast">Para Injectplast</a><a href="#inversion">Inversión</a></div>
 </div></nav>
 
 <header class="hero" id="inicio">
   <div class="txt">
     <div>
-      <div class="lchip"><span>Propuesta de auspicio para</span><img src="img/logo.png" alt="Injectplast"></div>
-      <p class="label">Tinta Box · Edición 001 · Marzo 2027</p>
-      <h1>Que la próxima generación entienda <strong>lo que Injectplast hace con el plástico.</strong></h1>
-      <p class="lead" style="margin-top:20px;color:#c8c8ce">Tinta Box es un kit editorial para tener en las manos: pensar, jugar y desconectarse de la pantalla. Les invitamos a ser la aliada fundadora de su primera edición.</p>
+      <div class="lchip"><span>Preparado para</span><img src="img/logo.png" alt="Injectplast"></div>
+      <h1>¿Y si la generación que más vive en la pantalla <strong>entendiera de verdad lo que pasa con el plástico que bota?</strong></h1>
+      <p class="lead" style="margin-top:20px;color:#c8c8ce">Los jóvenes reciben más información que nunca, pero en fragmentos de segundos. Y temas que les tocan todos los días, como el reciclaje, siguen siendo un misterio.</p>
     </div>
-    <div class="stats" aria-label="La edición en cifras">
-      <div><div class="num">1,500</div><small>Tinta Box impresas</small></div>
-      <div><div class="num">50</div><small>páginas de revista, más cuatro piezas</small></div>
-      <div><div class="num" style="color:var(--red)">1</div><small>sola marca de plásticos y reciclaje</small></div>
+    <div class="stats" aria-label="El problema en cifras">
+      <div><div class="num">627 mil</div><small>toneladas de residuos plásticos al año en Ecuador</small></div>
+      <div><div class="num" style="color:var(--red)">≈ 8 %</div><small>vuelve a la cadena productiva</small></div>
+      <div><div class="num">48 mil</div><small>toneladas recuperan los recicladores de base</small></div>
     </div>
+    <p class="src" style="margin-top:-28px;color:#8d8d95;font-size:12px">Fuente: Plataforma Nacional de Acción por los Plásticos (NPAP Ecuador), vía revista Vistazo.</p>
   </div>
   <div class="photo">
-    <img src="img/hero.webp" alt="Carpeta contenedora de la Tinta Box">
-    <span class="cap">La carpeta que guarda todo el kit</span>
+    <img src="img/t-puce.webp" alt="Jóvenes en un taller de Tinta Digital en la PUCE">
+    <span class="cap">Jóvenes en un taller de Tinta Digital</span>
   </div>
 </header>
 
-<section class="band idx" aria-labelledby="idx-t" style="padding-bottom:0">
+<section class="band" id="tinta" aria-labelledby="tinta-t">
   <div class="wrap">
-    <p class="label">En esta propuesta</p>
-    <h2 id="idx-t">De quiénes somos a cómo empezamos</h2>
-    <div class="grid">
-      <a href="#tinta"><span class="num">01</span><b>Quiénes somos</b><span>Tinta Digital</span></a>
-      <a href="#box"><span class="num">02</span><b>Tinta Box</b><span>Qué es y qué trae</span></a>
-      <a href="#pilares"><span class="num">03</span><b>Pilares</b><span>Qué tendrá y por qué</span></a>
-      <a href="#audiencias"><span class="num">04</span><b>Audiencias</b><span>A quién llega</span></a>
-      <a href="#injectplast"><span class="num">05</span><b>Aquí debería estar Injectplast</b><span>Lo que gana su marca</span></a>
-      <a href="#presencia"><span class="num">06</span><b>Presencia de marca</b><span>Dónde aparece</span></a>
-      <a href="#calendario"><span class="num">07</span><b>Calendario</b><span>Del sí al lanzamiento</span></a>
-      <a href="#inversion"><span class="num">08</span><b>Inversión</b><span>Valor y forma de pago</span></a>
+    <div class="rhead" style="margin-bottom:0">
+      <div><p class="label">01 · Quiénes somos</p><h2 id="tinta-t">Tinta Digital: comunicación que educa</h2></div>
+      <p class="lead">Somos una empresa ecuatoriana de educomunicación. Unimos ciencias sociales, pedagogía, tecnología y creatividad para explicar temas complejos de forma que la gente los entienda y los use.</p>
+    </div>
+    <div class="tphotos">
+      <figure class="wide"><img src="img/t-team.webp" alt="Equipo de Tinta Digital en el set de TintaCast"><figcaption>Nuestro equipo en el set de TintaCast</figcaption></figure>
+      
+      <div class="hv2"><span class="num">2025</span><h3>De Ecuador a Harvard</h3><p>Nuestra metodología fue invitada a Harvard para compartir cómo hacemos que las personas entiendan y apliquen lo que aprenden: creatividad, nuevas narrativas y pedagogía.</p></div>
+      <figure class="a"><img src="img/t-unicef.webp" alt="Equipo de Tinta Digital con UNICEF"><figcaption>Con UNICEF, en la entrega de un proyecto conjunto</figcaption></figure>
+    </div>
+    <div class="cred">
+      <div><span class="num">+15</span><b>Organizaciones aliadas</b><span>que han confiado en nuestra metodología.</span></div>
+      <div><span class="num">149 mil</span><b>Comunidad</b><span>personas en nuestra comunidad, con más de 5 millones de audiencia digital.</span></div>
+      <div><span class="num">+20</span><b>Provincias</b><span>del Ecuador donde hemos llevado talleres y proyectos.</span></div>
+      <div><span class="num">UNICEF</span><b>Aliados</b><span>organismos de cooperación, universidades como la PUCE y empresas.</span></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="tinta" aria-labelledby="tinta-t">
-  <div class="wrap ctx">
-    <figure>
-      <img src="img/s06.webp" alt="Doble página de análisis de la Tinta Box">
-      <figcaption>Así explicamos temas complejos: claro, visual y sin dar nada por hecho.</figcaption>
-    </figure>
-    <div>
-      <p class="label">01 · Quiénes somos</p>
-      <h2 id="tinta-t">Tinta Digital: comunicación que educa</h2>
-      <p class="lead">Somos una empresa ecuatoriana de educomunicación. Unimos ciencias sociales, pedagogía, tecnología y creatividad para explicar temas complejos de forma que la gente los entienda y los use.</p>
-      <div class="plist">
-        <div class="pi"><h3>Harvard, 2025</h3><p>Nuestra metodología fue invitada a Harvard para compartir cómo hacemos que las personas entiendan y apliquen lo que aprenden.</p></div>
-        <div class="pi"><h3>Comunidad</h3><p>149 mil personas en nuestra comunidad y más de 5 millones de audiencia digital.</p></div>
-        <div class="pi"><h3>Trayectoria</h3><p>Proyectos en más de 20 provincias del Ecuador, con aliados como UNICEF, organismos de cooperación, universidades y empresas.</p></div>
-      </div>
+<section class="band dark" id="reto" aria-labelledby="reto-t">
+  <div class="wrap">
+    <p class="label">02 · El reto</p>
+    <h2 id="reto-t">Dos problemas que se cruzan</h2>
+    <div class="rto">
+      <div class="oc"><h3>Una generación que vive en la pantalla</h3><p>Cuesta detenerse, entender a fondo y formarse una opinión propia. El contenido rápido informa, pero rara vez enseña a pensar.</p></div>
+      <div class="oc"><h3>Un material que pocos entienden</h3><p>El reciclaje existe, pero la gente no sabe cómo funciona ni por qué un producto reciclado se ve distinto. Sin entenderlo, es difícil valorarlo y exigirlo.</p></div>
     </div>
+    <p class="bridge">Nuestra respuesta: un objeto para pensar sin pantalla, <strong>con espacio para contar cómo renace el plástico.</strong></p>
   </div>
 </section>
+
+
+
+
 
 <section class="band objs" id="box" aria-labelledby="box-t">
   <div class="wrap">
-    <p class="label">02 · Tinta Box</p>
+    <p class="label">03 · Nuestra solución: la Tinta Box</p>
     <h2 id="box-t">No es una revista. Es un kit para tener entre las manos.</h2>
-    <p class="lead" style="margin-top:18px;max-width:64ch">Una caja de ideas que se abre, se lee, se juega y se guarda. Cada edición trae cinco piezas que conviven en una carpeta coleccionable. Su lema lo resume: <b>great for your brain</b>.</p>
+    <p class="lead" style="margin-top:18px;max-width:64ch">Una caja de ideas que se abre, se lee, se juega y se guarda. Cada edición trae varias piezas que conviven en una carpeta coleccionable. Su lema lo resume: <b>great for your brain</b>.</p>
     <div class="kitg">
-      <div class="kitc"><figure><img src="img/kit.webp" alt="Carpeta abierta con bolsillos"></figure><h3>La carpeta</h3><p>Contenedor de cartón con bolsillos: guarda el kit y se colecciona.</p></div>
-      <div class="kitc"><figure><img src="img/rev.webp" alt="Portada de la revista"></figure><h3>La revista</h3><p>50 páginas de análisis, historias, juegos y retos.</p></div>
-      <div class="kitc"><figure><img src="img/fan.webp" alt="Fanzine de misiones"></figure><h3>El fanzine</h3><p>Misiones prácticas sobre inteligencia artificial e innovación.</p></div>
-      <div class="kitc"><figure><img src="img/stk.webp" alt="Lámina de stickers"></figure><h3>Los stickers</h3><p>Frases e ideas para llevar a la laptop, el cuaderno o la botella.</p></div>
-      <div class="kitc"><figure><img src="img/game.webp" alt="Juego de la revista"></figure><h3>La tarjeta</h3><p>Una pieza coleccionable que invita a actuar fuera de la pantalla.</p></div>
+      <div class="kitc"><figure><img src="img/hero.webp" alt="Carpeta de la Tinta Box"></figure><h3>La carpeta</h3><p>Contenedor de cartón con bolsillos: guarda todo el kit y se colecciona.</p></div>
+      <div class="kitc"><figure><img src="img/rev.webp" alt="Portada de la revista"></figure><h3>La revista</h3><p>Más de 50 páginas de análisis, historias, juegos y retos.</p></div>
+      <div class="kitc"><figure><img src="img/fan.webp" alt="Fanzine"></figure><h3>El fanzine</h3><p>Misiones prácticas sobre inteligencia artificial e innovación.</p></div>
+      <div class="kitc"><figure><img src="img/stk.webp" alt="Lámina de stickers"></figure><h3>Los stickers</h3><p>Frases e ideas para la laptop, el cuaderno o la botella.</p></div>
+      <div class="kitc"><figure><img src="img/kit.webp" alt="Carpeta abierta con tarjeta y stickers"></figure><h3>La tarjeta y la carta</h3><p>Piezas sueltas de bienvenida para guardar o regalar.</p></div>
     </div>
     <div class="spec">
-      <div><div class="num">1,500</div><small>kits en la Edición 001, con meta de 2,000</small></div>
+      <div><div class="num">3,000</div><small>ejemplares en la Edición 001</small></div>
       <div><div class="num">USD 12</div><small>precio al público, pensado para jóvenes</small></div>
       <div><div class="num">3</div><small>ciudades: Quito, Guayaquil y Cuenca, más venta en línea</small></div>
       <div><div class="num">Marzo</div><small>de 2027: lanzamiento con aliados, clientes y comunidad</small></div>
@@ -337,33 +369,48 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   </div>
 </section>
 
-<section class="band dark" id="pilares" aria-labelledby="pil-t">
+<section class="band dark" id="ejes" aria-labelledby="ejes-t">
   <div class="wrap">
     <div class="rhead">
-      <div><p class="label">03 · Pilares · Qué tendrá y por qué</p><h2 id="pil-t">Cuatro pilares para pensar mejor</h2></div>
-      <p class="lead">Cada página de la Tinta Box responde a uno de estos pilares. No es entretenimiento suelto: es una forma de aprender que se queda.</p>
+      <div><p class="label">04 · Ejes temáticos · Qué va a tener</p><h2 id="ejes-t">Temas que importan, explicados para jóvenes</h2></div>
+      <p class="lead">Son los mismos ejes con los que Tinta trabaja todos los días en sus plataformas, ahora en papel.</p>
     </div>
-    <div class="pil">
-      <div><figure><img src="img/s02.webp" alt=""></figure><span class="num">01</span><h3>Analizar</h3><p>Explicaciones claras de los temas que mueven al país y al mundo.</p><p class="why"><b>Por qué:</b> en tiempos de exceso de información, entender es una ventaja.</p></div>
-      <div><figure><img src="img/s21.webp" alt=""></figure><span class="num">02</span><h3>Jugar</h3><p>Tests, retos y juegos que convierten el contenido en experiencia.</p><p class="why"><b>Por qué:</b> lo que se aprende haciendo se recuerda.</p></div>
-      <div><figure><img src="img/s27.webp" alt=""></figure><span class="num">03</span><h3>Innovar</h3><p>Tecnología, inteligencia artificial y nuevas formas de producir y emprender.</p><p class="why"><b>Por qué:</b> la próxima generación necesita entender cómo cambia el mundo.</p></div>
-      <div><figure><img src="img/s17.webp" alt=""></figure><span class="num">04</span><h3>Desconectar</h3><p>Un objeto físico que invita a soltar el celular por un rato.</p><p class="why"><b>Por qué:</b> menos scroll, más vida. <i>Dream big. Scroll less. Do more.</i></p></div>
+    <div class="ejes">
+      <div class="eje"><span class="tag">Tinta for Democracy</span><h3>Educación cívica</h3><p>Cómo funciona el país, qué derechos tenemos y cómo participar con criterio propio.</p></div>
+      <div class="eje"><span class="tag">Tinta for Health</span><h3>Salud mental y bienestar</h3><p>Pausas, cartas a uno mismo y ejercicios para cuidarse fuera del scroll.</p></div>
+      <div class="eje"><span class="tag">Tinta for Tech</span><h3>Tecnología e inteligencia artificial</h3><p>Qué cambia con la tecnología y cómo usarla a nuestro favor.</p></div>
+      <div class="eje"><span class="tag">Tinta for Business</span><h3>Innovación y emprendimiento</h3><p>Proyectos, artistas y empresas latinoamericanas que hacen las cosas distinto.</p></div>
+      <div class="eje"><span class="tag">Offline Club</span><h3>Cultura y juegos</h3><p>Cine, música, palabras y lógica: juegos para pensar solo o en compañía.</p></div>
+      <div class="eje new"><span class="tag">Nuevo en la Edición 001</span><h3>Ambiente e innovación circular</h3><p>El espacio que abre Injectplast: cómo el plástico vuelve a nacer en productos nuevos.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="audiencias" aria-labelledby="aud-t">
+<section class="band" id="formatos" aria-labelledby="for-t">
   <div class="wrap">
-    <p class="label">04 · Audiencias · A quién llega</p>
+    <p class="label">05 · Cómo se hace</p>
+    <h2 id="for-t">Cada tema se lee, se juega y se escribe</h2>
+    <div class="pil">
+      <div><figure><img src="img/s06.webp" alt=""></figure><span class="num">01</span><h3>Analizar</h3><p>Explicaciones claras y visuales, sin dar nada por hecho.</p></div>
+      <div><figure><img src="img/s21.webp" alt=""></figure><span class="num">02</span><h3>Jugar</h3><p>Tests, crucigramas y retos: lo que se aprende haciendo se recuerda.</p></div>
+      <div><figure><img src="img/s27.webp" alt=""></figure><span class="num">03</span><h3>Reflexionar</h3><p>Preguntas y espacios para escribir la opinión propia.</p></div>
+      <div><figure><img src="img/s17.webp" alt=""></figure><span class="num">04</span><h3>Desconectar</h3><p>Un objeto físico para soltar el celular. <i>Dream big. Scroll less. Do more.</i></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band objs" id="audiencias" aria-labelledby="aud-t">
+  <div class="wrap">
+    <p class="label">06 · Audiencias y circulación</p>
     <h2 id="aud-t">Llega a quienes van a decidir mañana</h2>
     <div class="aud">
       <figure><img src="img/read.webp" alt="Persona leyendo la revista de la Tinta Box"></figure>
       <div>
-        <p class="lead">La Tinta Box se vende primero a la comunidad de Tinta y luego en librerías universitarias, tiendas independientes y papelerías.</p>
+        <p class="lead">Los 3,000 ejemplares se venden primero a la comunidad de Tinta y luego en librerías universitarias, tiendas independientes y papelerías de Quito, Guayaquil y Cuenca.</p>
         <div class="plist">
-          <div class="pi"><h3>Jóvenes y universitarios</h3><p>El corazón de la comunidad de Tinta: futuros profesionales, ingenieros, diseñadores y emprendedores.</p></div>
-          <div class="pi"><h3>Profesionales jóvenes</h3><p>Personas que ya trabajan y buscan entender mejor su entorno y el futuro de su industria.</p></div>
-          <div class="pi"><h3>Docentes y espacios educativos</h3><p>Usan la Tinta Box como material para conversar en clase.</p></div>
+          <div class="pi"><h3>Jóvenes y universitarios</h3><p>El corazón de la comunidad de Tinta: futuros ingenieros, diseñadores, profesionales y emprendedores.</p></div>
+          <div class="pi"><h3>Profesionales jóvenes</h3><p>Personas que ya trabajan y quieren entender mejor su entorno y su industria.</p></div>
+          <div class="pi"><h3>Docentes</h3><p>Usan la Tinta Box como material para conversar en clase.</p></div>
           <div class="pi"><h3>Aliados y empresas</h3><p>Clientes, colaboradores y socios que reciben el kit en el lanzamiento.</p></div>
         </div>
       </div>
@@ -371,40 +418,40 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   </div>
 </section>
 
-<section class="band objs" id="injectplast" aria-labelledby="ipl-t">
+<section class="band" id="injectplast" aria-labelledby="ipl-t">
   <div class="wrap">
     <div class="ipl">
       <div>
-        <p class="label">05 · Aquí debería estar Injectplast</p>
+        <p class="label">07 · Dónde entra Injectplast</p>
         <h2 id="ipl-t">Su historia, contada como conocimiento y no como aviso</h2>
         <p class="lead" style="margin-top:18px">Injectplast transforma plástico en productos nuevos, con tecnología y un equipo que lo hace posible. Esa historia de innovación circular es justo lo que una generación preocupada por el planeta necesita entender.</p>
       </div>
       <figure><img src="img/plant.webp" alt="Planta de inyección de Injectplast"><figcaption>Planta de Injectplast. Foto: Injectplast.</figcaption></figure>
     </div>
     <div class="ben">
-      <div class="oc"><span class="num">01</span><h3>Una sección propia</h3><p>Cuatro páginas sobre innovación circular: cómo renace el plástico, un juego para aprender a reconocer el material reciclado y una entrevista con la gerencia.</p></div>
-      <div class="oc"><span class="num">02</span><h3>La próxima generación</h3><p>Su marca llega a jóvenes que serán clientes, proveedores y talento de la industria, asociada a educación y pensamiento crítico.</p></div>
-      <div class="oc"><span class="num">03</span><h3>Exclusividad</h3><p>Injectplast es la única marca de plásticos y reciclaje en la edición, con el título de aliada fundadora.</p></div>
-      <div class="oc"><span class="num">04</span><h3>Material para su equipo</h3><p>50 Tinta Box para colaboradores o clientes, y el contenido de su sección para usarlo en sus propios canales.</p></div>
-      <div class="oc"><span class="num">05</span><h3>Visibilidad física y digital</h3><p>En el kit, en el lanzamiento y en las redes de Tinta, ante una comunidad de 149 mil personas.</p></div>
-      <div class="oc"><span class="num">06</span><h3>Resultados medibles</h3><p>Un reporte de impacto al cierre: kits vendidos y distribuidos, alcance en redes y respuestas de la comunidad.</p></div>
+      <div class="oc"><span class="num">01</span><h3>Una sección propia</h3><p>Cuatro páginas sobre innovación circular: cómo renace el plástico y un juego para reconocer el material reciclado.</p></div>
+      <div class="oc"><span class="num">02</span><h3>Entrevista a su CEO</h3><p>En la revista y en video para las redes de Tinta: la historia de la empresa contada por quien la lidera.</p></div>
+      <div class="oc"><span class="num">03</span><h3>Las plataformas de Tinta</h3><p>Su historia también circula en digital, ante una comunidad de 149 mil personas.</p></div>
+      <div class="oc"><span class="num">04</span><h3>La próxima generación</h3><p>Su marca llega a jóvenes que serán clientes, proveedores y talento de la industria.</p></div>
+      <div class="oc"><span class="num">05</span><h3>Exclusividad</h3><p>Injectplast es la única marca de plásticos y reciclaje, con el título de aliada fundadora.</p></div>
+      <div class="oc"><span class="num">06</span><h3>Material para su equipo</h3><p>50 Tinta Box para colaboradores o clientes, y un reporte de impacto al cierre.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" id="presencia" aria-labelledby="pres-t">
+<section class="band objs" id="presencia" aria-labelledby="pres-t">
   <div class="wrap">
-    <p class="label">06 · Presencia de marca</p>
+    <p class="label">08 · Presencia de marca</p>
     <h2 id="pres-t">Dónde aparece Injectplast</h2>
     <div style="overflow-x:auto">
     <table class="pres">
       <thead><tr><th>Dónde</th><th>Cómo</th></tr></thead>
       <tbody>
         <tr><td>Carpeta</td><td>Sello de aliada fundadora con el logo de Injectplast.</td></tr>
-        <tr><td>Revista</td><td>Sección propia de cuatro páginas sobre innovación circular, y logo en la página de aliados.</td></tr>
+        <tr><td>Revista</td><td>Sección propia de cuatro páginas, entrevista a su CEO y logo en la página de aliados.</td></tr>
         <tr><td>Stickers</td><td>Un sticker sobre reciclaje firmado junto a Injectplast.</td></tr>
+        <tr><td>Redes de Tinta</td><td>Video de la entrevista a su CEO y un carrusel sobre innovación circular.</td></tr>
         <tr><td>Lanzamiento</td><td>Mención como aliada fundadora, espacio de marca e invitaciones para su equipo.</td></tr>
-        <tr><td>Redes de Tinta</td><td>Un carrusel y un video corto sobre su sección.</td></tr>
         <tr><td>Venta en línea</td><td>Logo en la página de venta de la Tinta Box.</td></tr>
       </tbody>
     </table>
@@ -416,14 +463,14 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 <section class="band dark" id="calendario" aria-labelledby="cal-t">
   <div class="wrap">
     <div class="rhead">
-      <div><p class="label">07 · Calendario</p><h2 id="cal-t">Del sí al lanzamiento en tres meses</h2></div>
-      <p class="lead">La Edición 001 sale en marzo de 2027. Para llegar a tiempo, la sección de Injectplast se define en enero.</p>
+      <div><p class="label">09 · Calendario</p><h2 id="cal-t">Del sí al lanzamiento en tres meses</h2></div>
+      <p class="lead">La Edición 001 sale en marzo de 2027. Para llegar a tiempo, la sección de Injectplast y la entrevista se hacen en enero.</p>
     </div>
     <div class="cal">
       <div><span class="num">DIC 2026</span><b>Confirmación</b><span>Firma del acuerdo de auspicio.</span></div>
-      <div><span class="num">ENE 2027</span><b>Contenido</b><span>Definimos la sección y hacemos la entrevista con la gerencia.</span></div>
+      <div><span class="num">ENE 2027</span><b>Contenido</b><span>Definimos la sección y grabamos la entrevista a su CEO.</span></div>
       <div><span class="num">FEB 2027</span><b>Diseño e imprenta</b><span>Injectplast aprueba su sección y el kit va a imprenta.</span></div>
-      <div class="hl"><span class="num">MAR 2027</span><b>Lanzamiento</b><span>Presentación con aliados y comunidad; empieza la venta.</span></div>
+      <div class="hl"><span class="num">MAR 2027</span><b>Lanzamiento</b><span>Presentación con aliados y comunidad; empieza la venta y la difusión en redes.</span></div>
       <div><span class="num">ABR 2027</span><b>Reporte</b><span>Entregamos el reporte de impacto.</span></div>
     </div>
   </div>
@@ -431,21 +478,23 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 
 <section class="band" id="inversion" aria-labelledby="inv-t">
   <div class="wrap">
-    <p class="label">08 · Inversión</p>
+    <p class="label">10 · Inversión y lo que gana Injectplast</p>
     <h2 id="inv-t">Aliada fundadora de la Edición 001</h2>
-    <div class="inv">
+    <div class="inv2">
       <div>
-        <p class="lead" style="margin-bottom:22px">Su aporte hace posible imprimir la primera edición y mantener un precio al alcance de los jóvenes.</p>
-        <ul class="incl">
-          <li>Sección propia de cuatro páginas, con entrevista a la gerencia</li>
-          <li>Exclusividad en la categoría de plásticos y reciclaje</li>
-          <li>Sello de aliada fundadora en la carpeta y logo en la revista</li>
-          <li>Sticker sobre reciclaje firmado junto a Injectplast</li>
-          <li>Presencia e invitaciones en el lanzamiento</li>
-          <li>Un carrusel y un video corto en las redes de Tinta</li>
-          <li>50 Tinta Box para su equipo o sus clientes</li>
-          <li>Reporte de impacto al cierre</li>
-        </ul>
+        <p class="lead">Lo que Injectplast recibe a cambio de su aporte:</p>
+        <div class="give">
+          <div>
+            <h4>En la Tinta Box</h4>
+            <ul class="incl"><li>Sección propia de cuatro páginas</li><li>Entrevista a su CEO</li><li>Sello de aliada fundadora en la carpeta</li><li>Logo en la página de aliados</li><li>Sticker sobre reciclaje</li></ul>
+          </div>
+          <div>
+            <h4>En las plataformas de Tinta</h4>
+            <ul class="incl"><li>Video de la entrevista a su CEO</li><li>Carrusel sobre innovación circular</li><li>Logo en la página de venta</li></ul>
+            <h4>Para su empresa</h4>
+            <ul class="incl"><li>Exclusividad en su categoría</li><li>Presencia e invitaciones en el lanzamiento</li><li>50 Tinta Box para su equipo o clientes</li><li>Reporte de impacto</li></ul>
+          </div>
+        </div>
       </div>
       <div class="total">
         <small>Inversión</small>
@@ -462,14 +511,14 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 </section>
 
 <section class="band dark close" aria-labelledby="close-t">
-  <img class="bgp" src="img/s27.webp" alt="">
+  <img class="bgp" src="img/t-team.webp" alt="">
   <div class="wrap">
     <p class="label">Próximos pasos</p>
     <div class="two">
       <h2 id="close-t">Hagamos juntos la primera Tinta Box</h2>
       <ol class="steps">
         <li><span class="num">1</span><span>Confirmar el auspicio en diciembre</span></li>
-        <li><span class="num">2</span><span>Agendar la entrevista con la gerencia en enero</span></li>
+        <li><span class="num">2</span><span>Grabar la entrevista a su CEO en enero</span></li>
         <li><span class="num">3</span><span>Ver su sección impresa en marzo</span></li>
       </ol>
     </div>
