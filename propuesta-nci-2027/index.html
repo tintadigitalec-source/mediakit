@@ -422,9 +422,9 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
         <thead><tr><th>Comparación</th><th>Manejo digital</th><th>Manejo digital + medios</th></tr></thead>
         <tbody>
           <tr><td>Piezas al mes para su web y redes</td><td>4</td><td>4</td></tr>
-          <tr><td>Historias al año publicadas en Tinta Digital</td><td>12</td><td>14</td></tr>
+          <tr><td>Historia publicada en Tinta Digital</td><td>1 al mes</td><td>1 al mes</td></tr>
           <tr><td>Boletín de prensa mensual enviado a 25 medios</td><td>—</td><td>Sí</td></tr>
-          <tr><td>Grandes logros contados en 6 ángulos</td><td>—</td><td>4 al año</td></tr>
+          <tr><td>Grandes logros contados en 6 ángulos</td><td>—</td><td>4 al año, 2 de ellos también en Tinta Digital</td></tr>
           <tr><td>Publicaciones aseguradas en medios por cada gran logro</td><td>—</td><td>3</td></tr>
           <tr><td>Reporte</td><td>Mensual</td><td>Mensual y trimestral de prensa</td></tr>
           <tr class="pr"><td>Valor mensual</td><td>$690</td><td>$950</td></tr>
@@ -512,8 +512,8 @@ const ST=[
  {n:'6',t:'Juventud',m:'Redes, colectivos y universidades',d:'La misma historia en lenguaje cercano, para audiencias jóvenes que comparten y se movilizan.',l:['Objetivo: llegar a nuevas audiencias','Carrusel o video en Tinta Digital y envío a colectivos']}
 ];
 const PR=[
- {k:'01',t:'Manejo digital',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['12 historias al año en Tinta Digital','una cada mes, compartida con nuestra red de aliados.'],['Reporte mensual','con enlaces y métricas.']]},
- {k:'02',t:'Manejo digital + medios',tag:'Recomendado',p:'950',s:'Todo lo del manejo digital, más sus historias llegando a los medios.',f:'Lo que gana frente al manejo digital: sus historias llegan a los medios cada mes, y sus grandes logros se cuentan con nombre propio.',L:[['4 piezas al mes','para su web y redes.'],['14 historias al año en Tinta Digital','una cada mes y 2 de sus grandes logros.'],['Boletín de prensa mensual','con la historia del mes, enviado a 25 medios.'],['4 grandes logros al año contados en 6 ángulos','con 3 publicaciones aseguradas en medios cada uno.'],['Reporte mensual e informe trimestral de prensa','']]}
+ {k:'01',t:'Manejo digital',tag:'',p:'690',s:'Historias claras cada mes en sus canales y en Tinta Digital.',f:'Lo que gana: presencia constante y material técnico convertido en historias que la gente entiende.',L:[['4 piezas al mes','para su web y redes.'],['1 historia al mes en Tinta Digital','compartida con nuestra red de aliados.'],['Reporte mensual','con enlaces y métricas.']]},
+ {k:'02',t:'Manejo digital + medios',tag:'Recomendado',p:'950',s:'Todo lo del manejo digital, más sus historias llegando a los medios.',f:'Lo que gana frente al manejo digital: sus historias llegan a los medios cada mes, y sus grandes logros se cuentan con nombre propio.',L:[['4 piezas al mes','para su web y redes.'],['1 historia al mes en Tinta Digital','compartida con nuestra red de aliados.'],['Boletín de prensa mensual','con la historia del mes, enviado a 25 medios.'],['4 grandes logros al año contados en 6 ángulos','con 3 publicaciones aseguradas en medios cada uno; 2 de ellos también salen en Tinta Digital.'],['Reporte mensual e informe trimestral de prensa','']]}
 ];
 const stations=document.getElementById('stations'),sd=document.getElementById('stdetail');
 ST.forEach((s,i)=>{const b=document.createElement('button');b.className='st';b.setAttribute('role','tab');b.innerHTML=`<span class="num">${s.n}</span><b>${s.t}</b><em>${s.m}</em>`;b.onclick=()=>showSt(i);stations.appendChild(b)});
