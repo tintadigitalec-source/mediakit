@@ -204,8 +204,10 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
 .lchip{display:inline-flex;align-items:center;gap:14px;background:#fff;border-radius:2px;padding:10px 16px;margin-bottom:28px}
 .lchip img{height:34px;width:auto;display:block}
 .lchip span{font:500 13px/1 Inter,sans-serif;color:#62626a}
-.hero h1{font-size:clamp(36px,4.4vw,60px)}
-.hero .photo img{object-position:60% 50%}
+.hero h1{font-size:clamp(34px,3.9vw,54px)}
+.hero .stats .num{font-size:clamp(34px,3.3vw,46px);white-space:nowrap}
+@media(min-width:861px){.hero .photo::after{background:linear-gradient(90deg,var(--black) 0,rgba(12,12,13,.55) 16%,transparent 42%),linear-gradient(0deg,rgba(12,12,13,.55),transparent 40%)}}
+.hero .photo img{object-position:50% 50%;filter:none}
 .rto{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:48px}
 .rto .oc{border-color:#fff}
 .rto .oc h3{font-size:clamp(24px,2.4vw,30px);font-weight:300}
@@ -295,7 +297,7 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
   <div class="txt">
     <div>
       <div class="lchip"><span>Preparado para</span><img src="img/logo.png" alt="Injectplast"></div>
-      <h1>¿Y si la generación que más vive en la pantalla <strong>entendiera de verdad lo que pasa con el plástico que bota?</strong></h1>
+      <h1>¿Y si la generación que vive en la pantalla <strong>entendiera qué pasa con el plástico que bota?</strong></h1>
       <p class="lead" style="margin-top:20px;color:#c8c8ce">Los jóvenes reciben más información que nunca, pero en fragmentos de segundos. Y temas que les tocan todos los días, como el reciclaje, siguen siendo un misterio.</p>
     </div>
     <div class="stats" aria-label="El problema en cifras">
@@ -306,8 +308,8 @@ html{scroll-padding-top:60px;scroll-behavior:smooth}
     <p class="src" style="margin-top:-28px;color:#8d8d95;font-size:12px">Fuente: Plataforma Nacional de Acción por los Plásticos (NPAP Ecuador), vía revista Vistazo.</p>
   </div>
   <div class="photo">
-    <img src="img/t-puce.webp" alt="Jóvenes en un taller de Tinta Digital en la PUCE">
-    <span class="cap">Jóvenes en un taller de Tinta Digital</span>
+    <img src="img/h-gen.webp" alt="Jóvenes mirando sus celulares frente a una pared blanca">
+    <span class="cap">Una generación conectada, pero con poco tiempo para entender</span>
   </div>
 </header>
 
